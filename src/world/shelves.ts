@@ -280,10 +280,11 @@ export interface LibraryData {
 }
 
 /**
- * Shelf order inside a featured case: real novels first, grouped by author and series and in
- * publication order, then the library's own stories.
+ * Shelf order inside a featured case: books you can open first (so they sit at eye level), then real
+ * novels whose summaries are still to come; within each, by author and series in publication order.
  */
 function caseOrder(a: Book, b: Book) {
+  if (a.readable !== b.readable) return a.readable ? -1 : 1
   if (a.kind !== b.kind) return a.kind === 'summary' ? -1 : 1
   const surname = (s: string) => s.split('&')[0].trim().split(' ').pop()!.toLowerCase()
   return surname(a.author).localeCompare(surname(b.author)) || a.author.localeCompare(b.author) ||

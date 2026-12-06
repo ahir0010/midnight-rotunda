@@ -18,6 +18,8 @@ export const shelves = new Map<string, ShelfEntry>()
 
 /** Hover state per shelf: targets and current values, animated toward each other (~150 ms). */
 const anim = new Map<string, { target: Float32Array; nudge: Float32Array }>()
+/** Delay before a hovered book's cover is prepared (see onMove). */
+let restTimer = 0
 
 export function setHidden(wing: string, index: number, hidden: boolean) {
   const e = shelves.get(wing)
@@ -65,8 +67,14 @@ function Shelf({ wingId, batch, material }: { wingId: string; batch: BookBatch; 
     const inst = pick(e)!
     if (s.hovered?.shelf !== wingId || s.hovered.instance !== inst) {
       s.set({ hovered: { shelf: wingId, instance: inst } })
+      // prepare the cover only once the pointer rests on a book: sweeping across a row used to start
+      // a build for every spine it crossed, and several builds at once made hovering stutter
+      clearTimeout(restTimer)
       const hid = batch.bookIds[inst]
-      if (hid) { prefetchBook(hid); prepareCover(hid) }
+      if (hid) restTimer = window.setTimeout(() => {
+        const h = useStore.getState().hovered
+        if (h?.shelf === wingId && batch.bookIds[h.instance] === hid) { prefetchBook(hid); prepareCover(hid) }
+      }, 180)
       document.body.style.cursor = 'pointer'
     }
   }

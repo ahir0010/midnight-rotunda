@@ -189,6 +189,9 @@ const pending = new Map<string, Generator<void, CoverSet>>()
 /** Build a cover a step per frame (after each frame is drawn), so it is ready before it is needed. */
 export function prepareCoverInSteps(b: Book, grainSrc?: HTMLImageElement | ImageBitmap) {
   if (cache.has(b.id) || pending.has(b.id)) return
+  // one build at a time: a newer request (the book now under the pointer) replaces an unfinished one,
+  // whose step loop then stops (makeCover still builds any book synchronously if it is taken down)
+  pending.clear()
   const gen = coverSteps(b, grainSrc)
   pending.set(b.id, gen)
   const step = () => {

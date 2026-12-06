@@ -69,7 +69,7 @@ button { font: inherit; color: inherit; }
 
 /* ---------- hint & hover label ---------- */
 .hint { position: fixed; left: 50%; bottom: 30px; transform: translateX(-50%); font-family: var(--display); font-style: italic; font-size: 1.08rem; color: var(--ink-dim); letter-spacing: 0.04em; text-shadow: 0 1px 10px #000; pointer-events: none !important; animation: fadeIn 1.2s var(--ease); white-space: nowrap; }
-.hover-label { position: fixed; left: 0; top: 0; pointer-events: none !important; padding: 7px 12px; background: rgba(12, 9, 6, 0.78); border: 1px solid var(--gold-dim); border-radius: 8px; font-size: 0.95rem; backdrop-filter: blur(8px); display: flex; flex-direction: column; }
+.hover-label { position: fixed; left: 0; top: 0; pointer-events: none !important; padding: 7px 12px; background: rgba(12, 9, 6, 0.9); border: 1px solid var(--gold-dim); border-radius: 8px; font-size: 0.95rem; display: flex; flex-direction: column; will-change: transform; }
 .hover-label em { font-family: var(--display); font-weight: 600; font-style: normal; font-size: 1.08rem; color: var(--ink); }
 .hover-label span { color: var(--ink-dim); font-size: 0.88rem; }
 .hover-label .muted { font-style: italic; }
