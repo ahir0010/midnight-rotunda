@@ -29,7 +29,13 @@
     "title": "An Assassin, a Dwarf and a Trial by Combat"
    },
    {
+    "title": "The Kingsroad: Joffrey, Arya and a Dead Wolf"
+   },
+   {
     "title": "Ned in King's Landing"
+   },
+   {
+    "title": "The Tournament of the Hand"
    },
    {
     "title": "Daenerys and the Dothraki"
@@ -50,10 +56,10 @@
     "title": "Main characters"
    }
   ],
-  "words": 1894,
+  "words": 2356,
   "kind": "summary",
   "readable": true,
-  "v": "5fd2e75c38",
+  "v": "c13bd44c7a",
   "year": 1996,
   "series": "A Song of Ice and Fire #1"
  },
@@ -504,10 +510,10 @@
     "title": "Main characters"
    }
   ],
-  "words": 1918,
+  "words": 2321,
   "kind": "summary",
   "readable": true,
-  "v": "becd57dbcd",
+  "v": "5cbf690a9d",
   "year": 1965,
   "series": "Dune #1"
  },
@@ -1765,10 +1771,10 @@
     "title": "Main characters"
    }
   ],
-  "words": 2172,
+  "words": 2756,
   "kind": "summary",
   "readable": true,
-  "v": "f1f10efc3c",
+  "v": "8228abf56e",
   "year": 1954,
   "series": "The Lord of the Rings #1"
  },
@@ -1856,10 +1862,16 @@
     "title": "Book Five, Chapters 1–3: Minas Tirith, The Passing of the Grey Company, and The Muster of Rohan"
    },
    {
+    "title": "Book Five, Chapters 2–3: The Paths of the Dead"
+   },
+   {
     "title": "Book Five, Chapters 4–6: The Siege of Gondor, The Ride of the Rohirrim, and The Battle of the Pelennor Fields"
    },
    {
     "title": "Book Five, Chapters 7–10: The Pyre of Denethor, The Houses of Healing, The Last Debate, and The Black Gate Opens"
+   },
+   {
+    "title": "Book Five, Chapter 10 (continued): The Black Gate"
    },
    {
     "title": "Book Six, Chapters 1–3: The Tower of Cirith Ungol, The Land of Shadow, and Mount Doom"
@@ -1874,10 +1886,10 @@
     "title": "Main characters"
    }
   ],
-  "words": 1520,
+  "words": 2404,
   "kind": "summary",
   "readable": true,
-  "v": "bf39407b19",
+  "v": "86b4a2ee83",
   "year": 1955,
   "series": "The Lord of the Rings #3"
  },
@@ -1905,6 +1917,9 @@
     "title": "Book Three, Chapters 1–3: The Departure of Boromir, The Riders of Rohan, and The Uruk-hai"
    },
    {
+    "title": "Book Three, Chapters 2–3 (continued): The Hunt"
+   },
+   {
     "title": "Book Three, Chapters 4–5: Treebeard, and The White Rider"
    },
    {
@@ -1917,6 +1932,9 @@
     "title": "Book Four, Chapters 1–3: The Taming of Sméagol, The Passage of the Marshes, and The Black Gate is Closed"
    },
    {
+    "title": "Book Four, Chapters 2–3 (continued): Sméagol and Gollum"
+   },
+   {
     "title": "Book Four, Chapters 4–6: Of Herbs and Stewed Rabbit, The Window on the West, and The Forbidden Pool"
    },
    {
@@ -1926,10 +1944,10 @@
     "title": "Main characters"
    }
   ],
-  "words": 1793,
+  "words": 2613,
   "kind": "summary",
   "readable": true,
-  "v": "d795b55d53",
+  "v": "e8c34c7d03",
   "year": 1954,
   "series": "The Lord of the Rings #2"
  },
