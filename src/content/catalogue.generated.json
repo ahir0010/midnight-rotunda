@@ -2477,6 +2477,92 @@
   "v": "e4bacb56d2"
  },
  {
+  "id": "the-blade-itself",
+  "title": "The Blade Itself",
+  "author": "Joe Abercrombie",
+  "genre": "fantasy",
+  "hook": "A barbarian who cannot stop killing, a crippled torturer and a vain young swordsman are swept up by an ancient wizard who needs them for a journey to the edge of the world.",
+  "tags": [
+   "epic fantasy",
+   "grimdark",
+   "antiheroes",
+   "torture",
+   "war"
+  ],
+  "pages": 515,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Three"
+   },
+   {
+    "title": "The House of the Maker"
+   },
+   {
+    "title": "The Gathering"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 375,
+  "kind": "summary",
+  "readable": true,
+  "v": "998006ffe4",
+  "year": 2006,
+  "series": "The First Law #1"
+ },
+ {
+  "id": "the-eye-of-the-world",
+  "title": "The Eye of the World",
+  "author": "Robert Jordan",
+  "genre": "fantasy",
+  "hook": "When Trollocs attack a quiet village, a mysterious Aes Sedai warns that the Dark One's servants are hunting one of three farm boys, and drags them out into a world where the Dragon is about to be born again.",
+  "tags": [
+   "epic fantasy",
+   "chosen one",
+   "quest",
+   "magic",
+   "Wheel of Time"
+  ],
+  "pages": 782,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Two Rivers"
+   },
+   {
+    "title": "Shadar Logoth"
+   },
+   {
+    "title": "Caemlyn"
+   },
+   {
+    "title": "The Wolfbrother and the Children of the Light"
+   },
+   {
+    "title": "The Eye of the World"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 960,
+  "kind": "summary",
+  "readable": true,
+  "v": "bdedf4e798",
+  "year": 1990,
+  "series": "The Wheel of Time #1"
+ },
+ {
   "id": "the-fellowship-of-the-ring",
   "title": "The Fellowship of the Ring",
   "author": "J.R.R. Tolkien",
@@ -2530,6 +2616,58 @@
   "v": "8228abf56e",
   "year": 1954,
   "series": "The Lord of the Rings #1"
+ },
+ {
+  "id": "the-final-empire",
+  "title": "The Final Empire",
+  "author": "Brandon Sanderson",
+  "genre": "fantasy",
+  "hook": "In a land where ash falls from the sky and a god-emperor has ruled for a thousand years, a street thief who can burn metals joins a master crook's impossible plan to overthrow the empire.",
+  "tags": [
+   "epic fantasy",
+   "heist",
+   "magic system",
+   "rebellion",
+   "Mistborn"
+  ],
+  "pages": 541,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Final Empire"
+   },
+   {
+    "title": "Kelsier"
+   },
+   {
+    "title": "Vin"
+   },
+   {
+    "title": "The Plan"
+   },
+   {
+    "title": "The Inquisitors"
+   },
+   {
+    "title": "The Eleventh Metal"
+   },
+   {
+    "title": "The Lord Ruler"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 754,
+  "kind": "summary",
+  "readable": true,
+  "v": "1e9e249be3",
+  "year": 2006,
+  "series": "Mistborn #1"
  },
  {
   "id": "the-hitchhikers-guide-to-the-galaxy",
@@ -2737,6 +2875,58 @@
   "v": "2570a70ead",
   "year": 1950,
   "series": "The Chronicles of Narnia"
+ },
+ {
+  "id": "the-name-of-the-wind",
+  "title": "The Name of the Wind",
+  "author": "Patrick Rothfuss",
+  "genre": "fantasy",
+  "hook": "A quiet innkeeper in a dying village is really the most notorious wizard, musician and swordsman of his age, and over three days he tells the true story of his life to the scribe who has found him.",
+  "tags": [
+   "epic fantasy",
+   "magic school",
+   "music",
+   "frame story",
+   "legend"
+  ],
+  "pages": 662,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Waystone Inn"
+   },
+   {
+    "title": "The Edema Ruh"
+   },
+   {
+    "title": "Tarbean"
+   },
+   {
+    "title": "The University"
+   },
+   {
+    "title": "The Wedding"
+   },
+   {
+    "title": "The Name of the Wind"
+   },
+   {
+    "title": "The First Day Ends"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 786,
+  "kind": "summary",
+  "readable": true,
+  "v": "1834b9274e",
+  "year": 2007,
+  "series": "The Kingkiller Chronicle #1"
  },
  {
   "id": "the-return-of-the-king",
@@ -3425,27 +3615,6 @@
   "v": ""
  },
  {
-  "id": "the-eye-of-the-world",
-  "title": "The Eye of the World",
-  "author": "Robert Jordan",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 782,
-  "cover": {
-   "color": "#2a1d14",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1990,
-  "series": "The Wheel of Time #1",
-  "v": ""
- },
- {
   "id": "the-great-hunt",
   "title": "The Great Hunt",
   "author": "Robert Jordan",
@@ -3614,27 +3783,6 @@
   "v": ""
  },
  {
-  "id": "the-name-of-the-wind",
-  "title": "The Name of the Wind",
-  "author": "Patrick Rothfuss",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 662,
-  "cover": {
-   "color": "#2a1d14",
-   "foil": "#c9a24e",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2007,
-  "series": "The Kingkiller Chronicle #1",
-  "v": ""
- },
- {
   "id": "the-wise-mans-fear",
   "title": "The Wise Man's Fear",
   "author": "Patrick Rothfuss",
@@ -3653,27 +3801,6 @@
   "readable": false,
   "year": 2011,
   "series": "The Kingkiller Chronicle #2",
-  "v": ""
- },
- {
-  "id": "the-final-empire",
-  "title": "The Final Empire",
-  "author": "Brandon Sanderson",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 541,
-  "cover": {
-   "color": "#4a1712",
-   "foil": "#d8b35a",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2006,
-  "series": "Mistborn #1",
   "v": ""
  },
  {
@@ -3819,27 +3946,6 @@
   "kind": "summary",
   "readable": false,
   "year": 2009,
-  "v": ""
- },
- {
-  "id": "the-blade-itself",
-  "title": "The Blade Itself",
-  "author": "Joe Abercrombie",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 515,
-  "cover": {
-   "color": "#3d0f1a",
-   "foil": "#dcb46e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2006,
-  "series": "The First Law #1",
   "v": ""
  },
  {
