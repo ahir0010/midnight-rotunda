@@ -2491,6 +2491,104 @@
   "year": 1937
  },
  {
+  "id": "the-hunger-games",
+  "title": "The Hunger Games",
+  "author": "Suzanne Collins",
+  "genre": "sci-fi",
+  "hook": "In a nation that forces twelve districts to send two children each year to fight to the death on live television, a sixteen-year-old girl volunteers to take her little sister's place.",
+  "tags": [
+   "dystopia",
+   "survival",
+   "young adult",
+   "rebellion",
+   "television"
+  ],
+  "pages": 374,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Part One, The Tributes: The Reaping"
+   },
+   {
+    "title": "Part One: The Journey to the Capitol"
+   },
+   {
+    "title": "Part Two, The Games: The Arena"
+   },
+   {
+    "title": "Part Two: The Cave"
+   },
+   {
+    "title": "Part Three, The Victor: The End of the Games"
+   },
+   {
+    "title": "Part Three: Afterwards"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1424,
+  "kind": "summary",
+  "readable": true,
+  "v": "9a52051198",
+  "year": 2008,
+  "series": "The Hunger Games #1"
+ },
+ {
+  "id": "the-lion-the-witch-and-the-wardrobe",
+  "title": "The Lion, the Witch and the Wardrobe",
+  "author": "C.S. Lewis",
+  "genre": "fantasy",
+  "hook": "Four children step through a wardrobe into a snowbound land where it is always winter and never Christmas, and help a great lion break the spell of a witch who would be queen forever.",
+  "tags": [
+   "fantasy",
+   "children",
+   "talking animals",
+   "sacrifice",
+   "classic"
+  ],
+  "pages": 208,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Chapters 1–3: Lucy Looks into a Wardrobe"
+   },
+   {
+    "title": "Chapters 4–7: Turkish Delight, and Mr Beaver"
+   },
+   {
+    "title": "Chapters 8–10: Father Christmas"
+   },
+   {
+    "title": "Chapters 11–13: Aslan"
+   },
+   {
+    "title": "Chapters 14–15: The Triumph of the Witch, and Deeper Magic"
+   },
+   {
+    "title": "Chapters 16–17: The Battle, and the Hunt"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1270,
+  "kind": "summary",
+  "readable": true,
+  "v": "2570a70ead",
+  "year": 1950,
+  "series": "The Chronicles of Narnia"
+ },
+ {
   "id": "the-return-of-the-king",
   "title": "The Return of the King",
   "author": "J.R.R. Tolkien",
@@ -4114,27 +4212,6 @@
   "readable": false,
   "year": 1999,
   "series": "The Witcher Saga #5",
-  "v": ""
- },
- {
-  "id": "the-lion-the-witch-and-the-wardrobe",
-  "title": "The Lion, the Witch and the Wardrobe",
-  "author": "C.S. Lewis",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 208,
-  "cover": {
-   "color": "#4f1f2b",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1950,
-  "series": "The Chronicles of Narnia",
   "v": ""
  },
  {
@@ -8862,27 +8939,6 @@
   "kind": "summary",
   "readable": false,
   "year": 2011,
-  "v": ""
- },
- {
-  "id": "the-hunger-games",
-  "title": "The Hunger Games",
-  "author": "Suzanne Collins",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 374,
-  "cover": {
-   "color": "#2e3a3d",
-   "foil": "#d8b35a",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2008,
-  "series": "The Hunger Games #1",
   "v": ""
  },
  {
