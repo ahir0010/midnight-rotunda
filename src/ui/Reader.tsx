@@ -58,7 +58,7 @@ function TocPage({ book, ch, onGo }: { book: BookMeta; ch: number; onGo?: (i: nu
         <h1>{book.title}</h1>
         <div className="rule"><span>✦</span></div>
         <p className="by">{book.author}</p>
-        {book.kind === 'summary' && <p className="by-note">A chapter-by-chapter summary{book.year ? ` · first published ${book.year}` : ''}{book.series ? ` · ${book.series}` : ''}</p>}
+        {book.kind === 'summary' && <p className="by-note">{book.words < 1500 ? 'A short summary' : 'A chapter-by-chapter summary'}{book.year ? ` · first published ${book.year}` : ''}{book.series ? ` · ${book.series}` : ''}</p>}
       </div>
       <h3 className="contents-head">Contents</h3>
       <ol className="contents">
