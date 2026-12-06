@@ -548,6 +548,52 @@
   "v": "e39e297410"
  },
  {
+  "id": "blood-of-elves",
+  "title": "Blood of Elves",
+  "author": "Andrzej Sapkowski",
+  "genre": "fantasy",
+  "hook": "A witcher shelters the orphaned girl whom every king wants dead, while a sorcerer's spy tortures his friends, and the girl herself begins to show terrible power.",
+  "tags": [
+   "fantasy",
+   "witcher",
+   "war",
+   "destiny",
+   "Witcher saga"
+  ],
+  "pages": 320,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Hunted Child"
+   },
+   {
+    "title": "Kaer Morhen"
+   },
+   {
+    "title": "The Road to Ellander"
+   },
+   {
+    "title": "Hunting Rience"
+   },
+   {
+    "title": "Ciri and Yennefer"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 404,
+  "kind": "summary",
+  "readable": true,
+  "v": "587adc8988",
+  "year": 1994,
+  "series": "The Witcher Saga #1"
+ },
+ {
   "id": "brave-new-world",
   "title": "Brave New World",
   "author": "Aldous Huxley",
@@ -824,6 +870,61 @@
   "kind": "original",
   "readable": true,
   "v": "33ede5310b"
+ },
+ {
+  "id": "deadhouse-gates",
+  "title": "Deadhouse Gates",
+  "author": "Steven Erikson",
+  "genre": "fantasy",
+  "hook": "A rebellion engulfs the Seven Cities, and a Wickan warlord leads fifty thousand refugees on a fifteen-hundred-mile march through hostile country that becomes known as the Chain of Dogs.",
+  "tags": [
+   "epic fantasy",
+   "war",
+   "siege",
+   "Malazan Book of the Fallen",
+   "refugees"
+  ],
+  "pages": 943,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Seven Cities"
+   },
+   {
+    "title": "The Mines"
+   },
+   {
+    "title": "Icarium and Mappo"
+   },
+   {
+    "title": "The Chain of Dogs"
+   },
+   {
+    "title": "Ehrlitan"
+   },
+   {
+    "title": "The Escape from the Mines"
+   },
+   {
+    "title": "Tremorlor"
+   },
+   {
+    "title": "The End of the March"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 759,
+  "kind": "summary",
+  "readable": true,
+  "v": "7816b835a2",
+  "year": 2000,
+  "series": "Malazan Book of the Fallen #2"
  },
  {
   "id": "do-androids-dream-of-electric-sheep",
@@ -1147,6 +1248,52 @@
   "kind": "original",
   "readable": true,
   "v": "6b519bdde1"
+ },
+ {
+  "id": "gardens-of-the-moon",
+  "title": "Gardens of the Moon",
+  "author": "Steven Erikson",
+  "genre": "fantasy",
+  "hook": "In the empire of a murdered emperor, a ruined squad of soldiers is sent to take the last free city on a continent where gods, ancient races and a floating fortress are all choosing sides.",
+  "tags": [
+   "epic fantasy",
+   "military",
+   "gods",
+   "Malazan Book of the Fallen",
+   "war"
+  ],
+  "pages": 712,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Prologue"
+   },
+   {
+    "title": "The Fall of Pale"
+   },
+   {
+    "title": "Darujhistan"
+   },
+   {
+    "title": "Sorry and Crokus"
+   },
+   {
+    "title": "The Aftermath"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 548,
+  "kind": "summary",
+  "readable": true,
+  "v": "e79afcb3bc",
+  "year": 1999,
+  "series": "Malazan Book of the Fallen #1"
  },
  {
   "id": "glass-cartographer",
@@ -2699,6 +2846,55 @@
   "v": "f300008454"
  },
  {
+  "id": "red-seas-under-red-skies",
+  "title": "Red Seas Under Red Skies",
+  "author": "Scott Lynch",
+  "genre": "fantasy",
+  "hook": "Locke and Jean plan to rob a casino that kills cheats, but the city's ruler poisons them and sends them to sea as pirates to start a war that he wants.",
+  "tags": [
+   "fantasy",
+   "heist",
+   "pirates",
+   "con artists",
+   "Gentleman Bastard"
+  ],
+  "pages": 632,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Sinspire"
+   },
+   {
+    "title": "The Red Messenger"
+   },
+   {
+    "title": "Zamira Drakasha"
+   },
+   {
+    "title": "The Return"
+   },
+   {
+    "title": "Taking Down Stragos"
+   },
+   {
+    "title": "The Cliffhanger"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 710,
+  "kind": "summary",
+  "readable": true,
+  "v": "9fd307ab5a",
+  "year": 2007,
+  "series": "Gentleman Bastard #2"
+ },
+ {
   "id": "royal-assassin",
   "title": "Royal Assassin",
   "author": "Robin Hobb",
@@ -2875,6 +3071,49 @@
   "kind": "original",
   "readable": true,
   "v": "1b4c69814c"
+ },
+ {
+  "id": "ship-of-magic",
+  "title": "Ship of Magic",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "When a trader dies aboard his living ship, his family splits over who commands her, while a pirate with a grand ambition circles, hunting a liveship of his own.",
+  "tags": [
+   "fantasy",
+   "pirates",
+   "liveships",
+   "family",
+   "Liveship Traders"
+  ],
+  "pages": 880,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Vestrits"
+   },
+   {
+    "title": "Kennit"
+   },
+   {
+    "title": "Bingtown"
+   },
+   {
+    "title": "The Slave Ship"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 378,
+  "kind": "summary",
+  "readable": true,
+  "v": "d1c7f79354",
+  "year": 1998,
+  "series": "The Liveship Traders #1"
  },
  {
   "id": "smoke-over-calder",
@@ -3893,6 +4132,57 @@
   "series": "The Lord of the Rings #3"
  },
  {
+  "id": "the-silmarillion",
+  "title": "The Silmarillion",
+  "author": "J.R.R. Tolkien",
+  "genre": "fantasy",
+  "hook": "The creation of Middle-earth, the making of three jewels, and the long wars of Elves and Men against the first Dark Lord, ending in the fall of Númenor and the forging of the Rings.",
+  "tags": [
+   "mythology",
+   "epic fantasy",
+   "elves",
+   "Middle-earth",
+   "First Age"
+  ],
+  "pages": 365,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Music of the Ainur"
+   },
+   {
+    "title": "The Two Trees"
+   },
+   {
+    "title": "The Theft of the Silmarils"
+   },
+   {
+    "title": "Beren and Lúthien"
+   },
+   {
+    "title": "Túrin and Gondolin"
+   },
+   {
+    "title": "The War of Wrath"
+   },
+   {
+    "title": "Númenor and the Rings"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 557,
+  "kind": "summary",
+  "readable": true,
+  "v": "84dd9c935d",
+  "year": 1977
+ },
+ {
   "id": "the-subtle-knife",
   "title": "The Subtle Knife",
   "author": "Philip Pullman",
@@ -4004,6 +4294,52 @@
   "v": "e8c34c7d03",
   "year": 1954,
   "series": "The Lord of the Rings #2"
+ },
+ {
+  "id": "the-voyage-of-the-dawn-treader",
+  "title": "The Voyage of the Dawn Treader",
+  "author": "C.S. Lewis",
+  "genre": "fantasy",
+  "hook": "A king sails east to find seven lost lords, and two children and their unbearable cousin sail with him to the edge of the world.",
+  "tags": [
+   "fantasy",
+   "children",
+   "Narnia",
+   "sea voyage",
+   "Aslan"
+  ],
+  "pages": 256,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Painting"
+   },
+   {
+    "title": "The Lone Islands"
+   },
+   {
+    "title": "The Dragon"
+   },
+   {
+    "title": "The Islands"
+   },
+   {
+    "title": "The World's End"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 486,
+  "kind": "summary",
+  "readable": true,
+  "v": "5ea9aa3f03",
+  "year": 1952,
+  "series": "The Chronicles of Narnia"
  },
  {
   "id": "the-way-of-kings",
@@ -4340,26 +4676,6 @@
   "v": "e76b08333f"
  },
  {
-  "id": "the-silmarillion",
-  "title": "The Silmarillion",
-  "author": "J.R.R. Tolkien",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 365,
-  "cover": {
-   "color": "#4a1712",
-   "foil": "#d8b35a",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1977,
-  "v": ""
- },
- {
   "id": "prince-of-thorns",
   "title": "Prince of Thorns",
   "author": "Mark Lawrence",
@@ -4546,27 +4862,6 @@
   "readable": false,
   "year": 2019,
   "series": "Book of the Ancestor #3",
-  "v": ""
- },
- {
-  "id": "ship-of-magic",
-  "title": "Ship of Magic",
-  "author": "Robin Hobb",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 880,
-  "cover": {
-   "color": "#2a1d14",
-   "foil": "#d6b974",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1998,
-  "series": "The Liveship Traders #1",
   "v": ""
  },
  {
@@ -5006,48 +5301,6 @@
   "v": ""
  },
  {
-  "id": "gardens-of-the-moon",
-  "title": "Gardens of the Moon",
-  "author": "Steven Erikson",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 712,
-  "cover": {
-   "color": "#2b1d14",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1999,
-  "series": "Malazan Book of the Fallen #1",
-  "v": ""
- },
- {
-  "id": "deadhouse-gates",
-  "title": "Deadhouse Gates",
-  "author": "Steven Erikson",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 943,
-  "cover": {
-   "color": "#4a1712",
-   "foil": "#c8c8c0",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2000,
-  "series": "Malazan Book of the Fallen #2",
-  "v": ""
- },
- {
   "id": "memories-of-ice",
   "title": "Memories of Ice",
   "author": "Steven Erikson",
@@ -5066,27 +5319,6 @@
   "readable": false,
   "year": 2001,
   "series": "Malazan Book of the Fallen #3",
-  "v": ""
- },
- {
-  "id": "red-seas-under-red-skies",
-  "title": "Red Seas Under Red Skies",
-  "author": "Scott Lynch",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 632,
-  "cover": {
-   "color": "#4f1f2b",
-   "foil": "#d8b35a",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2007,
-  "series": "Gentleman Bastard #2",
   "v": ""
  },
  {
@@ -5195,27 +5427,6 @@
   "v": ""
  },
  {
-  "id": "blood-of-elves",
-  "title": "Blood of Elves",
-  "author": "Andrzej Sapkowski",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 320,
-  "cover": {
-   "color": "#2a1d14",
-   "foil": "#d8b35a",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1994,
-  "series": "The Witcher Saga #1",
-  "v": ""
- },
- {
   "id": "time-of-contempt",
   "title": "Time of Contempt",
   "author": "Andrzej Sapkowski",
@@ -5297,27 +5508,6 @@
   "readable": false,
   "year": 1999,
   "series": "The Witcher Saga #5",
-  "v": ""
- },
- {
-  "id": "the-voyage-of-the-dawn-treader",
-  "title": "The Voyage of the Dawn Treader",
-  "author": "C.S. Lewis",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 256,
-  "cover": {
-   "color": "#1f3326",
-   "foil": "#dcb46e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1952,
-  "series": "The Chronicles of Narnia",
   "v": ""
  },
  {
