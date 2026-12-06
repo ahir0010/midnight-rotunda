@@ -156,6 +156,110 @@
   "v": "455e9d294f"
  },
  {
+  "id": "assassins-apprentice",
+  "title": "Assassin's Apprentice",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "A royal bastard raised among the stables of Buckkeep is secretly trained as the king's assassin, while raiders who steal people's souls scourge the coast and his own family plots against him.",
+  "tags": [
+   "epic fantasy",
+   "assassins",
+   "royal bastard",
+   "magic",
+   "coming of age"
+  ],
+  "pages": 435,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Boy Called Fitz"
+   },
+   {
+    "title": "The Stable Boy, and the Wit"
+   },
+   {
+    "title": "The King's Man"
+   },
+   {
+    "title": "Chivalry's Death, and Patience"
+   },
+   {
+    "title": "Raiders, the Forged Ones, and the Skill"
+   },
+   {
+    "title": "The Marriage and the Mountain Kingdom"
+   },
+   {
+    "title": "The Wolf Returns"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1415,
+  "kind": "summary",
+  "readable": true,
+  "v": "152bc541f4",
+  "year": 1995,
+  "series": "The Farseer Trilogy #1"
+ },
+ {
+  "id": "assassins-quest",
+  "title": "Assassin's Quest",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "Dead to the world and half a wolf, Fitz sets out to kill the usurper who destroyed him, and is drawn instead into a desperate journey to the mountains, where a king's last act could decide the fate of the Six Duchies.",
+  "tags": [
+   "epic fantasy",
+   "quest",
+   "dragons",
+   "sacrifice",
+   "redemption"
+  ],
+  "pages": 757,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "A Wolf's Mind, A Man's Revenge"
+   },
+   {
+    "title": "Tradeford, and the Command"
+   },
+   {
+    "title": "The Road North"
+   },
+   {
+    "title": "The Skill Road"
+   },
+   {
+    "title": "Verity and the Dragon"
+   },
+   {
+    "title": "The Dragons Wake"
+   },
+   {
+    "title": "After the War"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 992,
+  "kind": "summary",
+  "readable": true,
+  "v": "2206088c2b",
+  "year": 1997,
+  "series": "The Farseer Trilogy #3"
+ },
+ {
   "id": "beggar-prince-ashmoor",
   "title": "The Beggar Prince of Ashmoor",
   "author": "Lorne Avery",
@@ -2109,6 +2213,52 @@
   "v": "f300008454"
  },
  {
+  "id": "royal-assassin",
+  "title": "Royal Assassin",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "Poisoned, crippled and bound to a wolf, the king's bastard returns to a court crumbling around a dying king, where an ambitious prince is sealing the throne for himself, and the only love Fitz has ever known is slipping away.",
+  "tags": [
+   "epic fantasy",
+   "assassins",
+   "betrayal",
+   "court intrigue",
+   "bond"
+  ],
+  "pages": 675,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Return to Buckkeep"
+   },
+   {
+    "title": "A Court in Decline"
+   },
+   {
+    "title": "The Break with Molly"
+   },
+   {
+    "title": "Shrewd's Death"
+   },
+   {
+    "title": "The Dungeon"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1052,
+  "kind": "summary",
+  "readable": true,
+  "v": "17349282c7",
+  "year": 1996,
+  "series": "The Farseer Trilogy #2"
+ },
+ {
   "id": "saddle-of-thorns",
   "title": "A Saddle of Thorns",
   "author": "Joss Harrow",
@@ -3083,69 +3233,6 @@
   "readable": false,
   "year": 2019,
   "series": "Book of the Ancestor #3",
-  "v": ""
- },
- {
-  "id": "assassins-apprentice",
-  "title": "Assassin's Apprentice",
-  "author": "Robin Hobb",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 435,
-  "cover": {
-   "color": "#2a1d14",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1995,
-  "series": "The Farseer Trilogy #1",
-  "v": ""
- },
- {
-  "id": "royal-assassin",
-  "title": "Royal Assassin",
-  "author": "Robin Hobb",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 675,
-  "cover": {
-   "color": "#4a1712",
-   "foil": "#c8c8c0",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1996,
-  "series": "The Farseer Trilogy #2",
-  "v": ""
- },
- {
-  "id": "assassins-quest",
-  "title": "Assassin's Quest",
-  "author": "Robin Hobb",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 757,
-  "cover": {
-   "color": "#3d2a1c",
-   "foil": "#c9a24e",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1997,
-  "series": "The Farseer Trilogy #3",
   "v": ""
  },
  {
