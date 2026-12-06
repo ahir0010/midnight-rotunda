@@ -1611,6 +1611,61 @@
   "v": "e4bacb56d2"
  },
  {
+  "id": "the-fellowship-of-the-ring",
+  "title": "The Fellowship of the Ring",
+  "author": "J.R.R. Tolkien",
+  "genre": "fantasy",
+  "hook": "A birthday party, a stolen ring and a hunted hobbit begin a journey to destroy the most dangerous object in Middle-earth before its maker finds it.",
+  "tags": [
+   "epic fantasy",
+   "quest",
+   "rings",
+   "fellowship",
+   "classic"
+  ],
+  "pages": 423,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Book One, Chapters 1–2: A Long-expected Party, and The Shadow of the Past"
+   },
+   {
+    "title": "Book One, Chapters 3–6: Three is Company, A Short Cut to Mushrooms, A Conspiracy Unmasked, and The Old Forest"
+   },
+   {
+    "title": "Book One, Chapters 7–9: In the House of Tom Bombadil, Fog on the Barrow-downs, and At the Sign of the Prancing Pony"
+   },
+   {
+    "title": "Book One, Chapters 10–12: Strider, A Knife in the Dark, and Flight to the Ford"
+   },
+   {
+    "title": "Book Two, Chapters 1–2: Many Meetings, and The Council of Elrond"
+   },
+   {
+    "title": "Book Two, Chapters 3–5: The Ring Goes South, A Journey in the Dark, and The Bridge of Khazad-dûm"
+   },
+   {
+    "title": "Book Two, Chapters 6–8: Lothlórien, The Mirror of Galadriel, and Farewell to Lórien"
+   },
+   {
+    "title": "Book Two, Chapters 9–10: The Great River, and The Breaking of the Fellowship"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 2172,
+  "kind": "summary",
+  "readable": true,
+  "v": "f1f10efc3c",
+  "year": 1954,
+  "series": "The Lord of the Rings #1"
+ },
+ {
   "id": "the-hobbit",
   "title": "The Hobbit",
   "author": "J.R.R. Tolkien",
@@ -1669,6 +1724,107 @@
   "readable": true,
   "v": "a8628f374b",
   "year": 1937
+ },
+ {
+  "id": "the-return-of-the-king",
+  "title": "The Return of the King",
+  "author": "J.R.R. Tolkien",
+  "genre": "fantasy",
+  "hook": "As the armies of Mordor besiege Gondor, a lost king claims his crown while two exhausted hobbits climb a burning mountain to end the Ring forever.",
+  "tags": [
+   "epic fantasy",
+   "war",
+   "quest",
+   "redemption",
+   "classic"
+  ],
+  "pages": 416,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Book Five, Chapters 1–3: Minas Tirith, The Passing of the Grey Company, and The Muster of Rohan"
+   },
+   {
+    "title": "Book Five, Chapters 4–6: The Siege of Gondor, The Ride of the Rohirrim, and The Battle of the Pelennor Fields"
+   },
+   {
+    "title": "Book Five, Chapters 7–10: The Pyre of Denethor, The Houses of Healing, The Last Debate, and The Black Gate Opens"
+   },
+   {
+    "title": "Book Six, Chapters 1–3: The Tower of Cirith Ungol, The Land of Shadow, and Mount Doom"
+   },
+   {
+    "title": "Book Six, Chapters 4–6: The Field of Cormallen, The Steward and the King, and Many Partings"
+   },
+   {
+    "title": "Book Six, Chapters 7–9: Homeward Bound, The Scouring of the Shire, and The Grey Havens"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1520,
+  "kind": "summary",
+  "readable": true,
+  "v": "bf39407b19",
+  "year": 1955,
+  "series": "The Lord of the Rings #3"
+ },
+ {
+  "id": "the-two-towers",
+  "title": "The Two Towers",
+  "author": "J.R.R. Tolkien",
+  "genre": "fantasy",
+  "hook": "With the Fellowship broken, one band races to save two captured hobbits and a besieged kingdom while two lonely travellers walk deeper into Mordor with a treacherous guide.",
+  "tags": [
+   "epic fantasy",
+   "war",
+   "quest",
+   "rohan",
+   "gollum"
+  ],
+  "pages": 352,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Book Three, Chapters 1–3: The Departure of Boromir, The Riders of Rohan, and The Uruk-hai"
+   },
+   {
+    "title": "Book Three, Chapters 4–5: Treebeard, and The White Rider"
+   },
+   {
+    "title": "Book Three, Chapters 6–7: The King of the Golden Hall, and Helm's Deep"
+   },
+   {
+    "title": "Book Three, Chapters 8–11: The Road to Isengard, Flotsam and Jetsam, The Voice of Saruman, and The Palantír"
+   },
+   {
+    "title": "Book Four, Chapters 1–3: The Taming of Sméagol, The Passage of the Marshes, and The Black Gate is Closed"
+   },
+   {
+    "title": "Book Four, Chapters 4–6: Of Herbs and Stewed Rabbit, The Window on the West, and The Forbidden Pool"
+   },
+   {
+    "title": "Book Four, Chapters 7–10: The Journey to the Cross-roads, The Stairs of Cirith Ungol, Shelob's Lair, and The Choices of Master Samwise"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1793,
+  "kind": "summary",
+  "readable": true,
+  "v": "d795b55d53",
+  "year": 1954,
+  "series": "The Lord of the Rings #2"
  },
  {
   "id": "weight-of-unburied-kings",
@@ -1844,69 +2000,6 @@
   "kind": "original",
   "readable": true,
   "v": "e76b08333f"
- },
- {
-  "id": "the-fellowship-of-the-ring",
-  "title": "The Fellowship of the Ring",
-  "author": "J.R.R. Tolkien",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 423,
-  "cover": {
-   "color": "#2b1d14",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1954,
-  "series": "The Lord of the Rings #1",
-  "v": ""
- },
- {
-  "id": "the-two-towers",
-  "title": "The Two Towers",
-  "author": "J.R.R. Tolkien",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 352,
-  "cover": {
-   "color": "#4f1f2b",
-   "foil": "#d6b974",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1954,
-  "series": "The Lord of the Rings #2",
-  "v": ""
- },
- {
-  "id": "the-return-of-the-king",
-  "title": "The Return of the King",
-  "author": "J.R.R. Tolkien",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 416,
-  "cover": {
-   "color": "#1f3326",
-   "foil": "#dcb46e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1955,
-  "series": "The Lord of the Rings #3",
-  "v": ""
  },
  {
   "id": "the-silmarillion",
