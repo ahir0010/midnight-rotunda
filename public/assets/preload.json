@@ -1,0 +1,226 @@
+{
+ "critical": [
+  {
+   "url": "/assets/textures/black_walnut_veneer_01/diff.ktx2",
+   "bytes": 3213740
+  },
+  {
+   "url": "/assets/textures/black_walnut_veneer_01/nor.ktx2",
+   "bytes": 1662541
+  },
+  {
+   "url": "/assets/textures/black_walnut_veneer_01/arm.ktx2",
+   "bytes": 3967506
+  },
+  {
+   "url": "/assets/textures/brown_leather/diff.ktx2",
+   "bytes": 4489814
+  },
+  {
+   "url": "/assets/textures/brown_leather/nor.ktx2",
+   "bytes": 4432779
+  },
+  {
+   "url": "/assets/textures/brown_leather/arm.ktx2",
+   "bytes": 4979033
+  },
+  {
+   "url": "/assets/textures/herringbone_parquet/diff.ktx2",
+   "bytes": 4442598
+  },
+  {
+   "url": "/assets/textures/herringbone_parquet/nor.ktx2",
+   "bytes": 1586494
+  },
+  {
+   "url": "/assets/textures/herringbone_parquet/arm.ktx2",
+   "bytes": 2357856
+  },
+  {
+   "url": "/assets/textures/marble_01/diff.ktx2",
+   "bytes": 2955269
+  },
+  {
+   "url": "/assets/textures/marble_01/nor.ktx2",
+   "bytes": 1150228
+  },
+  {
+   "url": "/assets/textures/marble_01/arm.ktx2",
+   "bytes": 1469368
+  },
+  {
+   "url": "/assets/textures/marble_tiles/diff.ktx2",
+   "bytes": 3955053
+  },
+  {
+   "url": "/assets/textures/marble_tiles/nor.ktx2",
+   "bytes": 2306248
+  },
+  {
+   "url": "/assets/textures/marble_tiles/arm.ktx2",
+   "bytes": 3392440
+  },
+  {
+   "url": "/assets/textures/metal_plate/diff.ktx2",
+   "bytes": 3831514
+  },
+  {
+   "url": "/assets/textures/metal_plate/nor.ktx2",
+   "bytes": 3167611
+  },
+  {
+   "url": "/assets/textures/metal_plate/arm.ktx2",
+   "bytes": 4812972
+  },
+  {
+   "url": "/assets/textures/plastered_wall/diff.ktx2",
+   "bytes": 3033136
+  },
+  {
+   "url": "/assets/textures/plastered_wall/nor.ktx2",
+   "bytes": 4804248
+  },
+  {
+   "url": "/assets/textures/plastered_wall/arm.ktx2",
+   "bytes": 2456131
+  },
+  {
+   "url": "/assets/textures/smoked_walnut_veneer/diff.ktx2",
+   "bytes": 2892793
+  },
+  {
+   "url": "/assets/textures/smoked_walnut_veneer/nor.ktx2",
+   "bytes": 1403970
+  },
+  {
+   "url": "/assets/textures/smoked_walnut_veneer/arm.ktx2",
+   "bytes": 1866254
+  },
+  {
+   "url": "/assets/textures/white_plaster_02/diff.ktx2",
+   "bytes": 4610591
+  },
+  {
+   "url": "/assets/textures/white_plaster_02/nor.ktx2",
+   "bytes": 4647811
+  },
+  {
+   "url": "/assets/textures/white_plaster_02/arm.ktx2",
+   "bytes": 4102373
+  },
+  {
+   "url": "/basis/basis_transcoder.js",
+   "bytes": 57529
+  },
+  {
+   "url": "/basis/basis_transcoder.wasm",
+   "bytes": 527333
+  },
+  {
+   "url": "/assets/hdri/reading_room_2k.hdr",
+   "bytes": 6353628
+  },
+  {
+   "url": "/assets/baked/hall.glb",
+   "bytes": 2170652
+  },
+  {
+   "url": "/assets/baked/lm_rotunda-shelves.ktx2",
+   "bytes": 3230811
+  },
+  {
+   "url": "/assets/baked/lm_rotunda.ktx2",
+   "bytes": 5601642
+  },
+  {
+   "url": "/assets/baked/lm_vestibule.ktx2",
+   "bytes": 1255876
+  },
+  {
+   "url": "/assets/glb/Chandelier_02.glb",
+   "bytes": 1078024
+  }
+ ],
+ "background": [
+  {
+   "url": "/assets/textures/brown_leather/diff.jpg",
+   "bytes": 2137518
+  },
+  {
+   "url": "/assets/baked/lm_fantasy.ktx2",
+   "bytes": 5748666
+  },
+  {
+   "url": "/assets/baked/lm_sci-fi.ktx2",
+   "bytes": 5901217
+  },
+  {
+   "url": "/assets/glb/antique_estoc.glb",
+   "bytes": 459176
+  },
+  {
+   "url": "/assets/glb/ArmChair_01.glb",
+   "bytes": 1807536
+  },
+  {
+   "url": "/assets/glb/brass_candleholders.glb",
+   "bytes": 2016596
+  },
+  {
+   "url": "/assets/glb/desk_lamp_arm_01.glb",
+   "bytes": 1306800
+  },
+  {
+   "url": "/assets/glb/dutch_ship_medium.glb",
+   "bytes": 1831416
+  },
+  {
+   "url": "/assets/glb/kite_shield.glb",
+   "bytes": 766976
+  },
+  {
+   "url": "/assets/glb/large_castle_door.glb",
+   "bytes": 2447668
+  },
+  {
+   "url": "/assets/glb/magnifying_glass_01.glb",
+   "bytes": 132036
+  },
+  {
+   "url": "/assets/glb/mantel_clock_01.glb",
+   "bytes": 388256
+  },
+  {
+   "url": "/assets/glb/marble_bust_01.glb",
+   "bytes": 373432
+  },
+  {
+   "url": "/assets/glb/ornate_medieval_dagger.glb",
+   "bytes": 386740
+  },
+  {
+   "url": "/assets/glb/round_spectacles.glb",
+   "bytes": 307460
+  },
+  {
+   "url": "/assets/glb/seadogs_compass.glb",
+   "bytes": 519640
+  },
+  {
+   "url": "/assets/glb/vintage_grandfather_clock_01.glb",
+   "bytes": 852076
+  },
+  {
+   "url": "/assets/glb/vintage_oil_lamp.glb",
+   "bytes": 292384
+  },
+  {
+   "url": "/assets/glb/WoodenTable_02.glb",
+   "bytes": 651424
+  },
+  {
+   "url": "/assets/glb/wooden_ladder.glb",
+   "bytes": 459464
+  }
+ ]
+}

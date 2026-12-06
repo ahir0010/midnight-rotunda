@@ -1,0 +1,9 @@
+node_modules
+dist
+.cache
+shots
+*.blend1
+blender/in
+public/assets/baked/hall.raw.glb
+public/assets/baked/lm_*.png
+.claude/

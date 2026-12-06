@@ -1,0 +1,45 @@
+<!doctype html><meta charset="utf-8"><title>Page curl prototype</title>
+<style>body{margin:0;background:#1a1510;display:grid;place-items:center;height:100vh;font-family:sans-serif;color:#ccc}#wrap{width:900px;height:590px;touch-action:none;cursor:grab}button{margin:6px}</style>
+<div><div id="wrap"></div><div style="text-align:center"><button id="prev">Turn back</button><button id="next">Turn page</button> drag any point on the right page; try a corner diagonally</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// Cylinder page curl (Apple Books style). See HANDOVER.md for how this should be integrated into src/ui/Reader.tsx.
+const PW=1,PH=1.3,el=document.getElementById('wrap'),VW=900,VH=590;
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});renderer.setPixelRatio(Math.min(2,devicePixelRatio));renderer.setSize(VW,VH);el.appendChild(renderer.domElement);
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(24,VW/VH,0.1,50);cam.position.set(0,0.65,6.4);cam.lookAt(0,0.65,0);
+const pages=[["Chapter 2","Kharrow did not waste anything, including its unwanted cadets. Because Mara could read the old script, Hollis assigned her to the records room between drills."],["","She shared the work with Ilka Senn, a quiet northern girl who had lost two fingers to frostbite and could not grip a lance."],["","On the fourth week Mara was given the working copy of the Accord to rebind. She knew within a page that it was wrong."],["Chapter 3","On the first clear day of spring the first-years were marched onto the Choosing Field. Twenty-six cadets remained."],["","There were nineteen young dragons on the cliffs who had not yet bonded. Everyone could count."],["","The last dragon down was not young. It was enormous and the colour of cold ash, one eye clouded white."]];
+function tex(i,left){const c=document.createElement('canvas');c.width=900;c.height=1170;const x=c.getContext('2d');x.fillStyle='#efe6cf';x.fillRect(0,0,900,1170);
+ const g=x.createLinearGradient(left?900:0,0,left?780:120,0);g.addColorStop(0,'rgba(80,55,25,0.28)');g.addColorStop(1,'rgba(80,55,25,0)');x.fillStyle=g;x.fillRect(0,0,900,1170);
+ const p=pages[((i%pages.length)+pages.length)%pages.length];x.fillStyle='#2a2018';x.textBaseline='top';let y=110;
+ if(p[0]){x.font='500 46px Georgia,serif';x.textAlign='center';x.fillText(p[0],450,y);y+=110;}
+ x.font='34px Georgia,serif';x.textAlign='left';let line='';for(const w of p[1].split(' ')){const t=line?line+' '+w:w;if(x.measureText(t).width>720&&line){x.fillText(line,90,y);y+=56;line=w;}else line=t;}x.fillText(line,90,y);
+ x.font='italic 26px Georgia,serif';x.fillStyle='#7a6650';x.textAlign='center';x.fillText(String(i+1),450,1080);const t=new THREE.CanvasTexture(c);t.anisotropy=8;return t;}
+let idx=0;const geo=new THREE.PlaneGeometry(PW,PH,80,80);geo.translate(PW/2,PH/2,0);
+const flatV=`varying vec2 vUv;varying vec2 vP;void main(){vUv=uv;vP=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
+const underF=`uniform sampler2D map;uniform vec2 uA,uN;uniform float uR,uOn;varying vec2 vUv;varying vec2 vP;void main(){vec3 c=texture2D(map,vUv).rgb;float d=dot(vP-uA,uN);float s=uOn*smoothstep(-0.01,0.04,d)*exp(-max(d,0.)*2.6)*0.55;gl_FragColor=vec4(c*(1.-s),1.);}`;
+const curlV=`uniform vec2 uA,uN;uniform float uR;varying vec2 vUv;varying float vTh;void main(){vUv=uv;vec2 P=position.xy;float d=dot(P-uA,uN);vec3 p=vec3(P,0.);float th=0.;
+ if(d>0.){th=d/uR;if(th<3.14159){p.xy=P-uN*d+uN*uR*sin(th);p.z=uR*(1.-cos(th));}else{p.xy=P-uN*(2.*d-3.14159*uR);p.z=2.*uR;th=3.14159;}}vTh=th;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`;
+const curlF=`uniform sampler2D front,back;varying vec2 vUv;varying float vTh;void main(){float c=cos(vTh);vec3 col;
+ if(gl_FrontFacing){col=texture2D(front,vUv).rgb*(0.62+0.38*max(c,0.));float hl=exp(-pow((vTh-1.0)*2.2,2.));col+=vec3(0.10,0.09,0.07)*hl;}
+ else{vec2 u=vec2(1.-vUv.x,vUv.y);col=mix(texture2D(back,u).rgb,texture2D(front,vUv).rgb,0.07)*0.93*(0.66+0.34*max(-c,0.));}gl_FragColor=vec4(col,1.);}`;
+const U={uA:{value:new THREE.Vector2(9,0)},uN:{value:new THREE.Vector2(1,0)},uR:{value:0.15}};
+const leftM=new THREE.MeshBasicMaterial({map:tex(0,true)});const left=new THREE.Mesh(new THREE.PlaneGeometry(PW,PH),leftM);left.position.set(-PW/2,PH/2,-0.002);scene.add(left);
+const underM=new THREE.ShaderMaterial({uniforms:{map:{value:tex(3,false)},uA:U.uA,uN:U.uN,uR:U.uR,uOn:{value:0}},vertexShader:flatV,fragmentShader:underF});const under=new THREE.Mesh(geo,underM);under.position.z=-0.001;scene.add(under);
+const curlM=new THREE.ShaderMaterial({uniforms:{front:{value:tex(1,false)},back:{value:tex(2,true)},uA:U.uA,uN:U.uN,uR:U.uR},vertexShader:curlV,fragmentShader:curlF,side:THREE.DoubleSide});scene.add(new THREE.Mesh(geo,curlM));
+function setTex(){leftM.map=tex(idx,true);underM.uniforms.map.value=tex(idx+3,false);curlM.uniforms.front.value=tex(idx+1,false);curlM.uniforms.back.value=tex(idx+2,true);leftM.needsUpdate=true;}
+let C=new THREE.Vector2(PW,0.2),D=C.clone();
+function apply(){let dv=new THREE.Vector2().subVectors(C,D);if(dv.length()<1e-4){U.uA.value.set(9,0);underM.uniforms.uOn.value=0;return;}
+ const S=new THREE.Vector2(0,C.y),r=D.clone().sub(S);if(r.length()>PW){r.setLength(PW);D.copy(S).add(r);dv.subVectors(C,D);}
+ const n=dv.clone().normalize(),prog=Math.min(1,dv.length()/(2*PW)),R=Math.max(0.05,0.2*(1-prog*0.8));U.uR.value=R;U.uN.value.copy(n);U.uA.value.copy(C).addScaledVector(n,-(dv.length()+Math.PI*R)/2);underM.uniforms.uOn.value=1;}
+function draw(){apply();renderer.render(scene,cam);}
+const ray=new THREE.Raycaster(),plane=new THREE.Plane(new THREE.Vector3(0,0,1),0),hit=new THREE.Vector3();
+function toPage(e){const r=renderer.domElement.getBoundingClientRect();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),cam);ray.ray.intersectPlane(plane,hit);return new THREE.Vector2(hit.x,hit.y);}
+let drag=false,grabOff=new THREE.Vector2(),lastX=0,vx=0,anim=0;
+function animate(to,dur,done){cancelAnimationFrame(anim);const from=D.clone(),t0=performance.now();const step=n=>{const k=Math.min(1,(n-t0)/dur),e=1-Math.pow(1-k,3);D.lerpVectors(from,to,e);draw();if(k<1)anim=requestAnimationFrame(step);else if(done)done();};anim=requestAnimationFrame(step);}
+el.addEventListener('pointerdown',e=>{const p=toPage(e);if(p.x<0.05||p.x>PW||p.y<0||p.y>PH)return;cancelAnimationFrame(anim);drag=true;el.setPointerCapture(e.pointerId);C.set(PW,p.y<PH*0.3?0:p.y>PH*0.7?PH:p.y);grabOff.subVectors(C,p);D.copy(C);lastX=e.clientX;vx=0;});
+el.addEventListener('pointermove',e=>{if(!drag)return;D.copy(toPage(e)).add(grabOff);vx=vx*0.6+(e.clientX-lastX)*0.4;lastX=e.clientX;draw();});
+el.addEventListener('pointerup',()=>{if(!drag)return;drag=false;if(vx<-3||D.x<PW*0.35)animate(new THREE.Vector2(-PW,C.y),420,()=>{idx+=2;setTex();D.copy(C);draw();});else animate(C.clone(),300);});
+function auto(dir){cancelAnimationFrame(anim);if(dir<0){if(idx<2)return;idx-=2;setTex();}C.set(PW,0.08);const t0=performance.now();
+ const step=n=>{const k=Math.min(1,(n-t0)/850),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,f=dir>0?e:1-e;D.set(PW-2*PW*f,0.08+0.32*Math.sin(f*Math.PI));draw();if(k<1)anim=requestAnimationFrame(step);else{if(dir>0){idx+=2;setTex();}D.copy(C);draw();}};anim=requestAnimationFrame(step);}
+document.getElementById('next').onclick=()=>auto(1);document.getElementById('prev').onclick=()=>auto(-1);draw();
+</script>

@@ -1,0 +1,32 @@
+{
+ "rotunda": {
+  "scale": 0.23667700588703156,
+  "size": 4096,
+  "samples": 320,
+  "seconds": 71.5
+ },
+ "vestibule": {
+  "scale": 0.6707200407981873,
+  "size": 2048,
+  "samples": 320,
+  "seconds": 18.8
+ },
+ "fantasy": {
+  "scale": 0.13794037699699402,
+  "size": 4096,
+  "samples": 320,
+  "seconds": 96.4
+ },
+ "sci-fi": {
+  "scale": 0.1401747763156891,
+  "size": 4096,
+  "samples": 320,
+  "seconds": 97.4
+ },
+ "rotunda-shelves": {
+  "scale": 0.19290433824062347,
+  "size": 4096,
+  "samples": 320,
+  "seconds": 40.5
+ }
+}

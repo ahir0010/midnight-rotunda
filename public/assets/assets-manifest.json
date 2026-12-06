@@ -1,0 +1,216 @@
+[
+  {
+    "type": "texture",
+    "id": "smoked_walnut_veneer",
+    "use": "Shelving carcasses, wainscot",
+    "url": "https://polyhaven.com/a/smoked_walnut_veneer",
+    "license": "CC0"
+  },
+  {
+    "type": "texture",
+    "id": "black_walnut_veneer_01",
+    "use": "Shelf boards, desks",
+    "url": "https://polyhaven.com/a/black_walnut_veneer_01",
+    "license": "CC0"
+  },
+  {
+    "type": "texture",
+    "id": "herringbone_parquet",
+    "use": "Wing floors",
+    "url": "https://polyhaven.com/a/herringbone_parquet",
+    "license": "CC0"
+  },
+  {
+    "type": "texture",
+    "id": "marble_01",
+    "use": "Rotunda floor inlay",
+    "url": "https://polyhaven.com/a/marble_01",
+    "license": "CC0"
+  },
+  {
+    "type": "texture",
+    "id": "marble_tiles",
+    "use": "Rotunda floor ring",
+    "url": "https://polyhaven.com/a/marble_tiles",
+    "license": "CC0"
+  },
+  {
+    "type": "texture",
+    "id": "plastered_wall",
+    "use": "Walls",
+    "url": "https://polyhaven.com/a/plastered_wall",
+    "license": "CC0"
+  },
+  {
+    "type": "texture",
+    "id": "white_plaster_02",
+    "use": "Dome and vaults",
+    "url": "https://polyhaven.com/a/white_plaster_02",
+    "license": "CC0"
+  },
+  {
+    "type": "texture",
+    "id": "brown_leather",
+    "use": "Book covers (leather)",
+    "url": "https://polyhaven.com/a/brown_leather",
+    "license": "CC0"
+  },
+  {
+    "type": "texture",
+    "id": "metal_plate",
+    "use": "Brass wear (roughness only)",
+    "url": "https://polyhaven.com/a/metal_plate",
+    "license": "CC0"
+  },
+  {
+    "type": "model",
+    "id": "Chandelier_02",
+    "use": "Rotunda chandeliers",
+    "url": "https://polyhaven.com/a/Chandelier_02",
+    "license": "CC0",
+    "file": "glb/Chandelier_02.glb"
+  },
+  {
+    "type": "model",
+    "id": "desk_lamp_arm_01",
+    "use": "Reading-desk lamps",
+    "url": "https://polyhaven.com/a/desk_lamp_arm_01",
+    "license": "CC0",
+    "file": "glb/desk_lamp_arm_01.glb"
+  },
+  {
+    "type": "model",
+    "id": "vintage_grandfather_clock_01",
+    "use": "Rotunda clock",
+    "url": "https://polyhaven.com/a/vintage_grandfather_clock_01",
+    "license": "CC0",
+    "file": "glb/vintage_grandfather_clock_01.glb"
+  },
+  {
+    "type": "model",
+    "id": "WoodenTable_02",
+    "use": "Reading tables",
+    "url": "https://polyhaven.com/a/WoodenTable_02",
+    "license": "CC0",
+    "file": "glb/WoodenTable_02.glb"
+  },
+  {
+    "type": "model",
+    "id": "ArmChair_01",
+    "use": "Reading chairs",
+    "url": "https://polyhaven.com/a/ArmChair_01",
+    "license": "CC0",
+    "file": "glb/ArmChair_01.glb"
+  },
+  {
+    "type": "model",
+    "id": "large_castle_door",
+    "use": "Great doors",
+    "url": "https://polyhaven.com/a/large_castle_door",
+    "license": "CC0",
+    "file": "glb/large_castle_door.glb"
+  },
+  {
+    "type": "model",
+    "id": "marble_bust_01",
+    "use": "Busts in niches",
+    "url": "https://polyhaven.com/a/marble_bust_01",
+    "license": "CC0",
+    "file": "glb/marble_bust_01.glb"
+  },
+  {
+    "type": "model",
+    "id": "brass_candleholders",
+    "use": "Desk props",
+    "url": "https://polyhaven.com/a/brass_candleholders",
+    "license": "CC0",
+    "file": "glb/brass_candleholders.glb"
+  },
+  {
+    "type": "model",
+    "id": "magnifying_glass_01",
+    "use": "Desk props",
+    "url": "https://polyhaven.com/a/magnifying_glass_01",
+    "license": "CC0",
+    "file": "glb/magnifying_glass_01.glb"
+  },
+  {
+    "type": "model",
+    "id": "round_spectacles",
+    "use": "Desk props",
+    "url": "https://polyhaven.com/a/round_spectacles",
+    "license": "CC0",
+    "file": "glb/round_spectacles.glb"
+  },
+  {
+    "type": "model",
+    "id": "seadogs_compass",
+    "use": "Salt & Sorcery prop",
+    "url": "https://polyhaven.com/a/seadogs_compass",
+    "license": "CC0",
+    "file": "glb/seadogs_compass.glb"
+  },
+  {
+    "type": "model",
+    "id": "dutch_ship_medium",
+    "use": "Salt & Sorcery centrepiece",
+    "url": "https://polyhaven.com/a/dutch_ship_medium",
+    "license": "CC0",
+    "file": "glb/dutch_ship_medium.glb"
+  },
+  {
+    "type": "model",
+    "id": "antique_estoc",
+    "use": "Crowns of Thorn prop",
+    "url": "https://polyhaven.com/a/antique_estoc",
+    "license": "CC0",
+    "file": "glb/antique_estoc.glb"
+  },
+  {
+    "type": "model",
+    "id": "kite_shield",
+    "use": "Wings & War prop",
+    "url": "https://polyhaven.com/a/kite_shield",
+    "license": "CC0",
+    "file": "glb/kite_shield.glb"
+  },
+  {
+    "type": "model",
+    "id": "ornate_medieval_dagger",
+    "use": "Silk & Shadow prop",
+    "url": "https://polyhaven.com/a/ornate_medieval_dagger",
+    "license": "CC0",
+    "file": "glb/ornate_medieval_dagger.glb"
+  },
+  {
+    "type": "model",
+    "id": "vintage_oil_lamp",
+    "use": "Shelf-end lamps",
+    "url": "https://polyhaven.com/a/vintage_oil_lamp",
+    "license": "CC0",
+    "file": "glb/vintage_oil_lamp.glb"
+  },
+  {
+    "type": "model",
+    "id": "wooden_ladder",
+    "use": "Library ladders",
+    "url": "https://polyhaven.com/a/wooden_ladder",
+    "license": "CC0",
+    "file": "glb/wooden_ladder.glb"
+  },
+  {
+    "type": "model",
+    "id": "mantel_clock_01",
+    "use": "Desk clock",
+    "url": "https://polyhaven.com/a/mantel_clock_01",
+    "license": "CC0",
+    "file": "glb/mantel_clock_01.glb"
+  },
+  {
+    "type": "hdri",
+    "id": "reading_room",
+    "use": "Environment reflections",
+    "url": "https://polyhaven.com/a/reading_room",
+    "license": "CC0"
+  }
+]

@@ -1,0 +1,8679 @@
+[
+ {
+  "id": "ambassadors-shadow",
+  "title": "The Ambassador's Shadow",
+  "author": "Clio Merrin",
+  "genre": "fantasy",
+  "hook": "A body double for a foreign ambassador learns her original is already dead.",
+  "tags": [
+   "doubles",
+   "diplomacy",
+   "identity",
+   "spies"
+  ],
+  "pages": 154,
+  "cover": {
+   "color": "#263347",
+   "foil": "#d5b878",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Double"
+   },
+   {
+    "title": "The Body"
+   },
+   {
+    "title": "Being Vashti"
+   },
+   {
+    "title": "Not Even D"
+   },
+   {
+    "title": "The Last Session"
+   },
+   {
+    "title": "Shadow"
+   }
+  ],
+  "words": 1166,
+  "kind": "original",
+  "readable": true,
+  "v": "10c8410f1d"
+ },
+ {
+  "id": "ashen-wing-accord",
+  "title": "The Ashen Wing Accord",
+  "author": "Seren Vale",
+  "genre": "fantasy",
+  "hook": "At Kharrow War College, half the first-years die before the dragons choose. Mara was raised to be a scribe. The dragons do not care.",
+  "tags": [
+   "dragon riders",
+   "war college",
+   "enemies to allies",
+   "found family"
+  ],
+  "pages": 184,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Crossing at Kharrow"
+   },
+   {
+    "title": "Ink and Ash"
+   },
+   {
+    "title": "The Choosing Field"
+   },
+   {
+    "title": "A Scribe Among Blades"
+   },
+   {
+    "title": "What the Wyrm Remembers"
+   },
+   {
+    "title": "The Accord Clause"
+   },
+   {
+    "title": "Fire Over Vey"
+   },
+   {
+    "title": "The Ashen Wing"
+   }
+  ],
+  "words": 2850,
+  "kind": "original",
+  "readable": true,
+  "v": "455e9d294f"
+ },
+ {
+  "id": "beggar-prince-ashmoor",
+  "title": "The Beggar Prince of Ashmoor",
+  "author": "Lorne Avery",
+  "genre": "fantasy",
+  "hook": "A deposed prince runs the city's thieves' guild, and plans to steal back his kingdom one deed at a time.",
+  "tags": [
+   "heist",
+   "thieves guild",
+   "deposed royalty",
+   "long con"
+  ],
+  "pages": 182,
+  "cover": {
+   "color": "#2b2416",
+   "foil": "#c8a356",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Cellar Court"
+   },
+   {
+    "title": "Deed by Deed"
+   },
+   {
+    "title": "The First Deed"
+   },
+   {
+    "title": "The Thief-Taker"
+   },
+   {
+    "title": "The Vault"
+   },
+   {
+    "title": "The Beggar King"
+   }
+  ],
+  "words": 1171,
+  "kind": "original",
+  "readable": true,
+  "v": "76ee4896ab"
+ },
+ {
+  "id": "black-tide-holloway",
+  "title": "Black Tide at Holloway Point",
+  "author": "Agnes Merrow",
+  "genre": "fantasy",
+  "hook": "The tide comes in black once a decade and takes the memories of everyone it touches.",
+  "tags": [
+   "memory",
+   "coastal horror",
+   "mystery",
+   "community"
+  ],
+  "pages": 148,
+  "cover": {
+   "color": "#121c22",
+   "foil": "#c8aa66",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Ten Years"
+   },
+   {
+    "title": "The Night"
+   },
+   {
+    "title": "What Was Taken"
+   },
+   {
+    "title": "The Archive"
+   },
+   {
+    "title": "The Deep Water"
+   },
+   {
+    "title": "Margaret"
+   },
+   {
+    "title": "Remembering"
+   }
+  ],
+  "words": 1282,
+  "kind": "original",
+  "readable": true,
+  "v": "e39e297410"
+ },
+ {
+  "id": "brine-witchs-daughter",
+  "title": "The Brine Witch's Daughter",
+  "author": "Morwen Kell",
+  "genre": "fantasy",
+  "hook": "A girl inherits her mother's bargain with the tide, and the tide wants its due.",
+  "tags": [
+   "sea witch",
+   "inheritance",
+   "bargains",
+   "coastal village"
+  ],
+  "pages": 150,
+  "cover": {
+   "color": "#163238",
+   "foil": "#ccad66",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Inheritance"
+   },
+   {
+    "title": "The Bargain"
+   },
+   {
+    "title": "The Village"
+   },
+   {
+    "title": "The First Storm"
+   },
+   {
+    "title": "The Tide's Due"
+   },
+   {
+    "title": "Full Moon"
+   },
+   {
+    "title": "The Brine Witch"
+   }
+  ],
+  "words": 1171,
+  "kind": "original",
+  "readable": true,
+  "v": "e55b8d44ff"
+ },
+ {
+  "id": "cipher-in-lace",
+  "title": "A Cipher in Lace",
+  "author": "Fenna Lisle",
+  "genre": "fantasy",
+  "hook": "A lacemaker's patterns carry a rebellion's letters, until one pattern goes missing.",
+  "tags": [
+   "rebellion",
+   "codes",
+   "craft",
+   "occupation"
+  ],
+  "pages": 152,
+  "cover": {
+   "color": "#2c3440",
+   "foil": "#d8be80",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Lace of Bruel"
+   },
+   {
+    "title": "The Missing Sample"
+   },
+   {
+    "title": "Captain Reis"
+   },
+   {
+    "title": "The Lacemakers"
+   },
+   {
+    "title": "What Reis Wanted"
+   },
+   {
+    "title": "The Last Pattern"
+   }
+  ],
+  "words": 1199,
+  "kind": "original",
+  "readable": true,
+  "v": "e9a7e1114e"
+ },
+ {
+  "id": "courtesans-ledger",
+  "title": "The Courtesan's Ledger",
+  "author": "Isolde Wren",
+  "genre": "fantasy",
+  "hook": "A retired courtesan holds the debts of the whole court, and the secret of who poisoned the old king.",
+  "tags": [
+   "courtesan",
+   "blackmail",
+   "murder mystery",
+   "power"
+  ],
+  "pages": 168,
+  "cover": {
+   "color": "#4a1a2a",
+   "foil": "#dcbc7c",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The House on Lantern Street"
+   },
+   {
+    "title": "Three Visitors"
+   },
+   {
+    "title": "The Supper"
+   },
+   {
+    "title": "The Ledger's Debts"
+   },
+   {
+    "title": "The Regency Council"
+   },
+   {
+    "title": "Paid in Full"
+   }
+  ],
+  "words": 1258,
+  "kind": "original",
+  "readable": true,
+  "v": "ae00a72b70"
+ },
+ {
+  "id": "crown-of-broken-saints",
+  "title": "Crown of Broken Saints",
+  "author": "Aldric Fenn",
+  "genre": "fantasy",
+  "hook": "Exiled at ten, the heir of Caldor returns at seventeen with a debt to a god of rot and a list of nine names.",
+  "tags": [
+   "grimdark",
+   "revenge",
+   "antihero",
+   "dark gods"
+  ],
+  "pages": 196,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#b8903f",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Ninth Name"
+   },
+   {
+    "title": "Roads of Caldor"
+   },
+   {
+    "title": "The Rot-God's Ledger"
+   },
+   {
+    "title": "A Saint in Chains"
+   },
+   {
+    "title": "Fenmarch"
+   },
+   {
+    "title": "The Crowned Dead"
+   },
+   {
+    "title": "Seven Names Left"
+   },
+   {
+    "title": "Crown of Broken Saints"
+   }
+  ],
+  "words": 2568,
+  "kind": "original",
+  "readable": true,
+  "v": "0c5738697c"
+ },
+ {
+  "id": "crown-of-wolves-teeth",
+  "title": "A Crown of Wolves' Teeth",
+  "author": "Brenna Coyle",
+  "genre": "fantasy",
+  "hook": "The northern queen pays her war band in teeth; her own are next.",
+  "tags": [
+   "northern clans",
+   "warrior queen",
+   "blood price",
+   "grimdark"
+  ],
+  "pages": 158,
+  "cover": {
+   "color": "#262a2e",
+   "foil": "#c4a35a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Tooth Price"
+   },
+   {
+    "title": "The Southern Walls"
+   },
+   {
+    "title": "Thirty-Two"
+   },
+   {
+    "title": "The Embassy"
+   },
+   {
+    "title": "The Thaw"
+   },
+   {
+    "title": "Wolves' Teeth"
+   }
+  ],
+  "words": 1187,
+  "kind": "original",
+  "readable": true,
+  "v": "33ede5310b"
+ },
+ {
+  "id": "emberbound",
+  "title": "Emberbound",
+  "author": "Ilse Marrow",
+  "genre": "fantasy",
+  "hook": "Her dragon's heart is failing; the only heart strong enough to replace it beats in her rival's chest.",
+  "tags": [
+   "dragon bond",
+   "rivals",
+   "heart magic",
+   "moral cost"
+  ],
+  "pages": 162,
+  "cover": {
+   "color": "#6b2a0e",
+   "foil": "#e3c06a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "A Slowing Drum"
+   },
+   {
+    "title": "The Bonesetters of Hale"
+   },
+   {
+    "title": "Corran Thane"
+   },
+   {
+    "title": "Trials in the Cinder Ring"
+   },
+   {
+    "title": "The Surgeon-Priest"
+   },
+   {
+    "title": "Two Hearts, One Fire"
+   },
+   {
+    "title": "Emberbound"
+   }
+  ],
+  "words": 2191,
+  "kind": "original",
+  "readable": true,
+  "v": "c7ccbcd6e5"
+ },
+ {
+  "id": "gallows-regent",
+  "title": "The Gallows Regent",
+  "author": "Mirela Stroud",
+  "genre": "fantasy",
+  "hook": "A hangman's apprentice is crowned by mistake, and decides to keep it.",
+  "tags": [
+   "impostor",
+   "black comedy",
+   "power",
+   "grimdark"
+  ],
+  "pages": 160,
+  "cover": {
+   "color": "#2e2420",
+   "foil": "#c9a356",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Wrong Neck"
+   },
+   {
+    "title": "Velvet"
+   },
+   {
+    "title": "The Council"
+   },
+   {
+    "title": "The Regent Returns"
+   },
+   {
+    "title": "The Siege of Morrant"
+   },
+   {
+    "title": "Gallows Regent"
+   }
+  ],
+  "words": 1195,
+  "kind": "original",
+  "readable": true,
+  "v": "6b519bdde1"
+ },
+ {
+  "id": "glass-cartographer",
+  "title": "The Glass Cartographer",
+  "author": "Lio Danvers",
+  "genre": "fantasy",
+  "hook": "Her maps don't record the land, they rewrite it. Three kingdoms want her ink.",
+  "tags": [
+   "map magic",
+   "political chess",
+   "heist",
+   "court"
+  ],
+  "pages": 188,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#d6c08a",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "A River That Moved"
+   },
+   {
+    "title": "Three Envoys"
+   },
+   {
+    "title": "The Ink of Ostrel"
+   },
+   {
+    "title": "A Border Drawn in Blood"
+   },
+   {
+    "title": "The Glass Atlas"
+   },
+   {
+    "title": "The Unmapped Room"
+   },
+   {
+    "title": "Terra Rescripta"
+   },
+   {
+    "title": "The Glass Cartographer"
+   }
+  ],
+  "words": 2185,
+  "kind": "original",
+  "readable": true,
+  "v": "09d3c1bec7"
+ },
+ {
+  "id": "hollow-kings-road",
+  "title": "The Hollow King's Road",
+  "author": "Tomas Greve",
+  "genre": "fantasy",
+  "hook": "Mercenaries are paid to haul a dead king across a continent. The corpse still gives orders.",
+  "tags": [
+   "mercenaries",
+   "road epic",
+   "undead",
+   "black humour"
+  ],
+  "pages": 172,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Contract"
+   },
+   {
+    "title": "His Majesty Is Displeased"
+   },
+   {
+    "title": "The Salt Fords"
+   },
+   {
+    "title": "Desertion"
+   },
+   {
+    "title": "A Court of Crows"
+   },
+   {
+    "title": "The Long Thaw"
+   },
+   {
+    "title": "The Hollow King's Road"
+   }
+  ],
+  "words": 2244,
+  "kind": "original",
+  "readable": true,
+  "v": "26045ba108"
+ },
+ {
+  "id": "hollow-spur",
+  "title": "The Hollow Spur",
+  "author": "Anneke Dorr",
+  "genre": "fantasy",
+  "hook": "A disgraced farrier's daughter mends a war-dragon's broken wing, and the army drafts her to fly it.",
+  "tags": [
+   "dragon riders",
+   "underdog",
+   "healing",
+   "war"
+  ],
+  "pages": 148,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#d4ad5a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Iron and Hide"
+   },
+   {
+    "title": "Splint and Rivet"
+   },
+   {
+    "title": "Drafted"
+   },
+   {
+    "title": "The Iron Wing"
+   },
+   {
+    "title": "The Snapped Spur"
+   },
+   {
+    "title": "Forged True"
+   }
+  ],
+  "words": 1281,
+  "kind": "original",
+  "readable": true,
+  "v": "e15b703271"
+ },
+ {
+  "id": "hostage-prince-seravel",
+  "title": "The Hostage Prince of Seravel",
+  "author": "Lucan Thorne",
+  "genre": "fantasy",
+  "hook": "Raised as a hostage at an enemy court, a prince must decide which crown to betray.",
+  "tags": [
+   "hostage",
+   "divided loyalty",
+   "court politics",
+   "coming of age"
+  ],
+  "pages": 176,
+  "cover": {
+   "color": "#283a32",
+   "foil": "#d6ba7a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Exchange"
+   },
+   {
+    "title": "The Letter"
+   },
+   {
+    "title": "Two Families"
+   },
+   {
+    "title": "The Second Letter"
+   },
+   {
+    "title": "Which Crown"
+   },
+   {
+    "title": "Remember Who You Are"
+   }
+  ],
+  "words": 1215,
+  "kind": "original",
+  "readable": true,
+  "v": "7a96b658e2"
+ },
+ {
+  "id": "iron-fledgling",
+  "title": "The Iron Fledgling",
+  "author": "Piet Sallow",
+  "genre": "fantasy",
+  "hook": "A clockmaker builds a mechanical dragon for the cadet the real ones rejected.",
+  "tags": [
+   "clockwork",
+   "outsider",
+   "invention",
+   "war college"
+  ],
+  "pages": 158,
+  "cover": {
+   "color": "#2a2e33",
+   "foil": "#c9a85e",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Unchosen"
+   },
+   {
+    "title": "The Bones"
+   },
+   {
+    "title": "The Trials"
+   },
+   {
+    "title": "The Workshop Wing"
+   },
+   {
+    "title": "The Wild One"
+   },
+   {
+    "title": "Wound"
+   }
+  ],
+  "words": 1152,
+  "kind": "original",
+  "readable": true,
+  "v": "93ebde333e"
+ },
+ {
+  "id": "kelp-crown",
+  "title": "Kelp Crown",
+  "author": "Sorcha Bly",
+  "genre": "fantasy",
+  "hook": "The kingdom under the waves needs a queen from the land; they've chosen a drowned fisherwoman.",
+  "tags": [
+   "undersea kingdom",
+   "reluctant queen",
+   "drowning",
+   "politics"
+  ],
+  "pages": 166,
+  "cover": {
+   "color": "#183a34",
+   "foil": "#cfb06a",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Drowned"
+   },
+   {
+    "title": "The Kingdom of Under"
+   },
+   {
+    "title": "The Kelp Crown"
+   },
+   {
+    "title": "The Fleets"
+   },
+   {
+    "title": "Home"
+   },
+   {
+    "title": "The House of Abyss"
+   },
+   {
+    "title": "The Treaty of the Tideline"
+   }
+  ],
+  "words": 1232,
+  "kind": "original",
+  "readable": true,
+  "v": "cf69c2d495"
+ },
+ {
+  "id": "knives-winter-throne",
+  "title": "Knives for the Winter Throne",
+  "author": "Gareth Penhallow",
+  "genre": "fantasy",
+  "hook": "Seven assassins are hired to kill the same queen on the same night.",
+  "tags": [
+   "assassins",
+   "ensemble",
+   "one night",
+   "betrayal"
+  ],
+  "pages": 170,
+  "cover": {
+   "color": "#22303c",
+   "foil": "#d0b06a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Seven Contracts"
+   },
+   {
+    "title": "The Cook, the Priest and the Fiddler"
+   },
+   {
+    "title": "The Seventh"
+   },
+   {
+    "title": "The Queen"
+   },
+   {
+    "title": "The Feast"
+   },
+   {
+    "title": "The Winter Throne"
+   }
+  ],
+  "words": 1202,
+  "kind": "original",
+  "readable": true,
+  "v": "ffa55f8164"
+ },
+ {
+  "id": "lamps-sunken-road",
+  "title": "Lamps of the Sunken Road",
+  "author": "Edvard Moll",
+  "genre": "fantasy",
+  "hook": "A road under the sea appears every hundred years at low tide, and the dead walk it home.",
+  "tags": [
+   "ghosts",
+   "tidal road",
+   "grief",
+   "pilgrimage"
+  ],
+  "pages": 144,
+  "cover": {
+   "color": "#1c2c38",
+   "foil": "#ceb072",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Lantern Keeper"
+   },
+   {
+    "title": "The Road"
+   },
+   {
+    "title": "Lighting"
+   },
+   {
+    "title": "Tomas"
+   },
+   {
+    "title": "Third Night"
+   },
+   {
+    "title": "Home"
+   },
+   {
+    "title": "The Lamps"
+   }
+  ],
+  "words": 1159,
+  "kind": "original",
+  "readable": true,
+  "v": "cc987a7856"
+ },
+ {
+  "id": "lantern-below",
+  "title": "The Lantern Below",
+  "author": "Edda Quill",
+  "genre": "fantasy",
+  "hook": "Beneath the city of Vossk a lighthouse burns downward; its keeper is missing and something is climbing toward the light.",
+  "tags": [
+   "eldritch",
+   "underground city",
+   "mystery",
+   "horror"
+  ],
+  "pages": 158,
+  "cover": {
+   "color": "#1a2622",
+   "foil": "#d0b066",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Downward Light"
+   },
+   {
+    "title": "Vossk"
+   },
+   {
+    "title": "The Keeper's Logbook"
+   },
+   {
+    "title": "Stairs Without End"
+   },
+   {
+    "title": "The Climbing Thing"
+   },
+   {
+    "title": "Oil and Salt"
+   },
+   {
+    "title": "The Lantern Below"
+   }
+  ],
+  "words": 2088,
+  "kind": "original",
+  "readable": true,
+  "v": "7ddad5be76"
+ },
+ {
+  "id": "last-eyrie-morrow-fell",
+  "title": "The Last Eyrie at Morrow Fell",
+  "author": "Gwen Atterly",
+  "genre": "fantasy",
+  "hook": "The last wild dragon brood is hiding in a mountain monastery, and the army needs them by spring.",
+  "tags": [
+   "wild dragons",
+   "monastery",
+   "siege",
+   "found family"
+  ],
+  "pages": 172,
+  "cover": {
+   "color": "#33443a",
+   "foil": "#d9b766",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Brothers of the Fell"
+   },
+   {
+    "title": "The Writ"
+   },
+   {
+    "title": "Snow"
+   },
+   {
+    "title": "The Matriarch"
+   },
+   {
+    "title": "The Thaw"
+   },
+   {
+    "title": "North"
+   }
+  ],
+  "words": 1442,
+  "kind": "original",
+  "readable": true,
+  "v": "d277a896f2"
+ },
+ {
+  "id": "ledger-of-wings",
+  "title": "Ledger of Wings",
+  "author": "Bastien Crane",
+  "genre": "fantasy",
+  "hook": "In a war fought on credit, a quartermaster discovers the dragons are being sold to both sides.",
+  "tags": [
+   "military thriller",
+   "conspiracy",
+   "dragons",
+   "accounting"
+  ],
+  "pages": 164,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#cfa95a",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Columns"
+   },
+   {
+    "title": "Collateral"
+   },
+   {
+    "title": "The Rider"
+   },
+   {
+    "title": "The Paper War"
+   },
+   {
+    "title": "Ashgate"
+   },
+   {
+    "title": "Settlement"
+   }
+  ],
+  "words": 1239,
+  "kind": "original",
+  "readable": true,
+  "v": "f0b83c2c3e"
+ },
+ {
+  "id": "leviathans-tithe",
+  "title": "Leviathan's Tithe",
+  "author": "Harlan Teague",
+  "genre": "fantasy",
+  "hook": "An island pays the leviathan a ship a year; this year the islanders vote to send the governor's.",
+  "tags": [
+   "sea monster",
+   "island politics",
+   "rebellion",
+   "sacrifice"
+  ],
+  "pages": 156,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#c9ab62",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Tithe"
+   },
+   {
+    "title": "The First Summer"
+   },
+   {
+    "title": "The Moot"
+   },
+   {
+    "title": "The Governor's Ship"
+   },
+   {
+    "title": "The Rising"
+   },
+   {
+    "title": "Midsummer"
+   },
+   {
+    "title": "The Tithe Is Paid"
+   }
+  ],
+  "words": 1031,
+  "kind": "original",
+  "readable": true,
+  "v": "6b95f314c7"
+ },
+ {
+  "id": "liturgy-of-knives",
+  "title": "A Liturgy of Knives",
+  "author": "Petra Lisk",
+  "genre": "fantasy",
+  "hook": "A nun sells absolution by the throat; her newest commission is the archbishop who raised her.",
+  "tags": [
+   "assassin",
+   "religious intrigue",
+   "grimdark",
+   "mentor betrayal"
+  ],
+  "pages": 150,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#d2ae5c",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Vespers"
+   },
+   {
+    "title": "The Price of Absolution"
+   },
+   {
+    "title": "Letters from the See"
+   },
+   {
+    "title": "The Archbishop's Garden"
+   },
+   {
+    "title": "Confession"
+   },
+   {
+    "title": "Compline"
+   }
+  ],
+  "words": 1906,
+  "kind": "original",
+  "readable": true,
+  "v": "e2afdf45bd"
+ },
+ {
+  "id": "masquerade-velloran",
+  "title": "The Masquerade at Velloran",
+  "author": "Dorian Sable",
+  "genre": "fantasy",
+  "hook": "At a masked ball, every guest is a spy; the host is the only one who isn't.",
+  "tags": [
+   "masquerade",
+   "spies",
+   "one night",
+   "comedy of manners"
+  ],
+  "pages": 146,
+  "cover": {
+   "color": "#3a1f3a",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Invitations"
+   },
+   {
+    "title": "The Ballroom"
+   },
+   {
+    "title": "The Dead-Drop"
+   },
+   {
+    "title": "Lady Ottoline"
+   },
+   {
+    "title": "The Host's Cellar"
+   },
+   {
+    "title": "Unmasking"
+   }
+  ],
+  "words": 1168,
+  "kind": "original",
+  "readable": true,
+  "v": "d49b8f166b"
+ },
+ {
+  "id": "mirror-envoy",
+  "title": "The Mirror Envoy",
+  "author": "Tobias Fell",
+  "genre": "fantasy",
+  "hook": "An envoy who can wear any face is sent to negotiate with himself.",
+  "tags": [
+   "shapeshifter",
+   "diplomacy",
+   "identity",
+   "twist"
+  ],
+  "pages": 148,
+  "cover": {
+   "color": "#2e3a46",
+   "foil": "#d0bc86",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Faces"
+   },
+   {
+    "title": "The Other"
+   },
+   {
+    "title": "The Orphanage"
+   },
+   {
+    "title": "The Treaty"
+   },
+   {
+    "title": "The Other Face"
+   },
+   {
+    "title": "Mirror"
+   }
+  ],
+  "words": 1190,
+  "kind": "original",
+  "readable": true,
+  "v": "8be35e78b3"
+ },
+ {
+  "id": "nine-bells-drowned-god",
+  "title": "Nine Bells for the Drowned God",
+  "author": "Maren Holt",
+  "genre": "fantasy",
+  "hook": "A pirate queen bargains with a sea that keeps what it drowns, including her brother, who has started ringing the bells.",
+  "tags": [
+   "pirates",
+   "sea gods",
+   "grief",
+   "bargains"
+  ],
+  "pages": 192,
+  "cover": {
+   "color": "#0f2b33",
+   "foil": "#c7a456",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The First Bell"
+   },
+   {
+    "title": "The Queen of the Narrows"
+   },
+   {
+    "title": "Salt Debt"
+   },
+   {
+    "title": "Below the Wrack"
+   },
+   {
+    "title": "A Voice in the Belfry"
+   },
+   {
+    "title": "The Drowned Court"
+   },
+   {
+    "title": "Nine Bells"
+   }
+  ],
+  "words": 2049,
+  "kind": "original",
+  "readable": true,
+  "v": "27d50363fa"
+ },
+ {
+  "id": "ninth-talon",
+  "title": "The Ninth Talon",
+  "author": "Corin Hask",
+  "genre": "fantasy",
+  "hook": "The Ninth Squadron burned in one night. One rider walked out of the ash and can't remember who she killed.",
+  "tags": [
+   "amnesia",
+   "military mystery",
+   "dragon riders",
+   "betrayal"
+  ],
+  "pages": 176,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Ash on the Parade Ground"
+   },
+   {
+    "title": "The Tribunal"
+   },
+   {
+    "title": "Names on the Roll"
+   },
+   {
+    "title": "The Dragon Who Will Not Speak"
+   },
+   {
+    "title": "Ninth Hangar"
+   },
+   {
+    "title": "Flight Logs"
+   },
+   {
+    "title": "What the Fire Saw"
+   },
+   {
+    "title": "The Ninth Talon"
+   }
+  ],
+  "words": 2370,
+  "kind": "original",
+  "readable": true,
+  "v": "e94ed75abb"
+ },
+ {
+  "id": "plague-court",
+  "title": "The Plague Court",
+  "author": "Ottavio Grell",
+  "genre": "fantasy",
+  "hook": "Locked in a castle with the plague, a dying court plays for the succession.",
+  "tags": [
+   "plague",
+   "locked room",
+   "succession",
+   "intrigue"
+  ],
+  "pages": 174,
+  "cover": {
+   "color": "#2c2a1a",
+   "foil": "#c6a85a",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Gates Close"
+   },
+   {
+    "title": "The Heirs"
+   },
+   {
+    "title": "Three Wills"
+   },
+   {
+    "title": "The Physician's Chest"
+   },
+   {
+    "title": "Celestine"
+   },
+   {
+    "title": "Embers"
+   },
+   {
+    "title": "The Gates Open"
+   }
+  ],
+  "words": 1258,
+  "kind": "original",
+  "readable": true,
+  "v": "e1576e96aa"
+ },
+ {
+  "id": "poison-tea-garden",
+  "title": "Poison in the Tea Garden",
+  "author": "Wren Talbot",
+  "genre": "fantasy",
+  "hook": "The empress's tea master serves one poisoned cup each season; this season, it's meant for her.",
+  "tags": [
+   "poison",
+   "court ritual",
+   "empress",
+   "slow burn"
+  ],
+  "pages": 150,
+  "cover": {
+   "color": "#2a3a2c",
+   "foil": "#d2b672",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Four Cups"
+   },
+   {
+    "title": "The Chamberlain"
+   },
+   {
+    "title": "The Empress's Morning Tea"
+   },
+   {
+    "title": "Leaves"
+   },
+   {
+    "title": "The Ceremony"
+   },
+   {
+    "title": "The Fourth Cup"
+   },
+   {
+    "title": "The Custom"
+   }
+  ],
+  "words": 1217,
+  "kind": "original",
+  "readable": true,
+  "v": "7c6eeca442"
+ },
+ {
+  "id": "quiet-hand",
+  "title": "The Quiet Hand",
+  "author": "Rowan Ashe",
+  "genre": "fantasy",
+  "hook": "A palace seamstress sews secrets into the queen's gowns; when the queen dies in one, every needle points at her.",
+  "tags": [
+   "court intrigue",
+   "spies",
+   "murder mystery",
+   "slow burn"
+  ],
+  "pages": 168,
+  "cover": {
+   "color": "#173a3a",
+   "foil": "#d9bb72",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Silk for a Coronation"
+   },
+   {
+    "title": "The Hidden Seam"
+   },
+   {
+    "title": "The Queen in Grey"
+   },
+   {
+    "title": "Every Needle"
+   },
+   {
+    "title": "The Spymaster's Tea"
+   },
+   {
+    "title": "A Pattern of Lies"
+   },
+   {
+    "title": "The Quiet Hand"
+   }
+  ],
+  "words": 2309,
+  "kind": "original",
+  "readable": true,
+  "v": "f300008454"
+ },
+ {
+  "id": "saddle-of-thorns",
+  "title": "A Saddle of Thorns",
+  "author": "Joss Harrow",
+  "genre": "fantasy",
+  "hook": "A war hero's dragon refuses to fly again; she has three days to learn why before both are executed.",
+  "tags": [
+   "court martial",
+   "trauma",
+   "dragon bond",
+   "mystery"
+  ],
+  "pages": 142,
+  "cover": {
+   "color": "#45161c",
+   "foil": "#d6b36a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Grounded"
+   },
+   {
+    "title": "The Inquiry Officer"
+   },
+   {
+    "title": "Marrow Ford"
+   },
+   {
+    "title": "The Thorn"
+   },
+   {
+    "title": "The Fourth Morning"
+   },
+   {
+    "title": "A Saddle of Thorns"
+   }
+  ],
+  "words": 1141,
+  "kind": "original",
+  "readable": true,
+  "v": "7b5e8d4a62"
+ },
+ {
+  "id": "salt-and-iron-oaths",
+  "title": "Salt and Iron Oaths",
+  "author": "Dagny Hale",
+  "genre": "fantasy",
+  "hook": "A mercenary captain swore to protect a child-king; the child-king has just ordered her execution.",
+  "tags": [
+   "oaths",
+   "mercenary",
+   "regency",
+   "loyalty"
+  ],
+  "pages": 166,
+  "cover": {
+   "color": "#3a2c22",
+   "foil": "#cdaa5c",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Oath"
+   },
+   {
+    "title": "The Regent"
+   },
+   {
+    "title": "The King"
+   },
+   {
+    "title": "The Iron Nail"
+   },
+   {
+    "title": "Salt"
+   },
+   {
+    "title": "Iron"
+   }
+  ],
+  "words": 1173,
+  "kind": "original",
+  "readable": true,
+  "v": "5f23559088"
+ },
+ {
+  "id": "saltglass-sailor",
+  "title": "The Saltglass Sailor",
+  "author": "Juniper Rowe",
+  "genre": "fantasy",
+  "hook": "A sailor made of salt and glass is fished up alive, and remembers a city that never existed.",
+  "tags": [
+   "mystery",
+   "lost city",
+   "strange visitor",
+   "memory"
+  ],
+  "pages": 152,
+  "cover": {
+   "color": "#1b3440",
+   "foil": "#d3b576",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Catch"
+   },
+   {
+    "title": "Ammeris"
+   },
+   {
+    "title": "Hallin"
+   },
+   {
+    "title": "The Sunken Island"
+   },
+   {
+    "title": "The Others"
+   },
+   {
+    "title": "Two Cities"
+   },
+   {
+    "title": "Saltglass"
+   }
+  ],
+  "words": 1316,
+  "kind": "original",
+  "readable": true,
+  "v": "1b4c69814c"
+ },
+ {
+  "id": "smoke-over-calder",
+  "title": "Smoke Over Calder",
+  "author": "Ruth Ellery",
+  "genre": "fantasy",
+  "hook": "Twin sisters bonded to one dragon must decide which of them goes to war.",
+  "tags": [
+   "sisters",
+   "shared bond",
+   "sacrifice",
+   "war college"
+  ],
+  "pages": 156,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "One Dragon, Two Hands"
+   },
+   {
+    "title": "The Rule of One Saddle"
+   },
+   {
+    "title": "The Breydon Front"
+   },
+   {
+    "title": "Smoke"
+   },
+   {
+    "title": "Leath"
+   },
+   {
+    "title": "Two Riders"
+   }
+  ],
+  "words": 1055,
+  "kind": "original",
+  "readable": true,
+  "v": "d585e52c11"
+ },
+ {
+  "id": "talonmark",
+  "title": "Talonmark",
+  "author": "Hesper Lune",
+  "genre": "fantasy",
+  "hook": "Every rider bears the brand of their dragon; hers appeared on the night her commander was murdered.",
+  "tags": [
+   "murder mystery",
+   "dragon bond",
+   "military",
+   "secrets"
+  ],
+  "pages": 150,
+  "cover": {
+   "color": "#1e2430",
+   "foil": "#d3b064",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Brand"
+   },
+   {
+    "title": "Suspect"
+   },
+   {
+    "title": "The Marked Riders"
+   },
+   {
+    "title": "The Old Wing"
+   },
+   {
+    "title": "The Commander's Papers"
+   },
+   {
+    "title": "Talonmark"
+   }
+  ],
+  "words": 1113,
+  "kind": "original",
+  "readable": true,
+  "v": "e4bacb56d2"
+ },
+ {
+  "id": "weight-of-unburied-kings",
+  "title": "The Weight of Unburied Kings",
+  "author": "Silas Morrow",
+  "genre": "fantasy",
+  "hook": "A gravedigger keeps the bones of every dethroned king, and one of them wants back up.",
+  "tags": [
+   "necromancy",
+   "gravedigger",
+   "haunted crown",
+   "dark comedy"
+  ],
+  "pages": 162,
+  "cover": {
+   "color": "#24201c",
+   "foil": "#c2a05a",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Ossuary"
+   },
+   {
+    "title": "Edmund"
+   },
+   {
+    "title": "The New King"
+   },
+   {
+    "title": "The King Who Came Down"
+   },
+   {
+    "title": "Nineteen Counsellors"
+   },
+   {
+    "title": "The Unburied Council"
+   }
+  ],
+  "words": 1114,
+  "kind": "original",
+  "readable": true,
+  "v": "ef133f7e84"
+ },
+ {
+  "id": "whalebone-codex",
+  "title": "The Whalebone Codex",
+  "author": "Isla Venn",
+  "genre": "fantasy",
+  "hook": "A scholar decodes scripture carved inside a stranded whale's ribs, and the sea comes to take it back.",
+  "tags": [
+   "scholar",
+   "ancient script",
+   "sea god",
+   "obsession"
+  ],
+  "pages": 160,
+  "cover": {
+   "color": "#1e2e2a",
+   "foil": "#d1b26e",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Stranding"
+   },
+   {
+    "title": "The Codex"
+   },
+   {
+    "title": "What It Said"
+   },
+   {
+    "title": "The Sea Comes"
+   },
+   {
+    "title": "The Keeper of the Text"
+   },
+   {
+    "title": "The Last Rib"
+   },
+   {
+    "title": "The Codex"
+   }
+  ],
+  "words": 1263,
+  "kind": "original",
+  "readable": true,
+  "v": "e9914c7fda"
+ },
+ {
+  "id": "whispers-bell-tower",
+  "title": "Whispers in the Bell Tower",
+  "author": "Amara Quist",
+  "genre": "fantasy",
+  "hook": "The palace bell-ringer can hear every secret spoken in the tower's shadow.",
+  "tags": [
+   "eavesdropping",
+   "palace",
+   "outsider",
+   "conspiracy"
+  ],
+  "pages": 144,
+  "cover": {
+   "color": "#34303e",
+   "foil": "#d2b878",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Shadow of the Tower"
+   },
+   {
+    "title": "The Conspiracy"
+   },
+   {
+    "title": "Listening"
+   },
+   {
+    "title": "The Message"
+   },
+   {
+    "title": "The Chapel"
+   },
+   {
+    "title": "The Harvest Masque"
+   }
+  ],
+  "words": 1149,
+  "kind": "original",
+  "readable": true,
+  "v": "893461f713"
+ },
+ {
+  "id": "wreckers-saint",
+  "title": "The Wreckers' Saint",
+  "author": "Callum Reed",
+  "genre": "fantasy",
+  "hook": "A village of wreckers prays to a saint who lures ships onto the rocks, and she has started answering.",
+  "tags": [
+   "wreckers",
+   "folk saint",
+   "guilt",
+   "coastal village"
+  ],
+  "pages": 156,
+  "cover": {
+   "color": "#22262a",
+   "foil": "#c6a862",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Lantern on the Rocks"
+   },
+   {
+    "title": "The Answer"
+   },
+   {
+    "title": "The Saint's Story"
+   },
+   {
+    "title": "Something Else"
+   },
+   {
+    "title": "The Lighthouse"
+   },
+   {
+    "title": "The Saint's Light"
+   }
+  ],
+  "words": 1164,
+  "kind": "original",
+  "readable": true,
+  "v": "e76b08333f"
+ },
+ {
+  "id": "the-hobbit",
+  "title": "The Hobbit",
+  "author": "J.R.R. Tolkien",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 310,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1937,
+  "v": ""
+ },
+ {
+  "id": "the-fellowship-of-the-ring",
+  "title": "The Fellowship of the Ring",
+  "author": "J.R.R. Tolkien",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 423,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1954,
+  "series": "The Lord of the Rings #1",
+  "v": ""
+ },
+ {
+  "id": "the-two-towers",
+  "title": "The Two Towers",
+  "author": "J.R.R. Tolkien",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 352,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1954,
+  "series": "The Lord of the Rings #2",
+  "v": ""
+ },
+ {
+  "id": "the-return-of-the-king",
+  "title": "The Return of the King",
+  "author": "J.R.R. Tolkien",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 416,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1955,
+  "series": "The Lord of the Rings #3",
+  "v": ""
+ },
+ {
+  "id": "the-silmarillion",
+  "title": "The Silmarillion",
+  "author": "J.R.R. Tolkien",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 365,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1977,
+  "v": ""
+ },
+ {
+  "id": "prince-of-thorns",
+  "title": "Prince of Thorns",
+  "author": "Mark Lawrence",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 324,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2011,
+  "series": "The Broken Empire #1",
+  "v": ""
+ },
+ {
+  "id": "king-of-thorns",
+  "title": "King of Thorns",
+  "author": "Mark Lawrence",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 449,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2012,
+  "series": "The Broken Empire #2",
+  "v": ""
+ },
+ {
+  "id": "emperor-of-thorns",
+  "title": "Emperor of Thorns",
+  "author": "Mark Lawrence",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 434,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2013,
+  "series": "The Broken Empire #3",
+  "v": ""
+ },
+ {
+  "id": "prince-of-fools",
+  "title": "Prince of Fools",
+  "author": "Mark Lawrence",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 496,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2014,
+  "series": "The Red Queen's War #1",
+  "v": ""
+ },
+ {
+  "id": "the-liars-key",
+  "title": "The Liar's Key",
+  "author": "Mark Lawrence",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 482,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2015,
+  "series": "The Red Queen's War #2",
+  "v": ""
+ },
+ {
+  "id": "the-wheel-of-osheim",
+  "title": "The Wheel of Osheim",
+  "author": "Mark Lawrence",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 432,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2016,
+  "series": "The Red Queen's War #3",
+  "v": ""
+ },
+ {
+  "id": "red-sister",
+  "title": "Red Sister",
+  "author": "Mark Lawrence",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 467,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2017,
+  "series": "Book of the Ancestor #1",
+  "v": ""
+ },
+ {
+  "id": "grey-sister",
+  "title": "Grey Sister",
+  "author": "Mark Lawrence",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 400,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2018,
+  "series": "Book of the Ancestor #2",
+  "v": ""
+ },
+ {
+  "id": "holy-sister",
+  "title": "Holy Sister",
+  "author": "Mark Lawrence",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 384,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2019,
+  "series": "Book of the Ancestor #3",
+  "v": ""
+ },
+ {
+  "id": "assassins-apprentice",
+  "title": "Assassin's Apprentice",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 435,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1995,
+  "series": "The Farseer Trilogy #1",
+  "v": ""
+ },
+ {
+  "id": "royal-assassin",
+  "title": "Royal Assassin",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 675,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1996,
+  "series": "The Farseer Trilogy #2",
+  "v": ""
+ },
+ {
+  "id": "assassins-quest",
+  "title": "Assassin's Quest",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 757,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1997,
+  "series": "The Farseer Trilogy #3",
+  "v": ""
+ },
+ {
+  "id": "ship-of-magic",
+  "title": "Ship of Magic",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 880,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1998,
+  "series": "The Liveship Traders #1",
+  "v": ""
+ },
+ {
+  "id": "mad-ship",
+  "title": "Mad Ship",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 906,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1999,
+  "series": "The Liveship Traders #2",
+  "v": ""
+ },
+ {
+  "id": "ship-of-destiny",
+  "title": "Ship of Destiny",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 789,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2000,
+  "series": "The Liveship Traders #3",
+  "v": ""
+ },
+ {
+  "id": "fools-errand",
+  "title": "Fool's Errand",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 661,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2001,
+  "series": "The Tawny Man #1",
+  "v": ""
+ },
+ {
+  "id": "the-golden-fool",
+  "title": "The Golden Fool",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 709,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2002,
+  "series": "The Tawny Man #2",
+  "v": ""
+ },
+ {
+  "id": "fools-fate",
+  "title": "Fool's Fate",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 914,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2003,
+  "series": "The Tawny Man #3",
+  "v": ""
+ },
+ {
+  "id": "fools-assassin",
+  "title": "Fool's Assassin",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 667,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2014,
+  "series": "Fitz and the Fool #1",
+  "v": ""
+ },
+ {
+  "id": "fools-quest",
+  "title": "Fool's Quest",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 757,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2015,
+  "series": "Fitz and the Fool #2",
+  "v": ""
+ },
+ {
+  "id": "assassins-fate",
+  "title": "Assassin's Fate",
+  "author": "Robin Hobb",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 864,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2017,
+  "series": "Fitz and the Fool #3",
+  "v": ""
+ },
+ {
+  "id": "the-eye-of-the-world",
+  "title": "The Eye of the World",
+  "author": "Robert Jordan",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 782,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1990,
+  "series": "The Wheel of Time #1",
+  "v": ""
+ },
+ {
+  "id": "the-great-hunt",
+  "title": "The Great Hunt",
+  "author": "Robert Jordan",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 681,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1990,
+  "series": "The Wheel of Time #2",
+  "v": ""
+ },
+ {
+  "id": "the-dragon-reborn",
+  "title": "The Dragon Reborn",
+  "author": "Robert Jordan",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 624,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1991,
+  "series": "The Wheel of Time #3",
+  "v": ""
+ },
+ {
+  "id": "the-shadow-rising",
+  "title": "The Shadow Rising",
+  "author": "Robert Jordan",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 981,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1992,
+  "series": "The Wheel of Time #4",
+  "v": ""
+ },
+ {
+  "id": "the-fires-of-heaven",
+  "title": "The Fires of Heaven",
+  "author": "Robert Jordan",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 912,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1993,
+  "series": "The Wheel of Time #5",
+  "v": ""
+ },
+ {
+  "id": "a-game-of-thrones",
+  "title": "A Game of Thrones",
+  "author": "George R.R. Martin",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 694,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1996,
+  "series": "A Song of Ice and Fire #1",
+  "v": ""
+ },
+ {
+  "id": "a-clash-of-kings",
+  "title": "A Clash of Kings",
+  "author": "George R.R. Martin",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 761,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1998,
+  "series": "A Song of Ice and Fire #2",
+  "v": ""
+ },
+ {
+  "id": "a-storm-of-swords",
+  "title": "A Storm of Swords",
+  "author": "George R.R. Martin",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 973,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2000,
+  "series": "A Song of Ice and Fire #3",
+  "v": ""
+ },
+ {
+  "id": "a-feast-for-crows",
+  "title": "A Feast for Crows",
+  "author": "George R.R. Martin",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 753,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2005,
+  "series": "A Song of Ice and Fire #4",
+  "v": ""
+ },
+ {
+  "id": "a-dance-with-dragons",
+  "title": "A Dance with Dragons",
+  "author": "George R.R. Martin",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 1016,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2011,
+  "series": "A Song of Ice and Fire #5",
+  "v": ""
+ },
+ {
+  "id": "the-name-of-the-wind",
+  "title": "The Name of the Wind",
+  "author": "Patrick Rothfuss",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 662,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2007,
+  "series": "The Kingkiller Chronicle #1",
+  "v": ""
+ },
+ {
+  "id": "the-wise-mans-fear",
+  "title": "The Wise Man's Fear",
+  "author": "Patrick Rothfuss",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 994,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2011,
+  "series": "The Kingkiller Chronicle #2",
+  "v": ""
+ },
+ {
+  "id": "the-final-empire",
+  "title": "The Final Empire",
+  "author": "Brandon Sanderson",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 541,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2006,
+  "series": "Mistborn #1",
+  "v": ""
+ },
+ {
+  "id": "the-well-of-ascension",
+  "title": "The Well of Ascension",
+  "author": "Brandon Sanderson",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 590,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2007,
+  "series": "Mistborn #2",
+  "v": ""
+ },
+ {
+  "id": "the-hero-of-ages",
+  "title": "The Hero of Ages",
+  "author": "Brandon Sanderson",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 572,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2008,
+  "series": "Mistborn #3",
+  "v": ""
+ },
+ {
+  "id": "the-way-of-kings",
+  "title": "The Way of Kings",
+  "author": "Brandon Sanderson",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 1007,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2010,
+  "series": "The Stormlight Archive #1",
+  "v": ""
+ },
+ {
+  "id": "words-of-radiance",
+  "title": "Words of Radiance",
+  "author": "Brandon Sanderson",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 1087,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2014,
+  "series": "The Stormlight Archive #2",
+  "v": ""
+ },
+ {
+  "id": "oathbringer",
+  "title": "Oathbringer",
+  "author": "Brandon Sanderson",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 1248,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2017,
+  "series": "The Stormlight Archive #3",
+  "v": ""
+ },
+ {
+  "id": "elantris",
+  "title": "Elantris",
+  "author": "Brandon Sanderson",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 492,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2005,
+  "v": ""
+ },
+ {
+  "id": "warbreaker",
+  "title": "Warbreaker",
+  "author": "Brandon Sanderson",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 592,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2009,
+  "v": ""
+ },
+ {
+  "id": "the-blade-itself",
+  "title": "The Blade Itself",
+  "author": "Joe Abercrombie",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 515,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2006,
+  "series": "The First Law #1",
+  "v": ""
+ },
+ {
+  "id": "before-they-are-hanged",
+  "title": "Before They Are Hanged",
+  "author": "Joe Abercrombie",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 441,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2007,
+  "series": "The First Law #2",
+  "v": ""
+ },
+ {
+  "id": "last-argument-of-kings",
+  "title": "Last Argument of Kings",
+  "author": "Joe Abercrombie",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 536,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2008,
+  "series": "The First Law #3",
+  "v": ""
+ },
+ {
+  "id": "best-served-cold",
+  "title": "Best Served Cold",
+  "author": "Joe Abercrombie",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 593,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2009,
+  "v": ""
+ },
+ {
+  "id": "the-heroes",
+  "title": "The Heroes",
+  "author": "Joe Abercrombie",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 541,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2011,
+  "v": ""
+ },
+ {
+  "id": "red-country",
+  "title": "Red Country",
+  "author": "Joe Abercrombie",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 451,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2012,
+  "v": ""
+ },
+ {
+  "id": "gardens-of-the-moon",
+  "title": "Gardens of the Moon",
+  "author": "Steven Erikson",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 712,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1999,
+  "series": "Malazan Book of the Fallen #1",
+  "v": ""
+ },
+ {
+  "id": "deadhouse-gates",
+  "title": "Deadhouse Gates",
+  "author": "Steven Erikson",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 943,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2000,
+  "series": "Malazan Book of the Fallen #2",
+  "v": ""
+ },
+ {
+  "id": "memories-of-ice",
+  "title": "Memories of Ice",
+  "author": "Steven Erikson",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 1187,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2001,
+  "series": "Malazan Book of the Fallen #3",
+  "v": ""
+ },
+ {
+  "id": "the-lies-of-locke-lamora",
+  "title": "The Lies of Locke Lamora",
+  "author": "Scott Lynch",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 752,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2006,
+  "series": "Gentleman Bastard #1",
+  "v": ""
+ },
+ {
+  "id": "red-seas-under-red-skies",
+  "title": "Red Seas Under Red Skies",
+  "author": "Scott Lynch",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 632,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2007,
+  "series": "Gentleman Bastard #2",
+  "v": ""
+ },
+ {
+  "id": "the-republic-of-thieves",
+  "title": "The Republic of Thieves",
+  "author": "Scott Lynch",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 650,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2013,
+  "series": "Gentleman Bastard #3",
+  "v": ""
+ },
+ {
+  "id": "a-wizard-of-earthsea",
+  "title": "A Wizard of Earthsea",
+  "author": "Ursula K. Le Guin",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 183,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1968,
+  "series": "Earthsea #1",
+  "v": ""
+ },
+ {
+  "id": "the-tombs-of-atuan",
+  "title": "The Tombs of Atuan",
+  "author": "Ursula K. Le Guin",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 163,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1970,
+  "series": "Earthsea #2",
+  "v": ""
+ },
+ {
+  "id": "the-farthest-shore",
+  "title": "The Farthest Shore",
+  "author": "Ursula K. Le Guin",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 223,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1972,
+  "series": "Earthsea #3",
+  "v": ""
+ },
+ {
+  "id": "tehanu",
+  "title": "Tehanu",
+  "author": "Ursula K. Le Guin",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 252,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1990,
+  "series": "Earthsea #4",
+  "v": ""
+ },
+ {
+  "id": "the-last-wish",
+  "title": "The Last Wish",
+  "author": "Andrzej Sapkowski",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 288,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1993,
+  "series": "The Witcher",
+  "v": ""
+ },
+ {
+  "id": "sword-of-destiny",
+  "title": "Sword of Destiny",
+  "author": "Andrzej Sapkowski",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 384,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1992,
+  "series": "The Witcher",
+  "v": ""
+ },
+ {
+  "id": "blood-of-elves",
+  "title": "Blood of Elves",
+  "author": "Andrzej Sapkowski",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 320,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1994,
+  "series": "The Witcher Saga #1",
+  "v": ""
+ },
+ {
+  "id": "time-of-contempt",
+  "title": "Time of Contempt",
+  "author": "Andrzej Sapkowski",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 331,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1995,
+  "series": "The Witcher Saga #2",
+  "v": ""
+ },
+ {
+  "id": "baptism-of-fire",
+  "title": "Baptism of Fire",
+  "author": "Andrzej Sapkowski",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 343,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1996,
+  "series": "The Witcher Saga #3",
+  "v": ""
+ },
+ {
+  "id": "the-tower-of-the-swallow",
+  "title": "The Tower of the Swallow",
+  "author": "Andrzej Sapkowski",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 436,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1997,
+  "series": "The Witcher Saga #4",
+  "v": ""
+ },
+ {
+  "id": "the-lady-of-the-lake",
+  "title": "The Lady of the Lake",
+  "author": "Andrzej Sapkowski",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 531,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1999,
+  "series": "The Witcher Saga #5",
+  "v": ""
+ },
+ {
+  "id": "the-lion-the-witch-and-the-wardrobe",
+  "title": "The Lion, the Witch and the Wardrobe",
+  "author": "C.S. Lewis",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 208,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1950,
+  "series": "The Chronicles of Narnia",
+  "v": ""
+ },
+ {
+  "id": "prince-caspian",
+  "title": "Prince Caspian",
+  "author": "C.S. Lewis",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 240,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1951,
+  "series": "The Chronicles of Narnia",
+  "v": ""
+ },
+ {
+  "id": "the-voyage-of-the-dawn-treader",
+  "title": "The Voyage of the Dawn Treader",
+  "author": "C.S. Lewis",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 256,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1952,
+  "series": "The Chronicles of Narnia",
+  "v": ""
+ },
+ {
+  "id": "the-silver-chair",
+  "title": "The Silver Chair",
+  "author": "C.S. Lewis",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 256,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1953,
+  "series": "The Chronicles of Narnia",
+  "v": ""
+ },
+ {
+  "id": "the-horse-and-his-boy",
+  "title": "The Horse and His Boy",
+  "author": "C.S. Lewis",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 224,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1954,
+  "series": "The Chronicles of Narnia",
+  "v": ""
+ },
+ {
+  "id": "the-magicians-nephew",
+  "title": "The Magician's Nephew",
+  "author": "C.S. Lewis",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 208,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1955,
+  "series": "The Chronicles of Narnia",
+  "v": ""
+ },
+ {
+  "id": "the-last-battle",
+  "title": "The Last Battle",
+  "author": "C.S. Lewis",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 224,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1956,
+  "series": "The Chronicles of Narnia",
+  "v": ""
+ },
+ {
+  "id": "harry-potter-and-the-philosophers-stone",
+  "title": "Harry Potter and the Philosopher's Stone",
+  "author": "J.K. Rowling",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 223,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1997,
+  "series": "Harry Potter #1",
+  "v": ""
+ },
+ {
+  "id": "harry-potter-and-the-chamber-of-secrets",
+  "title": "Harry Potter and the Chamber of Secrets",
+  "author": "J.K. Rowling",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 251,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1998,
+  "series": "Harry Potter #2",
+  "v": ""
+ },
+ {
+  "id": "harry-potter-and-the-prisoner-of-azkaban",
+  "title": "Harry Potter and the Prisoner of Azkaban",
+  "author": "J.K. Rowling",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 317,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1999,
+  "series": "Harry Potter #3",
+  "v": ""
+ },
+ {
+  "id": "harry-potter-and-the-goblet-of-fire",
+  "title": "Harry Potter and the Goblet of Fire",
+  "author": "J.K. Rowling",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 636,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2000,
+  "series": "Harry Potter #4",
+  "v": ""
+ },
+ {
+  "id": "harry-potter-and-the-order-of-the-phoenix",
+  "title": "Harry Potter and the Order of the Phoenix",
+  "author": "J.K. Rowling",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 766,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2003,
+  "series": "Harry Potter #5",
+  "v": ""
+ },
+ {
+  "id": "harry-potter-and-the-half-blood-prince",
+  "title": "Harry Potter and the Half-Blood Prince",
+  "author": "J.K. Rowling",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 607,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2005,
+  "series": "Harry Potter #6",
+  "v": ""
+ },
+ {
+  "id": "harry-potter-and-the-deathly-hallows",
+  "title": "Harry Potter and the Deathly Hallows",
+  "author": "J.K. Rowling",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 607,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2007,
+  "series": "Harry Potter #7",
+  "v": ""
+ },
+ {
+  "id": "northern-lights",
+  "title": "Northern Lights",
+  "author": "Philip Pullman",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 399,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1995,
+  "series": "His Dark Materials #1",
+  "v": ""
+ },
+ {
+  "id": "the-subtle-knife",
+  "title": "The Subtle Knife",
+  "author": "Philip Pullman",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 326,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1997,
+  "series": "His Dark Materials #2",
+  "v": ""
+ },
+ {
+  "id": "the-amber-spyglass",
+  "title": "The Amber Spyglass",
+  "author": "Philip Pullman",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 518,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2000,
+  "series": "His Dark Materials #3",
+  "v": ""
+ },
+ {
+  "id": "the-colour-of-magic",
+  "title": "The Colour of Magic",
+  "author": "Terry Pratchett",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 288,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1983,
+  "series": "Discworld #1",
+  "v": ""
+ },
+ {
+  "id": "mort",
+  "title": "Mort",
+  "author": "Terry Pratchett",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 272,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1987,
+  "series": "Discworld #4",
+  "v": ""
+ },
+ {
+  "id": "guards-guards",
+  "title": "Guards! Guards!",
+  "author": "Terry Pratchett",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 288,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1989,
+  "series": "Discworld #8",
+  "v": ""
+ },
+ {
+  "id": "small-gods",
+  "title": "Small Gods",
+  "author": "Terry Pratchett",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 284,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1992,
+  "series": "Discworld #13",
+  "v": ""
+ },
+ {
+  "id": "night-watch",
+  "title": "Night Watch",
+  "author": "Terry Pratchett",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 352,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2002,
+  "series": "Discworld #29",
+  "v": ""
+ },
+ {
+  "id": "going-postal",
+  "title": "Going Postal",
+  "author": "Terry Pratchett",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 384,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2004,
+  "series": "Discworld #33",
+  "v": ""
+ },
+ {
+  "id": "good-omens",
+  "title": "Good Omens",
+  "author": "Terry Pratchett & Neil Gaiman",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 288,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1990,
+  "v": ""
+ },
+ {
+  "id": "american-gods",
+  "title": "American Gods",
+  "author": "Neil Gaiman",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 465,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2001,
+  "v": ""
+ },
+ {
+  "id": "neverwhere",
+  "title": "Neverwhere",
+  "author": "Neil Gaiman",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 370,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1996,
+  "v": ""
+ },
+ {
+  "id": "stardust",
+  "title": "Stardust",
+  "author": "Neil Gaiman",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 238,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1999,
+  "v": ""
+ },
+ {
+  "id": "the-ocean-at-the-end-of-the-lane",
+  "title": "The Ocean at the End of the Lane",
+  "author": "Neil Gaiman",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 181,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2013,
+  "v": ""
+ },
+ {
+  "id": "jonathan-strange-mr-norrell",
+  "title": "Jonathan Strange & Mr Norrell",
+  "author": "Susanna Clarke",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 782,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2004,
+  "v": ""
+ },
+ {
+  "id": "piranesi",
+  "title": "Piranesi",
+  "author": "Susanna Clarke",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 245,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2020,
+  "v": ""
+ },
+ {
+  "id": "the-fifth-season",
+  "title": "The Fifth Season",
+  "author": "N.K. Jemisin",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 468,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2015,
+  "series": "The Broken Earth #1",
+  "v": ""
+ },
+ {
+  "id": "the-obelisk-gate",
+  "title": "The Obelisk Gate",
+  "author": "N.K. Jemisin",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 410,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2016,
+  "series": "The Broken Earth #2",
+  "v": ""
+ },
+ {
+  "id": "the-stone-sky",
+  "title": "The Stone Sky",
+  "author": "N.K. Jemisin",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 416,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2017,
+  "series": "The Broken Earth #3",
+  "v": ""
+ },
+ {
+  "id": "tigana",
+  "title": "Tigana",
+  "author": "Guy Gavriel Kay",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 673,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1990,
+  "v": ""
+ },
+ {
+  "id": "the-lions-of-al-rassan",
+  "title": "The Lions of Al-Rassan",
+  "author": "Guy Gavriel Kay",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 518,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1995,
+  "v": ""
+ },
+ {
+  "id": "under-heaven",
+  "title": "Under Heaven",
+  "author": "Guy Gavriel Kay",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 567,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2010,
+  "v": ""
+ },
+ {
+  "id": "the-dragonbone-chair",
+  "title": "The Dragonbone Chair",
+  "author": "Tad Williams",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 654,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1988,
+  "series": "Memory, Sorrow, and Thorn #1",
+  "v": ""
+ },
+ {
+  "id": "stone-of-farewell",
+  "title": "Stone of Farewell",
+  "author": "Tad Williams",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 581,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1990,
+  "series": "Memory, Sorrow, and Thorn #2",
+  "v": ""
+ },
+ {
+  "id": "to-green-angel-tower",
+  "title": "To Green Angel Tower",
+  "author": "Tad Williams",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 1083,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1993,
+  "series": "Memory, Sorrow, and Thorn #3",
+  "v": ""
+ },
+ {
+  "id": "magician",
+  "title": "Magician",
+  "author": "Raymond E. Feist",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 545,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1982,
+  "series": "The Riftwar Saga #1",
+  "v": ""
+ },
+ {
+  "id": "silverthorn",
+  "title": "Silverthorn",
+  "author": "Raymond E. Feist",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 341,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1985,
+  "series": "The Riftwar Saga #2",
+  "v": ""
+ },
+ {
+  "id": "a-darkness-at-sethanon",
+  "title": "A Darkness at Sethanon",
+  "author": "Raymond E. Feist",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 403,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1986,
+  "series": "The Riftwar Saga #3",
+  "v": ""
+ },
+ {
+  "id": "pawn-of-prophecy",
+  "title": "Pawn of Prophecy",
+  "author": "David Eddings",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 258,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1982,
+  "series": "The Belgariad #1",
+  "v": ""
+ },
+ {
+  "id": "queen-of-sorcery",
+  "title": "Queen of Sorcery",
+  "author": "David Eddings",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 326,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1982,
+  "series": "The Belgariad #2",
+  "v": ""
+ },
+ {
+  "id": "magicians-gambit",
+  "title": "Magician's Gambit",
+  "author": "David Eddings",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 305,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1983,
+  "series": "The Belgariad #3",
+  "v": ""
+ },
+ {
+  "id": "the-sword-of-shannara",
+  "title": "The Sword of Shannara",
+  "author": "Terry Brooks",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 726,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1977,
+  "v": ""
+ },
+ {
+  "id": "the-gunslinger",
+  "title": "The Gunslinger",
+  "author": "Stephen King",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 231,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1982,
+  "series": "The Dark Tower #1",
+  "v": ""
+ },
+ {
+  "id": "the-drawing-of-the-three",
+  "title": "The Drawing of the Three",
+  "author": "Stephen King",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 400,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1987,
+  "series": "The Dark Tower #2",
+  "v": ""
+ },
+ {
+  "id": "the-waste-lands",
+  "title": "The Waste Lands",
+  "author": "Stephen King",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 422,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1991,
+  "series": "The Dark Tower #3",
+  "v": ""
+ },
+ {
+  "id": "titus-groan",
+  "title": "Titus Groan",
+  "author": "Mervyn Peake",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 396,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1946,
+  "series": "Gormenghast #1",
+  "v": ""
+ },
+ {
+  "id": "gormenghast",
+  "title": "Gormenghast",
+  "author": "Mervyn Peake",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 389,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1950,
+  "series": "Gormenghast #2",
+  "v": ""
+ },
+ {
+  "id": "the-worm-ouroboros",
+  "title": "The Worm Ouroboros",
+  "author": "E.R. Eddison",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 520,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1922,
+  "v": ""
+ },
+ {
+  "id": "the-king-of-elflands-daughter",
+  "title": "The King of Elfland's Daughter",
+  "author": "Lord Dunsany",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 240,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1924,
+  "v": ""
+ },
+ {
+  "id": "swords-and-deviltry",
+  "title": "Swords and Deviltry",
+  "author": "Fritz Leiber",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 186,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1970,
+  "series": "Fafhrd and the Gray Mouser #1",
+  "v": ""
+ },
+ {
+  "id": "elric-of-melnibone",
+  "title": "Elric of Melniboné",
+  "author": "Michael Moorcock",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 181,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1972,
+  "series": "Elric #1",
+  "v": ""
+ },
+ {
+  "id": "the-way-of-shadows",
+  "title": "The Way of Shadows",
+  "author": "Brent Weeks",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 645,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2008,
+  "series": "Night Angel #1",
+  "v": ""
+ },
+ {
+  "id": "shadows-edge",
+  "title": "Shadow's Edge",
+  "author": "Brent Weeks",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 637,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2008,
+  "series": "Night Angel #2",
+  "v": ""
+ },
+ {
+  "id": "beyond-the-shadows",
+  "title": "Beyond the Shadows",
+  "author": "Brent Weeks",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 689,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2008,
+  "series": "Night Angel #3",
+  "v": ""
+ },
+ {
+  "id": "the-black-prism",
+  "title": "The Black Prism",
+  "author": "Brent Weeks",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 629,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2010,
+  "series": "Lightbringer #1",
+  "v": ""
+ },
+ {
+  "id": "the-warded-man",
+  "title": "The Warded Man",
+  "author": "Peter V. Brett",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 413,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2008,
+  "series": "The Demon Cycle #1",
+  "v": ""
+ },
+ {
+  "id": "the-desert-spear",
+  "title": "The Desert Spear",
+  "author": "Peter V. Brett",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 579,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2010,
+  "series": "The Demon Cycle #2",
+  "v": ""
+ },
+ {
+  "id": "blood-song",
+  "title": "Blood Song",
+  "author": "Anthony Ryan",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 591,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2011,
+  "series": "Raven's Shadow #1",
+  "v": ""
+ },
+ {
+  "id": "the-darkness-that-comes-before",
+  "title": "The Darkness That Comes Before",
+  "author": "R. Scott Bakker",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 577,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2003,
+  "series": "The Prince of Nothing #1",
+  "v": ""
+ },
+ {
+  "id": "the-black-company",
+  "title": "The Black Company",
+  "author": "Glen Cook",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 319,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1984,
+  "series": "The Black Company #1",
+  "v": ""
+ },
+ {
+  "id": "malice",
+  "title": "Malice",
+  "author": "John Gwynne",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 642,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2012,
+  "series": "The Faithful and the Fallen #1",
+  "v": ""
+ },
+ {
+  "id": "eragon",
+  "title": "Eragon",
+  "author": "Christopher Paolini",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 509,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2002,
+  "series": "The Inheritance Cycle #1",
+  "v": ""
+ },
+ {
+  "id": "uprooted",
+  "title": "Uprooted",
+  "author": "Naomi Novik",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 438,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2015,
+  "v": ""
+ },
+ {
+  "id": "spinning-silver",
+  "title": "Spinning Silver",
+  "author": "Naomi Novik",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 466,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2018,
+  "v": ""
+ },
+ {
+  "id": "his-majestys-dragon",
+  "title": "His Majesty's Dragon",
+  "author": "Naomi Novik",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 356,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2006,
+  "series": "Temeraire #1",
+  "v": ""
+ },
+ {
+  "id": "six-of-crows",
+  "title": "Six of Crows",
+  "author": "Leigh Bardugo",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 465,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2015,
+  "series": "Six of Crows #1",
+  "v": ""
+ },
+ {
+  "id": "crooked-kingdom",
+  "title": "Crooked Kingdom",
+  "author": "Leigh Bardugo",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 536,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2016,
+  "series": "Six of Crows #2",
+  "v": ""
+ },
+ {
+  "id": "the-poppy-war",
+  "title": "The Poppy War",
+  "author": "R.F. Kuang",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 530,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2018,
+  "series": "The Poppy War #1",
+  "v": ""
+ },
+ {
+  "id": "babel",
+  "title": "Babel",
+  "author": "R.F. Kuang",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 545,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2022,
+  "v": ""
+ },
+ {
+  "id": "the-priory-of-the-orange-tree",
+  "title": "The Priory of the Orange Tree",
+  "author": "Samantha Shannon",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 830,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2019,
+  "v": ""
+ },
+ {
+  "id": "the-bear-and-the-nightingale",
+  "title": "The Bear and the Nightingale",
+  "author": "Katherine Arden",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 323,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2017,
+  "series": "Winternight #1",
+  "v": ""
+ },
+ {
+  "id": "circe",
+  "title": "Circe",
+  "author": "Madeline Miller",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 393,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2018,
+  "v": ""
+ },
+ {
+  "id": "the-song-of-achilles",
+  "title": "The Song of Achilles",
+  "author": "Madeline Miller",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 378,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2011,
+  "v": ""
+ },
+ {
+  "id": "the-night-circus",
+  "title": "The Night Circus",
+  "author": "Erin Morgenstern",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 387,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2011,
+  "v": ""
+ },
+ {
+  "id": "storm-front",
+  "title": "Storm Front",
+  "author": "Jim Butcher",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 322,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2000,
+  "series": "The Dresden Files #1",
+  "v": ""
+ },
+ {
+  "id": "senlin-ascends",
+  "title": "Senlin Ascends",
+  "author": "Josiah Bancroft",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 389,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2013,
+  "series": "The Books of Babel #1",
+  "v": ""
+ },
+ {
+  "id": "the-grace-of-kings",
+  "title": "The Grace of Kings",
+  "author": "Ken Liu",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 623,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2015,
+  "series": "The Dandelion Dynasty #1",
+  "v": ""
+ },
+ {
+  "id": "the-once-and-future-king",
+  "title": "The Once and Future King",
+  "author": "T.H. White",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 639,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1958,
+  "v": ""
+ },
+ {
+  "id": "the-mists-of-avalon",
+  "title": "The Mists of Avalon",
+  "author": "Marion Zimmer Bradley",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 876,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1983,
+  "v": ""
+ },
+ {
+  "id": "the-magicians",
+  "title": "The Magicians",
+  "author": "Lev Grossman",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 402,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2009,
+  "series": "The Magicians #1",
+  "v": ""
+ },
+ {
+  "id": "the-riddle-master-of-hed",
+  "title": "The Riddle-Master of Hed",
+  "author": "Patricia A. McKillip",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 228,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1976,
+  "v": ""
+ },
+ {
+  "id": "nine-princes-in-amber",
+  "title": "Nine Princes in Amber",
+  "author": "Roger Zelazny",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 175,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1970,
+  "series": "The Chronicles of Amber #1",
+  "v": ""
+ },
+ {
+  "id": "the-crystal-cave",
+  "title": "The Crystal Cave",
+  "author": "Mary Stewart",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 384,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1970,
+  "series": "The Arthurian Saga #1",
+  "v": ""
+ },
+ {
+  "id": "the-book-of-three",
+  "title": "The Book of Three",
+  "author": "Lloyd Alexander",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 190,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1964,
+  "series": "The Chronicles of Prydain #1",
+  "v": ""
+ },
+ {
+  "id": "sabriel",
+  "title": "Sabriel",
+  "author": "Garth Nix",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 292,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1995,
+  "series": "The Old Kingdom #1",
+  "v": ""
+ },
+ {
+  "id": "kushiels-dart",
+  "title": "Kushiel's Dart",
+  "author": "Jacqueline Carey",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 701,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2001,
+  "v": ""
+ },
+ {
+  "id": "city-of-stairs",
+  "title": "City of Stairs",
+  "author": "Robert Jackson Bennett",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 452,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2014,
+  "series": "The Divine Cities #1",
+  "v": ""
+ },
+ {
+  "id": "foundryside",
+  "title": "Foundryside",
+  "author": "Robert Jackson Bennett",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 512,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2018,
+  "series": "The Founders #1",
+  "v": ""
+ },
+ {
+  "id": "jade-city",
+  "title": "Jade City",
+  "author": "Fonda Lee",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 498,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2017,
+  "series": "The Green Bone Saga #1",
+  "v": ""
+ },
+ {
+  "id": "theft-of-swords",
+  "title": "Theft of Swords",
+  "author": "Michael J. Sullivan",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 688,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2011,
+  "series": "The Riyria Revelations #1",
+  "v": ""
+ },
+ {
+  "id": "kings-of-the-wyld",
+  "title": "Kings of the Wyld",
+  "author": "Nicholas Eames",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 544,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2017,
+  "series": "The Band #1",
+  "v": ""
+ },
+ {
+  "id": "lord-fouls-bane",
+  "title": "Lord Foul's Bane",
+  "author": "Stephen R. Donaldson",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 480,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1977,
+  "v": ""
+ },
+ {
+  "id": "wizards-first-rule",
+  "title": "Wizard's First Rule",
+  "author": "Terry Goodkind",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 836,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1994,
+  "series": "The Sword of Truth #1",
+  "v": ""
+ },
+ {
+  "id": "the-neverending-story",
+  "title": "The Neverending Story",
+  "author": "Michael Ende",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 396,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1979,
+  "v": ""
+ },
+ {
+  "id": "the-princess-bride",
+  "title": "The Princess Bride",
+  "author": "William Goldman",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 283,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1973,
+  "v": ""
+ },
+ {
+  "id": "watership-down",
+  "title": "Watership Down",
+  "author": "Richard Adams",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 413,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1972,
+  "v": ""
+ },
+ {
+  "id": "something-wicked-this-way-comes",
+  "title": "Something Wicked This Way Comes",
+  "author": "Ray Bradbury",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 293,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1962,
+  "v": ""
+ },
+ {
+  "id": "the-dark-is-rising",
+  "title": "The Dark Is Rising",
+  "author": "Susan Cooper",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 216,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1973,
+  "series": "The Dark Is Rising #2",
+  "v": ""
+ },
+ {
+  "id": "howls-moving-castle",
+  "title": "Howl's Moving Castle",
+  "author": "Diana Wynne Jones",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 212,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1986,
+  "v": ""
+ },
+ {
+  "id": "the-rage-of-dragons",
+  "title": "The Rage of Dragons",
+  "author": "Evan Winter",
+  "genre": "fantasy",
+  "hook": "",
+  "tags": [],
+  "pages": 544,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2017,
+  "series": "The Burning #1",
+  "v": ""
+ },
+ {
+  "id": "dune",
+  "title": "Dune",
+  "author": "Frank Herbert",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 412,
+  "cover": {
+   "color": "#162238",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1965,
+  "series": "Dune #1",
+  "v": ""
+ },
+ {
+  "id": "dune-messiah",
+  "title": "Dune Messiah",
+  "author": "Frank Herbert",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 256,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1969,
+  "series": "Dune #2",
+  "v": ""
+ },
+ {
+  "id": "children-of-dune",
+  "title": "Children of Dune",
+  "author": "Frank Herbert",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 444,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1976,
+  "series": "Dune #3",
+  "v": ""
+ },
+ {
+  "id": "god-emperor-of-dune",
+  "title": "God Emperor of Dune",
+  "author": "Frank Herbert",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 423,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1981,
+  "series": "Dune #4",
+  "v": ""
+ },
+ {
+  "id": "foundation",
+  "title": "Foundation",
+  "author": "Isaac Asimov",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 255,
+  "cover": {
+   "color": "#263347",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1951,
+  "series": "Foundation #1",
+  "v": ""
+ },
+ {
+  "id": "foundation-and-empire",
+  "title": "Foundation and Empire",
+  "author": "Isaac Asimov",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 247,
+  "cover": {
+   "color": "#121212",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1952,
+  "series": "Foundation #2",
+  "v": ""
+ },
+ {
+  "id": "second-foundation",
+  "title": "Second Foundation",
+  "author": "Isaac Asimov",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 210,
+  "cover": {
+   "color": "#121212",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1953,
+  "series": "Foundation #3",
+  "v": ""
+ },
+ {
+  "id": "foundations-edge",
+  "title": "Foundation's Edge",
+  "author": "Isaac Asimov",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 367,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1982,
+  "series": "Foundation #4",
+  "v": ""
+ },
+ {
+  "id": "i-robot",
+  "title": "I, Robot",
+  "author": "Isaac Asimov",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 253,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1950,
+  "v": ""
+ },
+ {
+  "id": "the-caves-of-steel",
+  "title": "The Caves of Steel",
+  "author": "Isaac Asimov",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 206,
+  "cover": {
+   "color": "#162238",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1954,
+  "v": ""
+ },
+ {
+  "id": "the-end-of-eternity",
+  "title": "The End of Eternity",
+  "author": "Isaac Asimov",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 191,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1955,
+  "v": ""
+ },
+ {
+  "id": "the-gods-themselves",
+  "title": "The Gods Themselves",
+  "author": "Isaac Asimov",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 288,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1972,
+  "v": ""
+ },
+ {
+  "id": "2001-a-space-odyssey",
+  "title": "2001: A Space Odyssey",
+  "author": "Arthur C. Clarke",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 297,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1968,
+  "v": ""
+ },
+ {
+  "id": "childhoods-end",
+  "title": "Childhood's End",
+  "author": "Arthur C. Clarke",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 218,
+  "cover": {
+   "color": "#263347",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1953,
+  "v": ""
+ },
+ {
+  "id": "rendezvous-with-rama",
+  "title": "Rendezvous with Rama",
+  "author": "Arthur C. Clarke",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 243,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1973,
+  "v": ""
+ },
+ {
+  "id": "the-fountains-of-paradise",
+  "title": "The Fountains of Paradise",
+  "author": "Arthur C. Clarke",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 261,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1979,
+  "v": ""
+ },
+ {
+  "id": "the-city-and-the-stars",
+  "title": "The City and the Stars",
+  "author": "Arthur C. Clarke",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 255,
+  "cover": {
+   "color": "#263347",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1956,
+  "v": ""
+ },
+ {
+  "id": "stranger-in-a-strange-land",
+  "title": "Stranger in a Strange Land",
+  "author": "Robert A. Heinlein",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 438,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1961,
+  "v": ""
+ },
+ {
+  "id": "starship-troopers",
+  "title": "Starship Troopers",
+  "author": "Robert A. Heinlein",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 263,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1959,
+  "v": ""
+ },
+ {
+  "id": "the-moon-is-a-harsh-mistress",
+  "title": "The Moon Is a Harsh Mistress",
+  "author": "Robert A. Heinlein",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 382,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1966,
+  "v": ""
+ },
+ {
+  "id": "have-space-suit-will-travel",
+  "title": "Have Space Suit, Will Travel",
+  "author": "Robert A. Heinlein",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 276,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1958,
+  "v": ""
+ },
+ {
+  "id": "do-androids-dream-of-electric-sheep",
+  "title": "Do Androids Dream of Electric Sheep?",
+  "author": "Philip K. Dick",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 210,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1968,
+  "v": ""
+ },
+ {
+  "id": "the-man-in-the-high-castle",
+  "title": "The Man in the High Castle",
+  "author": "Philip K. Dick",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 259,
+  "cover": {
+   "color": "#121212",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1962,
+  "v": ""
+ },
+ {
+  "id": "ubik",
+  "title": "Ubik",
+  "author": "Philip K. Dick",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 202,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1969,
+  "v": ""
+ },
+ {
+  "id": "a-scanner-darkly",
+  "title": "A Scanner Darkly",
+  "author": "Philip K. Dick",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 220,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1977,
+  "v": ""
+ },
+ {
+  "id": "flow-my-tears-the-policeman-said",
+  "title": "Flow My Tears, the Policeman Said",
+  "author": "Philip K. Dick",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 231,
+  "cover": {
+   "color": "#162238",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1974,
+  "v": ""
+ },
+ {
+  "id": "the-left-hand-of-darkness",
+  "title": "The Left Hand of Darkness",
+  "author": "Ursula K. Le Guin",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 286,
+  "cover": {
+   "color": "#263347",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1969,
+  "series": "Hainish Cycle",
+  "v": ""
+ },
+ {
+  "id": "the-dispossessed",
+  "title": "The Dispossessed",
+  "author": "Ursula K. Le Guin",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 341,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1974,
+  "series": "Hainish Cycle",
+  "v": ""
+ },
+ {
+  "id": "the-lathe-of-heaven",
+  "title": "The Lathe of Heaven",
+  "author": "Ursula K. Le Guin",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 175,
+  "cover": {
+   "color": "#121212",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1971,
+  "v": ""
+ },
+ {
+  "id": "neuromancer",
+  "title": "Neuromancer",
+  "author": "William Gibson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 271,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1984,
+  "series": "Sprawl #1",
+  "v": ""
+ },
+ {
+  "id": "count-zero",
+  "title": "Count Zero",
+  "author": "William Gibson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 256,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1986,
+  "series": "Sprawl #2",
+  "v": ""
+ },
+ {
+  "id": "mona-lisa-overdrive",
+  "title": "Mona Lisa Overdrive",
+  "author": "William Gibson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 308,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1988,
+  "series": "Sprawl #3",
+  "v": ""
+ },
+ {
+  "id": "pattern-recognition",
+  "title": "Pattern Recognition",
+  "author": "William Gibson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 356,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2003,
+  "v": ""
+ },
+ {
+  "id": "snow-crash",
+  "title": "Snow Crash",
+  "author": "Neal Stephenson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 440,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1992,
+  "v": ""
+ },
+ {
+  "id": "the-diamond-age",
+  "title": "The Diamond Age",
+  "author": "Neal Stephenson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 455,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1995,
+  "v": ""
+ },
+ {
+  "id": "cryptonomicon",
+  "title": "Cryptonomicon",
+  "author": "Neal Stephenson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 918,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1999,
+  "v": ""
+ },
+ {
+  "id": "anathem",
+  "title": "Anathem",
+  "author": "Neal Stephenson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 937,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2008,
+  "v": ""
+ },
+ {
+  "id": "seveneves",
+  "title": "Seveneves",
+  "author": "Neal Stephenson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 880,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2015,
+  "v": ""
+ },
+ {
+  "id": "enders-game",
+  "title": "Ender's Game",
+  "author": "Orson Scott Card",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 324,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1985,
+  "series": "Ender's Saga #1",
+  "v": ""
+ },
+ {
+  "id": "speaker-for-the-dead",
+  "title": "Speaker for the Dead",
+  "author": "Orson Scott Card",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 382,
+  "cover": {
+   "color": "#162238",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1986,
+  "series": "Ender's Saga #2",
+  "v": ""
+ },
+ {
+  "id": "xenocide",
+  "title": "Xenocide",
+  "author": "Orson Scott Card",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 394,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1991,
+  "series": "Ender's Saga #3",
+  "v": ""
+ },
+ {
+  "id": "hyperion",
+  "title": "Hyperion",
+  "author": "Dan Simmons",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 482,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1989,
+  "series": "Hyperion Cantos #1",
+  "v": ""
+ },
+ {
+  "id": "the-fall-of-hyperion",
+  "title": "The Fall of Hyperion",
+  "author": "Dan Simmons",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 517,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1990,
+  "series": "Hyperion Cantos #2",
+  "v": ""
+ },
+ {
+  "id": "endymion",
+  "title": "Endymion",
+  "author": "Dan Simmons",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 563,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1996,
+  "series": "Hyperion Cantos #3",
+  "v": ""
+ },
+ {
+  "id": "the-rise-of-endymion",
+  "title": "The Rise of Endymion",
+  "author": "Dan Simmons",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 709,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1997,
+  "series": "Hyperion Cantos #4",
+  "v": ""
+ },
+ {
+  "id": "consider-phlebas",
+  "title": "Consider Phlebas",
+  "author": "Iain M. Banks",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 471,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1987,
+  "series": "Culture #1",
+  "v": ""
+ },
+ {
+  "id": "the-player-of-games",
+  "title": "The Player of Games",
+  "author": "Iain M. Banks",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 309,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1988,
+  "series": "Culture #2",
+  "v": ""
+ },
+ {
+  "id": "use-of-weapons",
+  "title": "Use of Weapons",
+  "author": "Iain M. Banks",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 411,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1990,
+  "series": "Culture #3",
+  "v": ""
+ },
+ {
+  "id": "excession",
+  "title": "Excession",
+  "author": "Iain M. Banks",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 451,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1996,
+  "series": "Culture #5",
+  "v": ""
+ },
+ {
+  "id": "look-to-windward",
+  "title": "Look to Windward",
+  "author": "Iain M. Banks",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 357,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2000,
+  "series": "Culture #7",
+  "v": ""
+ },
+ {
+  "id": "the-three-body-problem",
+  "title": "The Three-Body Problem",
+  "author": "Liu Cixin",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 400,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2008,
+  "series": "Remembrance of Earth's Past #1",
+  "v": ""
+ },
+ {
+  "id": "the-dark-forest",
+  "title": "The Dark Forest",
+  "author": "Liu Cixin",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 512,
+  "cover": {
+   "color": "#121212",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2008,
+  "series": "Remembrance of Earth's Past #2",
+  "v": ""
+ },
+ {
+  "id": "deaths-end",
+  "title": "Death's End",
+  "author": "Liu Cixin",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 604,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2010,
+  "series": "Remembrance of Earth's Past #3",
+  "v": ""
+ },
+ {
+  "id": "ancillary-justice",
+  "title": "Ancillary Justice",
+  "author": "Ann Leckie",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 386,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2013,
+  "series": "Imperial Radch #1",
+  "v": ""
+ },
+ {
+  "id": "ancillary-sword",
+  "title": "Ancillary Sword",
+  "author": "Ann Leckie",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 356,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2014,
+  "series": "Imperial Radch #2",
+  "v": ""
+ },
+ {
+  "id": "ancillary-mercy",
+  "title": "Ancillary Mercy",
+  "author": "Ann Leckie",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 330,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2015,
+  "series": "Imperial Radch #3",
+  "v": ""
+ },
+ {
+  "id": "leviathan-wakes",
+  "title": "Leviathan Wakes",
+  "author": "James S.A. Corey",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 561,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2011,
+  "series": "The Expanse #1",
+  "v": ""
+ },
+ {
+  "id": "calibans-war",
+  "title": "Caliban's War",
+  "author": "James S.A. Corey",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 595,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2012,
+  "series": "The Expanse #2",
+  "v": ""
+ },
+ {
+  "id": "abaddons-gate",
+  "title": "Abaddon's Gate",
+  "author": "James S.A. Corey",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 539,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2013,
+  "series": "The Expanse #3",
+  "v": ""
+ },
+ {
+  "id": "cibola-burn",
+  "title": "Cibola Burn",
+  "author": "James S.A. Corey",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 583,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2014,
+  "series": "The Expanse #4",
+  "v": ""
+ },
+ {
+  "id": "nemesis-games",
+  "title": "Nemesis Games",
+  "author": "James S.A. Corey",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 536,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2015,
+  "series": "The Expanse #5",
+  "v": ""
+ },
+ {
+  "id": "pandoras-star",
+  "title": "Pandora's Star",
+  "author": "Peter F. Hamilton",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 768,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2004,
+  "series": "Commonwealth Saga #1",
+  "v": ""
+ },
+ {
+  "id": "judas-unchained",
+  "title": "Judas Unchained",
+  "author": "Peter F. Hamilton",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 1008,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2005,
+  "series": "Commonwealth Saga #2",
+  "v": ""
+ },
+ {
+  "id": "revelation-space",
+  "title": "Revelation Space",
+  "author": "Alastair Reynolds",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 545,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2000,
+  "series": "Revelation Space #1",
+  "v": ""
+ },
+ {
+  "id": "chasm-city",
+  "title": "Chasm City",
+  "author": "Alastair Reynolds",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 694,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2001,
+  "v": ""
+ },
+ {
+  "id": "house-of-suns",
+  "title": "House of Suns",
+  "author": "Alastair Reynolds",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 473,
+  "cover": {
+   "color": "#162238",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2008,
+  "v": ""
+ },
+ {
+  "id": "red-mars",
+  "title": "Red Mars",
+  "author": "Kim Stanley Robinson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 572,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1992,
+  "series": "Mars Trilogy #1",
+  "v": ""
+ },
+ {
+  "id": "green-mars",
+  "title": "Green Mars",
+  "author": "Kim Stanley Robinson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 535,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1993,
+  "series": "Mars Trilogy #2",
+  "v": ""
+ },
+ {
+  "id": "blue-mars",
+  "title": "Blue Mars",
+  "author": "Kim Stanley Robinson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 609,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1996,
+  "series": "Mars Trilogy #3",
+  "v": ""
+ },
+ {
+  "id": "the-ministry-for-the-future",
+  "title": "The Ministry for the Future",
+  "author": "Kim Stanley Robinson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 563,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2020,
+  "v": ""
+ },
+ {
+  "id": "a-fire-upon-the-deep",
+  "title": "A Fire Upon the Deep",
+  "author": "Vernor Vinge",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 613,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1992,
+  "series": "Zones of Thought #1",
+  "v": ""
+ },
+ {
+  "id": "a-deepness-in-the-sky",
+  "title": "A Deepness in the Sky",
+  "author": "Vernor Vinge",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 606,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1999,
+  "series": "Zones of Thought #2",
+  "v": ""
+ },
+ {
+  "id": "the-warriors-apprentice",
+  "title": "The Warrior's Apprentice",
+  "author": "Lois McMaster Bujold",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 315,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1986,
+  "series": "Vorkosigan Saga",
+  "v": ""
+ },
+ {
+  "id": "barrayar",
+  "title": "Barrayar",
+  "author": "Lois McMaster Bujold",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 386,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1991,
+  "series": "Vorkosigan Saga",
+  "v": ""
+ },
+ {
+  "id": "the-forever-war",
+  "title": "The Forever War",
+  "author": "Joe Haldeman",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 278,
+  "cover": {
+   "color": "#121212",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1974,
+  "v": ""
+ },
+ {
+  "id": "ringworld",
+  "title": "Ringworld",
+  "author": "Larry Niven",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 342,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1970,
+  "series": "Ringworld #1",
+  "v": ""
+ },
+ {
+  "id": "the-mote-in-gods-eye",
+  "title": "The Mote in God's Eye",
+  "author": "Larry Niven & Jerry Pournelle",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 537,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1974,
+  "v": ""
+ },
+ {
+  "id": "gateway",
+  "title": "Gateway",
+  "author": "Frederik Pohl",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 313,
+  "cover": {
+   "color": "#162238",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1977,
+  "series": "Heechee Saga #1",
+  "v": ""
+ },
+ {
+  "id": "the-stars-my-destination",
+  "title": "The Stars My Destination",
+  "author": "Alfred Bester",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 258,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1956,
+  "v": ""
+ },
+ {
+  "id": "the-demolished-man",
+  "title": "The Demolished Man",
+  "author": "Alfred Bester",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 250,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1953,
+  "v": ""
+ },
+ {
+  "id": "a-canticle-for-leibowitz",
+  "title": "A Canticle for Leibowitz",
+  "author": "Walter M. Miller Jr.",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 334,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1959,
+  "v": ""
+ },
+ {
+  "id": "fahrenheit-451",
+  "title": "Fahrenheit 451",
+  "author": "Ray Bradbury",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 249,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1953,
+  "v": ""
+ },
+ {
+  "id": "the-martian-chronicles",
+  "title": "The Martian Chronicles",
+  "author": "Ray Bradbury",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 222,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1950,
+  "v": ""
+ },
+ {
+  "id": "brave-new-world",
+  "title": "Brave New World",
+  "author": "Aldous Huxley",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 268,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1932,
+  "v": ""
+ },
+ {
+  "id": "nineteen-eighty-four",
+  "title": "Nineteen Eighty-Four",
+  "author": "George Orwell",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 328,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1949,
+  "v": ""
+ },
+ {
+  "id": "the-time-machine",
+  "title": "The Time Machine",
+  "author": "H.G. Wells",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 118,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1895,
+  "v": ""
+ },
+ {
+  "id": "the-war-of-the-worlds",
+  "title": "The War of the Worlds",
+  "author": "H.G. Wells",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 287,
+  "cover": {
+   "color": "#121212",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1898,
+  "v": ""
+ },
+ {
+  "id": "twenty-thousand-leagues-under-the-seas",
+  "title": "Twenty Thousand Leagues Under the Seas",
+  "author": "Jules Verne",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 450,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1870,
+  "v": ""
+ },
+ {
+  "id": "journey-to-the-centre-of-the-earth",
+  "title": "Journey to the Centre of the Earth",
+  "author": "Jules Verne",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 240,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1864,
+  "v": ""
+ },
+ {
+  "id": "frankenstein",
+  "title": "Frankenstein",
+  "author": "Mary Shelley",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 280,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1818,
+  "v": ""
+ },
+ {
+  "id": "slaughterhouse-five",
+  "title": "Slaughterhouse-Five",
+  "author": "Kurt Vonnegut",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 275,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1969,
+  "v": ""
+ },
+ {
+  "id": "cats-cradle",
+  "title": "Cat's Cradle",
+  "author": "Kurt Vonnegut",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 304,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1963,
+  "v": ""
+ },
+ {
+  "id": "the-hitchhikers-guide-to-the-galaxy",
+  "title": "The Hitchhiker's Guide to the Galaxy",
+  "author": "Douglas Adams",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 224,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1979,
+  "series": "Hitchhiker's Guide #1",
+  "v": ""
+ },
+ {
+  "id": "the-restaurant-at-the-end-of-the-universe",
+  "title": "The Restaurant at the End of the Universe",
+  "author": "Douglas Adams",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 250,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1980,
+  "series": "Hitchhiker's Guide #2",
+  "v": ""
+ },
+ {
+  "id": "the-handmaids-tale",
+  "title": "The Handmaid's Tale",
+  "author": "Margaret Atwood",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 311,
+  "cover": {
+   "color": "#121212",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1985,
+  "v": ""
+ },
+ {
+  "id": "oryx-and-crake",
+  "title": "Oryx and Crake",
+  "author": "Margaret Atwood",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 376,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2003,
+  "series": "MaddAddam #1",
+  "v": ""
+ },
+ {
+  "id": "kindred",
+  "title": "Kindred",
+  "author": "Octavia E. Butler",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 264,
+  "cover": {
+   "color": "#263347",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1979,
+  "v": ""
+ },
+ {
+  "id": "parable-of-the-sower",
+  "title": "Parable of the Sower",
+  "author": "Octavia E. Butler",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 345,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1993,
+  "v": ""
+ },
+ {
+  "id": "dawn",
+  "title": "Dawn",
+  "author": "Octavia E. Butler",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 264,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1987,
+  "series": "Xenogenesis #1",
+  "v": ""
+ },
+ {
+  "id": "dhalgren",
+  "title": "Dhalgren",
+  "author": "Samuel R. Delany",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 801,
+  "cover": {
+   "color": "#263347",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1975,
+  "v": ""
+ },
+ {
+  "id": "nova",
+  "title": "Nova",
+  "author": "Samuel R. Delany",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 279,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1968,
+  "v": ""
+ },
+ {
+  "id": "solaris",
+  "title": "Solaris",
+  "author": "Stanisław Lem",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 204,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1961,
+  "v": ""
+ },
+ {
+  "id": "roadside-picnic",
+  "title": "Roadside Picnic",
+  "author": "Arkady & Boris Strugatsky",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 145,
+  "cover": {
+   "color": "#162238",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1972,
+  "v": ""
+ },
+ {
+  "id": "the-martian",
+  "title": "The Martian",
+  "author": "Andy Weir",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 369,
+  "cover": {
+   "color": "#121212",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2011,
+  "v": ""
+ },
+ {
+  "id": "project-hail-mary",
+  "title": "Project Hail Mary",
+  "author": "Andy Weir",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 476,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2021,
+  "v": ""
+ },
+ {
+  "id": "red-rising",
+  "title": "Red Rising",
+  "author": "Pierce Brown",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 382,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2014,
+  "series": "Red Rising #1",
+  "v": ""
+ },
+ {
+  "id": "golden-son",
+  "title": "Golden Son",
+  "author": "Pierce Brown",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 442,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2015,
+  "series": "Red Rising #2",
+  "v": ""
+ },
+ {
+  "id": "morning-star",
+  "title": "Morning Star",
+  "author": "Pierce Brown",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 524,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2016,
+  "series": "Red Rising #3",
+  "v": ""
+ },
+ {
+  "id": "children-of-time",
+  "title": "Children of Time",
+  "author": "Adrian Tchaikovsky",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 600,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2015,
+  "series": "Children of Time #1",
+  "v": ""
+ },
+ {
+  "id": "children-of-ruin",
+  "title": "Children of Ruin",
+  "author": "Adrian Tchaikovsky",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 576,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2019,
+  "series": "Children of Time #2",
+  "v": ""
+ },
+ {
+  "id": "the-long-way-to-a-small-angry-planet",
+  "title": "The Long Way to a Small, Angry Planet",
+  "author": "Becky Chambers",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 404,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2014,
+  "series": "Wayfarers #1",
+  "v": ""
+ },
+ {
+  "id": "all-systems-red",
+  "title": "All Systems Red",
+  "author": "Martha Wells",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 144,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2017,
+  "series": "The Murderbot Diaries #1",
+  "v": ""
+ },
+ {
+  "id": "a-memory-called-empire",
+  "title": "A Memory Called Empire",
+  "author": "Arkady Martine",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 462,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2019,
+  "series": "Teixcalaan #1",
+  "v": ""
+ },
+ {
+  "id": "stories-of-your-life-and-others",
+  "title": "Stories of Your Life and Others",
+  "author": "Ted Chiang",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 281,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2002,
+  "v": ""
+ },
+ {
+  "id": "exhalation",
+  "title": "Exhalation",
+  "author": "Ted Chiang",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 352,
+  "cover": {
+   "color": "#263347",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2019,
+  "v": ""
+ },
+ {
+  "id": "the-shadow-of-the-torturer",
+  "title": "The Shadow of the Torturer",
+  "author": "Gene Wolfe",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 303,
+  "cover": {
+   "color": "#162238",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1980,
+  "series": "The Book of the New Sun #1",
+  "v": ""
+ },
+ {
+  "id": "the-claw-of-the-conciliator",
+  "title": "The Claw of the Conciliator",
+  "author": "Gene Wolfe",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 303,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1981,
+  "series": "The Book of the New Sun #2",
+  "v": ""
+ },
+ {
+  "id": "downbelow-station",
+  "title": "Downbelow Station",
+  "author": "C.J. Cherryh",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 432,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1981,
+  "v": ""
+ },
+ {
+  "id": "cyteen",
+  "title": "Cyteen",
+  "author": "C.J. Cherryh",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 680,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1988,
+  "v": ""
+ },
+ {
+  "id": "diaspora",
+  "title": "Diaspora",
+  "author": "Greg Egan",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 352,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1997,
+  "v": ""
+ },
+ {
+  "id": "permutation-city",
+  "title": "Permutation City",
+  "author": "Greg Egan",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 310,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1994,
+  "v": ""
+ },
+ {
+  "id": "doomsday-book",
+  "title": "Doomsday Book",
+  "author": "Connie Willis",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 445,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1992,
+  "v": ""
+ },
+ {
+  "id": "to-say-nothing-of-the-dog",
+  "title": "To Say Nothing of the Dog",
+  "author": "Connie Willis",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 434,
+  "cover": {
+   "color": "#162238",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1997,
+  "v": ""
+ },
+ {
+  "id": "never-let-me-go",
+  "title": "Never Let Me Go",
+  "author": "Kazuo Ishiguro",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 288,
+  "cover": {
+   "color": "#121212",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2005,
+  "v": ""
+ },
+ {
+  "id": "klara-and-the-sun",
+  "title": "Klara and the Sun",
+  "author": "Kazuo Ishiguro",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 303,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2021,
+  "v": ""
+ },
+ {
+  "id": "the-road",
+  "title": "The Road",
+  "author": "Cormac McCarthy",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 287,
+  "cover": {
+   "color": "#162238",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2006,
+  "v": ""
+ },
+ {
+  "id": "station-eleven",
+  "title": "Station Eleven",
+  "author": "Emily St. John Mandel",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 333,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2014,
+  "v": ""
+ },
+ {
+  "id": "altered-carbon",
+  "title": "Altered Carbon",
+  "author": "Richard K. Morgan",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 375,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2002,
+  "series": "Takeshi Kovacs #1",
+  "v": ""
+ },
+ {
+  "id": "blindsight",
+  "title": "Blindsight",
+  "author": "Peter Watts",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 384,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2006,
+  "v": ""
+ },
+ {
+  "id": "accelerando",
+  "title": "Accelerando",
+  "author": "Charles Stross",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 415,
+  "cover": {
+   "color": "#263347",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2005,
+  "v": ""
+ },
+ {
+  "id": "annihilation",
+  "title": "Annihilation",
+  "author": "Jeff VanderMeer",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 195,
+  "cover": {
+   "color": "#162238",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2014,
+  "series": "Southern Reach #1",
+  "v": ""
+ },
+ {
+  "id": "dying-inside",
+  "title": "Dying Inside",
+  "author": "Robert Silverberg",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 245,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1972,
+  "v": ""
+ },
+ {
+  "id": "to-your-scattered-bodies-go",
+  "title": "To Your Scattered Bodies Go",
+  "author": "Philip José Farmer",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 222,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1971,
+  "series": "Riverworld #1",
+  "v": ""
+ },
+ {
+  "id": "the-day-of-the-triffids",
+  "title": "The Day of the Triffids",
+  "author": "John Wyndham",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 272,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1951,
+  "v": ""
+ },
+ {
+  "id": "the-midwich-cuckoos",
+  "title": "The Midwich Cuckoos",
+  "author": "John Wyndham",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 239,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1957,
+  "v": ""
+ },
+ {
+  "id": "last-and-first-men",
+  "title": "Last and First Men",
+  "author": "Olaf Stapledon",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 368,
+  "cover": {
+   "color": "#162238",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1930,
+  "v": ""
+ },
+ {
+  "id": "star-maker",
+  "title": "Star Maker",
+  "author": "Olaf Stapledon",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 339,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1937,
+  "v": ""
+ },
+ {
+  "id": "flowers-for-algernon",
+  "title": "Flowers for Algernon",
+  "author": "Daniel Keyes",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 311,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1966,
+  "v": ""
+ },
+ {
+  "id": "the-man-who-fell-to-earth",
+  "title": "The Man Who Fell to Earth",
+  "author": "Walter Tevis",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 209,
+  "cover": {
+   "color": "#1e2b45",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1963,
+  "v": ""
+ },
+ {
+  "id": "dark-matter",
+  "title": "Dark Matter",
+  "author": "Blake Crouch",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 342,
+  "cover": {
+   "color": "#162238",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2016,
+  "v": ""
+ },
+ {
+  "id": "ready-player-one",
+  "title": "Ready Player One",
+  "author": "Ernest Cline",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 374,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2011,
+  "v": ""
+ },
+ {
+  "id": "the-hunger-games",
+  "title": "The Hunger Games",
+  "author": "Suzanne Collins",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 374,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2008,
+  "series": "The Hunger Games #1",
+  "v": ""
+ },
+ {
+  "id": "catching-fire",
+  "title": "Catching Fire",
+  "author": "Suzanne Collins",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 391,
+  "cover": {
+   "color": "#162238",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2009,
+  "series": "The Hunger Games #2",
+  "v": ""
+ },
+ {
+  "id": "mockingjay",
+  "title": "Mockingjay",
+  "author": "Suzanne Collins",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 390,
+  "cover": {
+   "color": "#162238",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2010,
+  "series": "The Hunger Games #3",
+  "v": ""
+ },
+ {
+  "id": "a-wrinkle-in-time",
+  "title": "A Wrinkle in Time",
+  "author": "Madeleine L'Engle",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 211,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1962,
+  "v": ""
+ },
+ {
+  "id": "old-mans-war",
+  "title": "Old Man's War",
+  "author": "John Scalzi",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 320,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2005,
+  "series": "Old Man's War #1",
+  "v": ""
+ },
+ {
+  "id": "redshirts",
+  "title": "Redshirts",
+  "author": "John Scalzi",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 317,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2012,
+  "v": ""
+ },
+ {
+  "id": "wool",
+  "title": "Wool",
+  "author": "Hugh Howey",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 509,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2011,
+  "series": "Silo #1",
+  "v": ""
+ },
+ {
+  "id": "binti",
+  "title": "Binti",
+  "author": "Nnedi Okorafor",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 96,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2015,
+  "series": "Binti #1",
+  "v": ""
+ },
+ {
+  "id": "ninefox-gambit",
+  "title": "Ninefox Gambit",
+  "author": "Yoon Ha Lee",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 384,
+  "cover": {
+   "color": "#121212",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2016,
+  "series": "The Machineries of Empire #1",
+  "v": ""
+ },
+ {
+  "id": "gideon-the-ninth",
+  "title": "Gideon the Ninth",
+  "author": "Tamsyn Muir",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 448,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2019,
+  "series": "The Locked Tomb #1",
+  "v": ""
+ },
+ {
+  "id": "too-like-the-lightning",
+  "title": "Too Like the Lightning",
+  "author": "Ada Palmer",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 432,
+  "cover": {
+   "color": "#2e3a3d",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2016,
+  "series": "Terra Ignota #1",
+  "v": ""
+ },
+ {
+  "id": "hothouse",
+  "title": "Hothouse",
+  "author": "Brian Aldiss",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 206,
+  "cover": {
+   "color": "#263347",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1962,
+  "v": ""
+ },
+ {
+  "id": "more-than-human",
+  "title": "More Than Human",
+  "author": "Theodore Sturgeon",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 233,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1953,
+  "v": ""
+ },
+ {
+  "id": "city",
+  "title": "City",
+  "author": "Clifford D. Simak",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 255,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1952,
+  "v": ""
+ },
+ {
+  "id": "tau-zero",
+  "title": "Tau Zero",
+  "author": "Poul Anderson",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 190,
+  "cover": {
+   "color": "#263347",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1970,
+  "v": ""
+ },
+ {
+  "id": "the-female-man",
+  "title": "The Female Man",
+  "author": "Joanna Russ",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 214,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1975,
+  "v": ""
+ },
+ {
+  "id": "woman-on-the-edge-of-time",
+  "title": "Woman on the Edge of Time",
+  "author": "Marge Piercy",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 369,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1976,
+  "v": ""
+ },
+ {
+  "id": "the-windup-girl",
+  "title": "The Windup Girl",
+  "author": "Paolo Bacigalupi",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 359,
+  "cover": {
+   "color": "#162238",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2009,
+  "v": ""
+ },
+ {
+  "id": "river-of-gods",
+  "title": "River of Gods",
+  "author": "Ian McDonald",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 583,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 2004,
+  "v": ""
+ },
+ {
+  "id": "startide-rising",
+  "title": "Startide Rising",
+  "author": "David Brin",
+  "genre": "sci-fi",
+  "hook": "",
+  "tags": [],
+  "pages": 462,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [],
+  "words": 0,
+  "kind": "summary",
+  "readable": false,
+  "year": 1983,
+  "series": "Uplift #2",
+  "v": ""
+ }
+]
