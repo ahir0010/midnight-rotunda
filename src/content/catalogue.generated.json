@@ -745,6 +745,52 @@
   "v": "e55b8d44ff"
  },
  {
+  "id": "children-of-dune",
+  "title": "Children of Dune",
+  "author": "Frank Herbert",
+  "genre": "sci-fi",
+  "hook": "Nine years after Paul vanished into the desert, his twin children must choose between a possessed aunt, a conspiring House and a terrible future, and one of them chooses to become something other than human.",
+  "tags": [
+   "science fiction",
+   "politics",
+   "prophecy",
+   "Dune",
+   "destiny"
+  ],
+  "pages": 444,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Twins"
+   },
+   {
+    "title": "The Preacher"
+   },
+   {
+    "title": "The Golden Path"
+   },
+   {
+    "title": "Alia's End"
+   },
+   {
+    "title": "Emperor Leto"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 651,
+  "kind": "summary",
+  "readable": true,
+  "v": "80a949d757",
+  "year": 1976,
+  "series": "Dune #3"
+ },
+ {
   "id": "cipher-in-lace",
   "title": "A Cipher in Lace",
   "author": "Fenna Lisle",
@@ -1259,6 +1305,46 @@
   "readable": true,
   "v": "8f116dbd9f",
   "year": 1953
+ },
+ {
+  "id": "foundation-and-empire",
+  "title": "Foundation and Empire",
+  "author": "Isaac Asimov",
+  "genre": "sci-fi",
+  "hook": "A general of the dying Empire attacks the Foundation, and a century later a mutant who can bend minds proves that the Seldon Plan never foresaw one man.",
+  "tags": [
+   "space opera",
+   "psychohistory",
+   "empire",
+   "mutant",
+   "Foundation"
+  ],
+  "pages": 247,
+  "cover": {
+   "color": "#121212",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The General"
+   },
+   {
+    "title": "The Mule"
+   },
+   {
+    "title": "The Search"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 600,
+  "kind": "summary",
+  "readable": true,
+  "v": "e8867c1f22",
+  "year": 1952,
+  "series": "Foundation #2"
  },
  {
   "id": "foundation",
@@ -2074,6 +2160,48 @@
   "kind": "original",
   "readable": true,
   "v": "93ebde333e"
+ },
+ {
+  "id": "jonathan-strange-mr-norrell",
+  "title": "Jonathan Strange & Mr Norrell",
+  "author": "Susanna Clarke",
+  "genre": "fantasy",
+  "hook": "In Regency England, two magicians revive the lost art of magic, help beat Napoleon, and quarrel, while a fairy with thistledown hair has other plans for them both.",
+  "tags": [
+   "fantasy",
+   "historical",
+   "magic",
+   "England",
+   "alternate history"
+  ],
+  "pages": 782,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Mr Norrell"
+   },
+   {
+    "title": "Jonathan Strange"
+   },
+   {
+    "title": "John Uskglass"
+   },
+   {
+    "title": "The End"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1082,
+  "kind": "summary",
+  "readable": true,
+  "v": "fe564896ba",
+  "year": 2004
  },
  {
   "id": "kelp-crown",
@@ -3399,6 +3527,54 @@
   "year": 1992
  },
  {
+  "id": "stardust",
+  "title": "Stardust",
+  "author": "Neil Gaiman",
+  "genre": "fantasy",
+  "hook": "A young man promises to fetch a fallen star for the girl he loves, and finds that the star is a woman, and that three witches and three princes are hunting her too.",
+  "tags": [
+   "fantasy",
+   "fairy tale",
+   "quest",
+   "Faerie",
+   "romance"
+  ],
+  "pages": 238,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Wall"
+   },
+   {
+    "title": "The Star"
+   },
+   {
+    "title": "The Hunt"
+   },
+   {
+    "title": "The Inn"
+   },
+   {
+    "title": "The Return"
+   },
+   {
+    "title": "The Ending"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 806,
+  "kind": "summary",
+  "readable": true,
+  "v": "dadc5d57a1",
+  "year": 1999
+ },
+ {
   "id": "talonmark",
   "title": "Talonmark",
   "author": "Hesper Lune",
@@ -4462,6 +4638,100 @@
   "series": "The Kingkiller Chronicle #1"
  },
  {
+  "id": "the-neverending-story",
+  "title": "The Neverending Story",
+  "author": "Michael Ende",
+  "genre": "fantasy",
+  "hook": "A lonely boy steals a book and discovers that its magical world is dying, and that only he can save it, at the cost of everything he remembers about himself.",
+  "tags": [
+   "fantasy",
+   "imagination",
+   "books",
+   "coming of age",
+   "classic"
+  ],
+  "pages": 396,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Book"
+   },
+   {
+    "title": "Atreyu"
+   },
+   {
+    "title": "The Nothing"
+   },
+   {
+    "title": "The Name"
+   },
+   {
+    "title": "What Wishing Costs"
+   },
+   {
+    "title": "The Water of Life"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 633,
+  "kind": "summary",
+  "readable": true,
+  "v": "4e38b87499",
+  "year": 1979
+ },
+ {
+  "id": "the-obelisk-gate",
+  "title": "The Obelisk Gate",
+  "author": "N.K. Jemisin",
+  "genre": "fantasy",
+  "hook": "A mother learns to wield the obelisks while her daughter, taken by her father, is taught by the very Guardian who once hunted her, and they are heading for a collision.",
+  "tags": [
+   "fantasy",
+   "apocalypse",
+   "motherhood",
+   "power",
+   "Broken Earth"
+  ],
+  "pages": 410,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Stillness Continues"
+   },
+   {
+    "title": "Schaffa"
+   },
+   {
+    "title": "Nassun"
+   },
+   {
+    "title": "Castrima"
+   },
+   {
+    "title": "The Siege"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 702,
+  "kind": "summary",
+  "readable": true,
+  "v": "a531ee6105",
+  "year": 2016,
+  "series": "The Broken Earth #2"
+ },
+ {
   "id": "the-return-of-the-king",
   "title": "The Return of the King",
   "author": "J.R.R. Tolkien",
@@ -4884,6 +5154,51 @@
   "v": "f04c0526d4",
   "year": 2011,
   "series": "The Kingkiller Chronicle #2"
+ },
+ {
+  "id": "watership-down",
+  "title": "Watership Down",
+  "author": "Richard Adams",
+  "genre": "fantasy",
+  "hook": "A small rabbit's terrible vision sends a band of runaways across the English countryside to found a new warren, and into a war with a tyrant general.",
+  "tags": [
+   "animal fantasy",
+   "adventure",
+   "survival",
+   "rabbits",
+   "classic"
+  ],
+  "pages": 413,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Journey"
+   },
+   {
+    "title": "On Watership Down"
+   },
+   {
+    "title": "Efrafa"
+   },
+   {
+    "title": "Hazel-rah"
+   },
+   {
+    "title": "Epilogue"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 713,
+  "kind": "summary",
+  "readable": true,
+  "v": "428d0d7627",
+  "year": 1972
  },
  {
   "id": "weight-of-unburied-kings",
@@ -6125,26 +6440,6 @@
   "v": ""
  },
  {
-  "id": "stardust",
-  "title": "Stardust",
-  "author": "Neil Gaiman",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 238,
-  "cover": {
-   "color": "#5a2a14",
-   "foil": "#dcb46e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1999,
-  "v": ""
- },
- {
   "id": "the-ocean-at-the-end-of-the-lane",
   "title": "The Ocean at the End of the Lane",
   "author": "Neil Gaiman",
@@ -6165,26 +6460,6 @@
   "v": ""
  },
  {
-  "id": "jonathan-strange-mr-norrell",
-  "title": "Jonathan Strange & Mr Norrell",
-  "author": "Susanna Clarke",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 782,
-  "cover": {
-   "color": "#33301f",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2004,
-  "v": ""
- },
- {
   "id": "piranesi",
   "title": "Piranesi",
   "author": "Susanna Clarke",
@@ -6202,27 +6477,6 @@
   "kind": "summary",
   "readable": false,
   "year": 2020,
-  "v": ""
- },
- {
-  "id": "the-obelisk-gate",
-  "title": "The Obelisk Gate",
-  "author": "N.K. Jemisin",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 410,
-  "cover": {
-   "color": "#33301f",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2016,
-  "series": "The Broken Earth #2",
   "v": ""
  },
  {
@@ -7468,26 +7722,6 @@
   "v": ""
  },
  {
-  "id": "the-neverending-story",
-  "title": "The Neverending Story",
-  "author": "Michael Ende",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 396,
-  "cover": {
-   "color": "#3d2a1c",
-   "foil": "#cfae62",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1979,
-  "v": ""
- },
- {
   "id": "the-princess-bride",
   "title": "The Princess Bride",
   "author": "William Goldman",
@@ -7505,26 +7739,6 @@
   "kind": "summary",
   "readable": false,
   "year": 1973,
-  "v": ""
- },
- {
-  "id": "watership-down",
-  "title": "Watership Down",
-  "author": "Richard Adams",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 413,
-  "cover": {
-   "color": "#1f3326",
-   "foil": "#dcb46e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1972,
   "v": ""
  },
  {
@@ -7610,27 +7824,6 @@
   "v": ""
  },
  {
-  "id": "children-of-dune",
-  "title": "Children of Dune",
-  "author": "Frank Herbert",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 444,
-  "cover": {
-   "color": "#1f2a33",
-   "foil": "#cfae62",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1976,
-  "series": "Dune #3",
-  "v": ""
- },
- {
   "id": "god-emperor-of-dune",
   "title": "God Emperor of Dune",
   "author": "Frank Herbert",
@@ -7649,27 +7842,6 @@
   "readable": false,
   "year": 1981,
   "series": "Dune #4",
-  "v": ""
- },
- {
-  "id": "foundation-and-empire",
-  "title": "Foundation and Empire",
-  "author": "Isaac Asimov",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 247,
-  "cover": {
-   "color": "#121212",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1952,
-  "series": "Foundation #2",
   "v": ""
  },
  {
