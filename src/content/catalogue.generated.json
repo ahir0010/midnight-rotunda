@@ -1,5 +1,63 @@
 [
  {
+  "id": "a-game-of-thrones",
+  "title": "A Game of Thrones",
+  "author": "George R.R. Martin",
+  "genre": "fantasy",
+  "hook": "When the king's right hand dies suddenly and the north's most honourable lord is called south to take his place, a web of lies, a hidden crime and the stirring of ancient horrors beyond the Wall begin to tear a kingdom apart.",
+  "tags": [
+   "epic fantasy",
+   "politics",
+   "war",
+   "dragons",
+   "intrigue"
+  ],
+  "pages": 694,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Prologue and the Stark Household: A Wolf in the Snow"
+   },
+   {
+    "title": "The Royal Visit: A Fall from a Tower"
+   },
+   {
+    "title": "An Assassin, a Dwarf and a Trial by Combat"
+   },
+   {
+    "title": "Ned in King's Landing"
+   },
+   {
+    "title": "Daenerys and the Dothraki"
+   },
+   {
+    "title": "At the Wall"
+   },
+   {
+    "title": "The King Dies and Ned Falls"
+   },
+   {
+    "title": "The War of the Five Kings"
+   },
+   {
+    "title": "Daenerys and the Dragons"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1894,
+  "kind": "summary",
+  "readable": true,
+  "v": "5fd2e75c38",
+  "year": 1996,
+  "series": "A Song of Ice and Fire #1"
+ },
+ {
   "id": "ambassadors-shadow",
   "title": "The Ambassador's Shadow",
   "author": "Clio Merrin",
@@ -403,6 +461,55 @@
   "kind": "original",
   "readable": true,
   "v": "33ede5310b"
+ },
+ {
+  "id": "dune",
+  "title": "Dune",
+  "author": "Frank Herbert",
+  "genre": "sci-fi",
+  "hook": "When a noble family is handed the most valuable and dangerous planet in the empire, a betrayal drives its heir into the desert, where he becomes the prophet of a people who will change the universe.",
+  "tags": [
+   "space opera",
+   "desert planet",
+   "politics",
+   "prophecy",
+   "ecology"
+  ],
+  "pages": 412,
+  "cover": {
+   "color": "#162238",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Part One, Dune: The Gift of Arrakis"
+   },
+   {
+    "title": "Part One, Dune: The Atreides on Arrakis"
+   },
+   {
+    "title": "Part One, Dune: The Betrayal"
+   },
+   {
+    "title": "Part Two, Muad'Dib: Among the Fremen"
+   },
+   {
+    "title": "Part Two, Muad'Dib: The Making of a Prophet"
+   },
+   {
+    "title": "Part Three, The Prophet: The Battle for Arrakeen"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1918,
+  "kind": "summary",
+  "readable": true,
+  "v": "becd57dbcd",
+  "year": 1965,
+  "series": "Dune #1"
  },
  {
   "id": "emberbound",
@@ -2565,27 +2672,6 @@
   "readable": false,
   "year": 1993,
   "series": "The Wheel of Time #5",
-  "v": ""
- },
- {
-  "id": "a-game-of-thrones",
-  "title": "A Game of Thrones",
-  "author": "George R.R. Martin",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 694,
-  "cover": {
-   "color": "#5a2a14",
-   "foil": "#c9a24e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1996,
-  "series": "A Song of Ice and Fire #1",
   "v": ""
  },
  {
@@ -5512,27 +5598,6 @@
   "readable": false,
   "year": 2017,
   "series": "The Burning #1",
-  "v": ""
- },
- {
-  "id": "dune",
-  "title": "Dune",
-  "author": "Frank Herbert",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 412,
-  "cover": {
-   "color": "#162238",
-   "foil": "#d8b35a",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1965,
-  "series": "Dune #1",
   "v": ""
  },
  {
