@@ -64,6 +64,52 @@
   "series": "A Song of Ice and Fire #1"
  },
  {
+  "id": "a-wizard-of-earthsea",
+  "title": "A Wizard of Earthsea",
+  "author": "Ursula K. Le Guin",
+  "genre": "fantasy",
+  "hook": "A proud, gifted boy summons a shadow he cannot control and spends the rest of the story hunted by it across the islands of Earthsea, until he learns what it truly is.",
+  "tags": [
+   "fantasy",
+   "wizards",
+   "coming of age",
+   "true names",
+   "classic"
+  ],
+  "pages": 183,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "A Boy on Gont"
+   },
+   {
+    "title": "The School on Roke"
+   },
+   {
+    "title": "The Dragon of Pendor"
+   },
+   {
+    "title": "The Court of Terrenon"
+   },
+   {
+    "title": "The Hunt"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 640,
+  "kind": "summary",
+  "readable": true,
+  "v": "b7cf80123d",
+  "year": 1968,
+  "series": "Earthsea #1"
+ },
+ {
   "id": "ambassadors-shadow",
   "title": "The Ambassador's Shadow",
   "author": "Clio Merrin",
@@ -627,6 +673,48 @@
   "v": "33ede5310b"
  },
  {
+  "id": "do-androids-dream-of-electric-sheep",
+  "title": "Do Androids Dream of Electric Sheep?",
+  "author": "Philip K. Dick",
+  "genre": "sci-fi",
+  "hook": "In a poisoned, half-empty world where real animals are a status symbol, a bounty hunter is sent to retire six escaped androids, and begins to doubt what separates them from us.",
+  "tags": [
+   "dystopia",
+   "androids",
+   "empathy",
+   "post-apocalypse",
+   "classic"
+  ],
+  "pages": 210,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "A Dying Earth"
+   },
+   {
+    "title": "The Bounty"
+   },
+   {
+    "title": "Mercer and Isidore"
+   },
+   {
+    "title": "The End of the Hunt"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 596,
+  "kind": "summary",
+  "readable": true,
+  "v": "56bf64f5fe",
+  "year": 1968
+ },
+ {
   "id": "dune",
   "title": "Dune",
   "author": "Frank Herbert",
@@ -817,6 +905,52 @@
   "readable": true,
   "v": "8f116dbd9f",
   "year": 1953
+ },
+ {
+  "id": "foundation",
+  "title": "Foundation",
+  "author": "Isaac Asimov",
+  "genre": "sci-fi",
+  "hook": "A mathematician predicts the fall of a galactic empire and the thirty thousand years of darkness that will follow, and sets up a hidden colony to shorten that dark age to one thousand.",
+  "tags": [
+   "space opera",
+   "psychohistory",
+   "empire",
+   "politics",
+   "classic"
+  ],
+  "pages": 255,
+  "cover": {
+   "color": "#263347",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Psychohistorians"
+   },
+   {
+    "title": "The Encyclopedists"
+   },
+   {
+    "title": "The Mayors"
+   },
+   {
+    "title": "The Traders"
+   },
+   {
+    "title": "The Merchant Princes"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 690,
+  "kind": "summary",
+  "readable": true,
+  "v": "61f99639d4",
+  "year": 1951,
+  "series": "Foundation #1"
  },
  {
   "id": "gallows-regent",
@@ -1396,6 +1530,61 @@
   "kind": "original",
   "readable": true,
   "v": "7a96b658e2"
+ },
+ {
+  "id": "hyperion",
+  "title": "Hyperion",
+  "author": "Dan Simmons",
+  "genre": "sci-fi",
+  "hook": "Seven pilgrims travel to a distant world to meet a monstrous, time-bending creature called the Shrike, and on the way each tells how they were chosen.",
+  "tags": [
+   "space opera",
+   "pilgrimage",
+   "AI",
+   "frame story",
+   "literary sf"
+  ],
+  "pages": 482,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Pilgrimage"
+   },
+   {
+    "title": "The Priest's Tale"
+   },
+   {
+    "title": "The Soldier's Tale"
+   },
+   {
+    "title": "The Poet's Tale"
+   },
+   {
+    "title": "The Scholar's Tale"
+   },
+   {
+    "title": "The Detective's Tale"
+   },
+   {
+    "title": "The Consul's Tale"
+   },
+   {
+    "title": "The Epilogue"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 876,
+  "kind": "summary",
+  "readable": true,
+  "v": "d3de47ce70",
+  "year": 1989,
+  "series": "Hyperion Cantos #1"
  },
  {
   "id": "iron-fledgling",
@@ -2434,6 +2623,51 @@
   "v": "d585e52c11"
  },
  {
+  "id": "snow-crash",
+  "title": "Snow Crash",
+  "author": "Neal Stephenson",
+  "genre": "sci-fi",
+  "hook": "A pizza-delivering hacker and a teenage skateboard courier uncover a virus that can crash both computers and human brains, and which may be as old as the Tower of Babel.",
+  "tags": [
+   "cyberpunk",
+   "satire",
+   "metaverse",
+   "language",
+   "hackers"
+  ],
+  "pages": 440,
+  "cover": {
+   "color": "#1d2a4a",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Franchise America"
+   },
+   {
+    "title": "Hiro and Y.T."
+   },
+   {
+    "title": "The Sumerian Link"
+   },
+   {
+    "title": "The Raft"
+   },
+   {
+    "title": "The Last Fight"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 498,
+  "kind": "summary",
+  "readable": true,
+  "v": "0732cd0454",
+  "year": 1992
+ },
+ {
   "id": "talonmark",
   "title": "Talonmark",
   "author": "Hesper Lune",
@@ -2670,6 +2904,54 @@
   "series": "Mistborn #1"
  },
  {
+  "id": "the-handmaids-tale",
+  "title": "The Handmaid's Tale",
+  "author": "Margaret Atwood",
+  "genre": "sci-fi",
+  "hook": "In a theocratic America where fertile women are assigned to powerful men as breeding vessels, one Handmaid tells the story of how she lost her old life, and hunts for a way out.",
+  "tags": [
+   "dystopia",
+   "theocracy",
+   "feminism",
+   "oppression",
+   "classic"
+  ],
+  "pages": 311,
+  "cover": {
+   "color": "#121212",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Gilead"
+   },
+   {
+    "title": "The Past"
+   },
+   {
+    "title": "The Ceremony"
+   },
+   {
+    "title": "Nick and Mayday"
+   },
+   {
+    "title": "The Van"
+   },
+   {
+    "title": "Historical Notes"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 564,
+  "kind": "summary",
+  "readable": true,
+  "v": "3a82b7a878",
+  "year": 1985
+ },
+ {
   "id": "the-hitchhikers-guide-to-the-galaxy",
   "title": "The Hitchhiker's Guide to the Galaxy",
   "author": "Douglas Adams",
@@ -2828,6 +3110,49 @@
   "series": "The Hunger Games #1"
  },
  {
+  "id": "the-left-hand-of-darkness",
+  "title": "The Left Hand of Darkness",
+  "author": "Ursula K. Le Guin",
+  "genre": "sci-fi",
+  "hook": "An envoy from a galactic federation lands on a frozen world whose people have no fixed sex, and finds that friendship and trust are harder to win than any treaty.",
+  "tags": [
+   "science fiction",
+   "gender",
+   "politics",
+   "ice",
+   "classic"
+  ],
+  "pages": 286,
+  "cover": {
+   "color": "#263347",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Envoy"
+   },
+   {
+    "title": "Exile"
+   },
+   {
+    "title": "The Ice"
+   },
+   {
+    "title": "The End"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 425,
+  "kind": "summary",
+  "readable": true,
+  "v": "60bd6c9465",
+  "year": 1969,
+  "series": "Hainish Cycle"
+ },
+ {
   "id": "the-lion-the-witch-and-the-wardrobe",
   "title": "The Lion, the Witch and the Wardrobe",
   "author": "C.S. Lewis",
@@ -2875,6 +3200,51 @@
   "v": "2570a70ead",
   "year": 1950,
   "series": "The Chronicles of Narnia"
+ },
+ {
+  "id": "the-martian",
+  "title": "The Martian",
+  "author": "Andy Weir",
+  "genre": "sci-fi",
+  "hook": "Left for dead on Mars by his crew, an astronaut must grow food, make water and survive four years until a rescue can reach him.",
+  "tags": [
+   "survival",
+   "space",
+   "science",
+   "humour",
+   "Mars"
+  ],
+  "pages": 369,
+  "cover": {
+   "color": "#121212",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Left Behind"
+   },
+   {
+    "title": "Surviving"
+   },
+   {
+    "title": "Earth"
+   },
+   {
+    "title": "The Journey"
+   },
+   {
+    "title": "The Rescue"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 554,
+  "kind": "summary",
+  "readable": true,
+  "v": "87fcca376f",
+  "year": 2011
  },
  {
   "id": "the-name-of-the-wind",
@@ -4174,27 +4544,6 @@
   "readable": false,
   "year": 2013,
   "series": "Gentleman Bastard #3",
-  "v": ""
- },
- {
-  "id": "a-wizard-of-earthsea",
-  "title": "A Wizard of Earthsea",
-  "author": "Ursula K. Le Guin",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 183,
-  "cover": {
-   "color": "#4f1f2b",
-   "foil": "#dcb46e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1968,
-  "series": "Earthsea #1",
   "v": ""
  },
  {
@@ -6457,27 +6806,6 @@
   "v": ""
  },
  {
-  "id": "foundation",
-  "title": "Foundation",
-  "author": "Isaac Asimov",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 255,
-  "cover": {
-   "color": "#263347",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1951,
-  "series": "Foundation #1",
-  "v": ""
- },
- {
   "id": "foundation-and-empire",
   "title": "Foundation and Empire",
   "author": "Isaac Asimov",
@@ -6801,26 +7129,6 @@
   "v": ""
  },
  {
-  "id": "do-androids-dream-of-electric-sheep",
-  "title": "Do Androids Dream of Electric Sheep?",
-  "author": "Philip K. Dick",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 210,
-  "cover": {
-   "color": "#1f2a33",
-   "foil": "#dcb46e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1968,
-  "v": ""
- },
- {
   "id": "the-man-in-the-high-castle",
   "title": "The Man in the High Castle",
   "author": "Philip K. Dick",
@@ -6898,27 +7206,6 @@
   "kind": "summary",
   "readable": false,
   "year": 1974,
-  "v": ""
- },
- {
-  "id": "the-left-hand-of-darkness",
-  "title": "The Left Hand of Darkness",
-  "author": "Ursula K. Le Guin",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 286,
-  "cover": {
-   "color": "#263347",
-   "foil": "#d8b35a",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1969,
-  "series": "Hainish Cycle",
   "v": ""
  },
  {
@@ -7022,26 +7309,6 @@
   "kind": "summary",
   "readable": false,
   "year": 2003,
-  "v": ""
- },
- {
-  "id": "snow-crash",
-  "title": "Snow Crash",
-  "author": "Neal Stephenson",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 440,
-  "cover": {
-   "color": "#1d2a4a",
-   "foil": "#d6b974",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1992,
   "v": ""
  },
  {
@@ -7164,27 +7431,6 @@
   "readable": false,
   "year": 1991,
   "series": "Ender's Saga #3",
-  "v": ""
- },
- {
-  "id": "hyperion",
-  "title": "Hyperion",
-  "author": "Dan Simmons",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 482,
-  "cover": {
-   "color": "#1f2a33",
-   "foil": "#d8b35a",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1989,
-  "series": "Hyperion Cantos #1",
   "v": ""
  },
  {
@@ -8180,26 +8426,6 @@
   "v": ""
  },
  {
-  "id": "the-handmaids-tale",
-  "title": "The Handmaid's Tale",
-  "author": "Margaret Atwood",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 311,
-  "cover": {
-   "color": "#121212",
-   "foil": "#d6b974",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1985,
-  "v": ""
- },
- {
   "id": "oryx-and-crake",
   "title": "Oryx and Crake",
   "author": "Margaret Atwood",
@@ -8359,26 +8585,6 @@
   "kind": "summary",
   "readable": false,
   "year": 1972,
-  "v": ""
- },
- {
-  "id": "the-martian",
-  "title": "The Martian",
-  "author": "Andy Weir",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 369,
-  "cover": {
-   "color": "#121212",
-   "foil": "#cfae62",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2011,
   "v": ""
  },
  {
