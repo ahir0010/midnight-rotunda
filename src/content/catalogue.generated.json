@@ -1198,6 +1198,52 @@
   "v": "09d3c1bec7"
  },
  {
+  "id": "guards-guards",
+  "title": "Guards! Guards!",
+  "author": "Terry Pratchett",
+  "genre": "fantasy",
+  "hook": "A secret brotherhood summons a dragon to overthrow the ruler of Ankh-Morpork, and the only people left to stop it are the city's useless, underpaid Night Watch.",
+  "tags": [
+   "fantasy",
+   "comedy",
+   "dragons",
+   "Discworld",
+   "City Watch"
+  ],
+  "pages": 288,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Plot"
+   },
+   {
+    "title": "The Night Watch"
+   },
+   {
+    "title": "The Dragon King"
+   },
+   {
+    "title": "The Rescue"
+   },
+   {
+    "title": "The Reward"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 423,
+  "kind": "summary",
+  "readable": true,
+  "v": "bf1c705eb5",
+  "year": 1989,
+  "series": "Discworld #8"
+ },
+ {
   "id": "harry-potter-and-the-chamber-of-secrets",
   "title": "Harry Potter and the Chamber of Secrets",
   "author": "J.K. Rowling",
@@ -2558,6 +2604,55 @@
   "v": "7c6eeca442"
  },
  {
+  "id": "prince-caspian",
+  "title": "Prince Caspian",
+  "author": "C.S. Lewis",
+  "genre": "fantasy",
+  "hook": "The four Pevensie children are pulled back to Narnia, where more than a thousand years have passed, to help a young prince fight his tyrant uncle and wake the old magic of the land.",
+  "tags": [
+   "fantasy",
+   "children",
+   "Narnia",
+   "war",
+   "Aslan"
+  ],
+  "pages": 240,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Back at Cair Paravel"
+   },
+   {
+    "title": "Trumpkin's Tale"
+   },
+   {
+    "title": "The Old Narnians"
+   },
+   {
+    "title": "The Journey"
+   },
+   {
+    "title": "The Duel and the Battle"
+   },
+   {
+    "title": "The Door"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 557,
+  "kind": "summary",
+  "readable": true,
+  "v": "233fb86249",
+  "year": 1951,
+  "series": "The Chronicles of Narnia"
+ },
+ {
   "id": "quiet-hand",
   "title": "The Quiet Hand",
   "author": "Rowan Ashe",
@@ -2953,6 +3048,52 @@
   "series": "The First Law #1"
  },
  {
+  "id": "the-colour-of-magic",
+  "title": "The Colour of Magic",
+  "author": "Terry Pratchett",
+  "genre": "fantasy",
+  "hook": "A cowardly failed wizard is hired to guide the Disc's first tourist, an innocent insurance clerk with a sapient, many-legged chest, and the pair stumble through a world where the gods are playing games with them.",
+  "tags": [
+   "fantasy",
+   "comedy",
+   "satire",
+   "Discworld",
+   "parody"
+  ],
+  "pages": 288,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Disc"
+   },
+   {
+    "title": "Ankh-Morpork"
+   },
+   {
+    "title": "The Road to Quirm"
+   },
+   {
+    "title": "The Wyrmberg"
+   },
+   {
+    "title": "The Edge of the World"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 570,
+  "kind": "summary",
+  "readable": true,
+  "v": "3d4febc42e",
+  "year": 1983,
+  "series": "Discworld #1"
+ },
+ {
   "id": "the-eye-of-the-world",
   "title": "The Eye of the World",
   "author": "Robert Jordan",
@@ -3200,6 +3341,55 @@
   "year": 1985
  },
  {
+  "id": "the-hero-of-ages",
+  "title": "The Hero of Ages",
+  "author": "Brandon Sanderson",
+  "genre": "fantasy",
+  "hook": "With Ruin loose in the world, ash falling like snow and the mists turning deadly, Vin and Elend race to find the Lord Ruler's hidden caches and learn what the Hero of Ages is truly meant to do.",
+  "tags": [
+   "epic fantasy",
+   "apocalypse",
+   "Allomancy",
+   "Mistborn",
+   "finale"
+  ],
+  "pages": 572,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Background"
+   },
+   {
+    "title": "The World Crumbling"
+   },
+   {
+    "title": "Sazed, Spook and TenSoon"
+   },
+   {
+    "title": "Fadrex City"
+   },
+   {
+    "title": "The Pits of Hathsin"
+   },
+   {
+    "title": "The True Hero"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 937,
+  "kind": "summary",
+  "readable": true,
+  "v": "5fe72788fd",
+  "year": 2008,
+  "series": "Mistborn #3"
+ },
+ {
   "id": "the-hitchhikers-guide-to-the-galaxy",
   "title": "The Hitchhiker's Guide to the Galaxy",
   "author": "Douglas Adams",
@@ -3356,6 +3546,61 @@
   "v": "9a52051198",
   "year": 2008,
   "series": "The Hunger Games #1"
+ },
+ {
+  "id": "the-last-wish",
+  "title": "The Last Wish",
+  "author": "Andrzej Sapkowski",
+  "genre": "fantasy",
+  "hook": "Wounded and resting in a temple, the witcher Geralt of Rivia recalls six stories of monsters, curses, hard choices and the sorceress who will change his life.",
+  "tags": [
+   "fantasy",
+   "witcher",
+   "short stories",
+   "monsters",
+   "moral choices"
+  ],
+  "pages": 288,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Frame"
+   },
+   {
+    "title": "The Witcher"
+   },
+   {
+    "title": "A Grain of Truth"
+   },
+   {
+    "title": "The Lesser Evil"
+   },
+   {
+    "title": "A Question of Price"
+   },
+   {
+    "title": "The Edge of the World"
+   },
+   {
+    "title": "The Last Wish"
+   },
+   {
+    "title": "The Voice of Reason"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1256,
+  "kind": "summary",
+  "readable": true,
+  "v": "3f900ea88e",
+  "year": 1993,
+  "series": "The Witcher"
  },
  {
   "id": "the-left-hand-of-darkness",
@@ -3648,6 +3893,61 @@
   "series": "The Lord of the Rings #3"
  },
  {
+  "id": "the-subtle-knife",
+  "title": "The Subtle Knife",
+  "author": "Philip Pullman",
+  "genre": "fantasy",
+  "hook": "Lyra steps through a window in the sky into a haunted city, where she meets Will Parry, a boy with a knife that can cut between worlds.",
+  "tags": [
+   "fantasy",
+   "parallel worlds",
+   "daemons",
+   "His Dark Materials",
+   "adventure"
+  ],
+  "pages": 326,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#d8b35a",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Will"
+   },
+   {
+    "title": "The Witches and the Aeronaut"
+   },
+   {
+    "title": "Dust"
+   },
+   {
+    "title": "The Knife"
+   },
+   {
+    "title": "Mary Malone"
+   },
+   {
+    "title": "Grumman"
+   },
+   {
+    "title": "Mrs Coulter"
+   },
+   {
+    "title": "The Ending"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 612,
+  "kind": "summary",
+  "readable": true,
+  "v": "f57b17f83c",
+  "year": 1997,
+  "series": "His Dark Materials #2"
+ },
+ {
   "id": "the-two-towers",
   "title": "The Two Towers",
   "author": "J.R.R. Tolkien",
@@ -3704,6 +4004,113 @@
   "v": "e8c34c7d03",
   "year": 1954,
   "series": "The Lord of the Rings #2"
+ },
+ {
+  "id": "the-way-of-kings",
+  "title": "The Way of Kings",
+  "author": "Brandon Sanderson",
+  "genre": "fantasy",
+  "hook": "A slave soldier, a scholar's apprentice and a haunted warlord each discover that the ancient order of the Knights Radiant is not a legend, as a war on the Shattered Plains draws toward a coming catastrophe.",
+  "tags": [
+   "epic fantasy",
+   "war",
+   "magic",
+   "Stormlight Archive",
+   "Knights Radiant"
+  ],
+  "pages": 1007,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Prelude and Prologue"
+   },
+   {
+    "title": "Kaladin"
+   },
+   {
+    "title": "Shallan"
+   },
+   {
+    "title": "Dalinar's Visions"
+   },
+   {
+    "title": "The Storm"
+   },
+   {
+    "title": "The Tower"
+   },
+   {
+    "title": "The Radiants"
+   },
+   {
+    "title": "Epilogue"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 768,
+  "kind": "summary",
+  "readable": true,
+  "v": "6dbd23ae07",
+  "year": 2010,
+  "series": "The Stormlight Archive #1"
+ },
+ {
+  "id": "the-well-of-ascension",
+  "title": "The Well of Ascension",
+  "author": "Brandon Sanderson",
+  "genre": "fantasy",
+  "hook": "A year after the Lord Ruler's fall, three armies besiege the city of Luthadel, where a young king and his Mistborn lover search for a legendary source of power that may be a trap.",
+  "tags": [
+   "epic fantasy",
+   "siege",
+   "Allomancy",
+   "Mistborn",
+   "prophecy"
+  ],
+  "pages": 590,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "A City Under Siege"
+   },
+   {
+    "title": "Suspicion"
+   },
+   {
+    "title": "Elend's Kingship"
+   },
+   {
+    "title": "The Hero of Ages"
+   },
+   {
+    "title": "The Koloss"
+   },
+   {
+    "title": "The Well"
+   },
+   {
+    "title": "The Lie"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 809,
+  "kind": "summary",
+  "readable": true,
+  "v": "50287457aa",
+  "year": 2007,
+  "series": "Mistborn #2"
  },
  {
   "id": "the-wise-mans-fear",
@@ -4436,69 +4843,6 @@
   "v": ""
  },
  {
-  "id": "the-well-of-ascension",
-  "title": "The Well of Ascension",
-  "author": "Brandon Sanderson",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 590,
-  "cover": {
-   "color": "#3d0f1a",
-   "foil": "#c9a24e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2007,
-  "series": "Mistborn #2",
-  "v": ""
- },
- {
-  "id": "the-hero-of-ages",
-  "title": "The Hero of Ages",
-  "author": "Brandon Sanderson",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 572,
-  "cover": {
-   "color": "#33301f",
-   "foil": "#cfae62",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2008,
-  "series": "Mistborn #3",
-  "v": ""
- },
- {
-  "id": "the-way-of-kings",
-  "title": "The Way of Kings",
-  "author": "Brandon Sanderson",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 1007,
-  "cover": {
-   "color": "#2a1d14",
-   "foil": "#dcb46e",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2010,
-  "series": "The Stormlight Archive #1",
-  "v": ""
- },
- {
   "id": "words-of-radiance",
   "title": "Words of Radiance",
   "author": "Brandon Sanderson",
@@ -4830,27 +5174,6 @@
   "v": ""
  },
  {
-  "id": "the-last-wish",
-  "title": "The Last Wish",
-  "author": "Andrzej Sapkowski",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 288,
-  "cover": {
-   "color": "#1f3326",
-   "foil": "#c9a24e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1993,
-  "series": "The Witcher",
-  "v": ""
- },
- {
   "id": "sword-of-destiny",
   "title": "Sword of Destiny",
   "author": "Andrzej Sapkowski",
@@ -4977,27 +5300,6 @@
   "v": ""
  },
  {
-  "id": "prince-caspian",
-  "title": "Prince Caspian",
-  "author": "C.S. Lewis",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 240,
-  "cover": {
-   "color": "#2c3a22",
-   "foil": "#c9a24e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1951,
-  "series": "The Chronicles of Narnia",
-  "v": ""
- },
- {
   "id": "the-voyage-of-the-dawn-treader",
   "title": "The Voyage of the Dawn Treader",
   "author": "C.S. Lewis",
@@ -5103,27 +5405,6 @@
   "v": ""
  },
  {
-  "id": "the-subtle-knife",
-  "title": "The Subtle Knife",
-  "author": "Philip Pullman",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 326,
-  "cover": {
-   "color": "#2c3a22",
-   "foil": "#d8b35a",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1997,
-  "series": "His Dark Materials #2",
-  "v": ""
- },
- {
   "id": "the-amber-spyglass",
   "title": "The Amber Spyglass",
   "author": "Philip Pullman",
@@ -5145,27 +5426,6 @@
   "v": ""
  },
  {
-  "id": "the-colour-of-magic",
-  "title": "The Colour of Magic",
-  "author": "Terry Pratchett",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 288,
-  "cover": {
-   "color": "#5a2a14",
-   "foil": "#c8c8c0",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1983,
-  "series": "Discworld #1",
-  "v": ""
- },
- {
   "id": "mort",
   "title": "Mort",
   "author": "Terry Pratchett",
@@ -5184,27 +5444,6 @@
   "readable": false,
   "year": 1987,
   "series": "Discworld #4",
-  "v": ""
- },
- {
-  "id": "guards-guards",
-  "title": "Guards! Guards!",
-  "author": "Terry Pratchett",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 288,
-  "cover": {
-   "color": "#33301f",
-   "foil": "#dcb46e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1989,
-  "series": "Discworld #8",
   "v": ""
  },
  {
