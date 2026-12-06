@@ -260,6 +260,57 @@
   "v": "10c8410f1d"
  },
  {
+  "id": "american-gods",
+  "title": "American Gods",
+  "author": "Neil Gaiman",
+  "genre": "fantasy",
+  "hook": "A man fresh out of prison becomes the bodyguard of a con man who is really Odin, as the forgotten gods of the old world prepare to fight the new gods of media, technology and money.",
+  "tags": [
+   "fantasy",
+   "mythology",
+   "road trip",
+   "gods",
+   "America"
+  ],
+  "pages": 465,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Shadow"
+   },
+   {
+    "title": "The Old Gods"
+   },
+   {
+    "title": "The Hunt"
+   },
+   {
+    "title": "The Death of Wednesday"
+   },
+   {
+    "title": "The Two-Man Con"
+   },
+   {
+    "title": "Lakeside"
+   },
+   {
+    "title": "Iceland"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 870,
+  "kind": "summary",
+  "readable": true,
+  "v": "e8ded8edf5",
+  "year": 2001
+ },
+ {
   "id": "ashen-wing-accord",
   "title": "The Ashen Wing Accord",
   "author": "Seren Vale",
@@ -967,6 +1018,55 @@
   "readable": true,
   "v": "56bf64f5fe",
   "year": 1968
+ },
+ {
+  "id": "dune-messiah",
+  "title": "Dune Messiah",
+  "author": "Frank Herbert",
+  "genre": "sci-fi",
+  "hook": "Twelve years after his triumph, Paul Atreides rules an empire at the head of a jihad he cannot stop, and his enemies prepare to bring him down by taking away everyone he loves.",
+  "tags": [
+   "science fiction",
+   "politics",
+   "prophecy",
+   "Dune",
+   "tragedy"
+  ],
+  "pages": 256,
+  "cover": {
+   "color": "#2a2440",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Emperor"
+   },
+   {
+    "title": "The Conspiracy"
+   },
+   {
+    "title": "The Ghola"
+   },
+   {
+    "title": "The Stone Burner"
+   },
+   {
+    "title": "The Twins"
+   },
+   {
+    "title": "Aftermath"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 675,
+  "kind": "summary",
+  "readable": true,
+  "v": "9d946622ee",
+  "year": 1969,
+  "series": "Dune #2"
  },
  {
   "id": "dune",
@@ -2332,6 +2432,52 @@
   "v": "e2afdf45bd"
  },
  {
+  "id": "magician",
+  "title": "Magician",
+  "author": "Raymond E. Feist",
+  "genre": "fantasy",
+  "hook": "A kitchen boy and a young prince grow up on the edge of a kingdom, until a war with an otherworldly empire sweeps one of them into slavery on another planet.",
+  "tags": [
+   "epic fantasy",
+   "war",
+   "magic",
+   "Riftwar Saga",
+   "coming of age"
+  ],
+  "pages": 545,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Crydee"
+   },
+   {
+    "title": "The Tsurani"
+   },
+   {
+    "title": "Succession"
+   },
+   {
+    "title": "The Peace"
+   },
+   {
+    "title": "The Crown"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 526,
+  "kind": "summary",
+  "readable": true,
+  "v": "fc88eb242d",
+  "year": 1982,
+  "series": "The Riftwar Saga #1"
+ },
+ {
   "id": "masquerade-velloran",
   "title": "The Masquerade at Velloran",
   "author": "Dorian Sable",
@@ -3116,6 +3262,55 @@
   "series": "The Liveship Traders #1"
  },
  {
+  "id": "six-of-crows",
+  "title": "Six of Crows",
+  "author": "Leigh Bardugo",
+  "genre": "fantasy",
+  "hook": "A teenage criminal mastermind assembles six outcasts to break into the most secure prison in the world, in exchange for a fortune that could change all their lives.",
+  "tags": [
+   "fantasy",
+   "heist",
+   "crew",
+   "Grishaverse",
+   "young adult"
+  ],
+  "pages": 465,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#c8c8c0",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Job"
+   },
+   {
+    "title": "The Crew"
+   },
+   {
+    "title": "Fjerda"
+   },
+   {
+    "title": "Kaz's Past"
+   },
+   {
+    "title": "The Ice Court"
+   },
+   {
+    "title": "Betrayal"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 837,
+  "kind": "summary",
+  "readable": true,
+  "v": "42e67f92c1",
+  "year": 2015,
+  "series": "Six of Crows #1"
+ },
+ {
   "id": "smoke-over-calder",
   "title": "Smoke Over Calder",
   "author": "Ruth Ellery",
@@ -3247,6 +3442,55 @@
   "v": "e4bacb56d2"
  },
  {
+  "id": "the-black-company",
+  "title": "The Black Company",
+  "author": "Glen Cook",
+  "genre": "fantasy",
+  "hook": "A weary band of mercenaries takes service with a dark empress, and finds itself in the middle of a rebellion, a prophecy under a comet, and a war between monsters.",
+  "tags": [
+   "dark fantasy",
+   "mercenaries",
+   "war",
+   "Chronicles of the Black Company",
+   "grimdark"
+  ],
+  "pages": 319,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Dominator and the Lady"
+   },
+   {
+    "title": "The Syndic of Beryl"
+   },
+   {
+    "title": "The March North"
+   },
+   {
+    "title": "The Front Collapses"
+   },
+   {
+    "title": "The Tower at Charm"
+   },
+   {
+    "title": "Soulcatcher"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 685,
+  "kind": "summary",
+  "readable": true,
+  "v": "deed4a74bc",
+  "year": 1984,
+  "series": "The Black Company #1"
+ },
+ {
   "id": "the-blade-itself",
   "title": "The Blade Itself",
   "author": "Joe Abercrombie",
@@ -3331,6 +3575,55 @@
   "v": "3d4febc42e",
   "year": 1983,
   "series": "Discworld #1"
+ },
+ {
+  "id": "the-dragonbone-chair",
+  "title": "The Dragonbone Chair",
+  "author": "Tad Williams",
+  "genre": "fantasy",
+  "hook": "A kitchen boy in a great castle sees the old king's death turn into a plot to free an ancient evil, and flees north with a troll, a prince's secret and a prophecy of three swords.",
+  "tags": [
+   "epic fantasy",
+   "quest",
+   "coming of age",
+   "Memory Sorrow and Thorn",
+   "prophecy"
+  ],
+  "pages": 654,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Hayholt"
+   },
+   {
+    "title": "Escape"
+   },
+   {
+    "title": "The Road"
+   },
+   {
+    "title": "The Sword in the Ice"
+   },
+   {
+    "title": "Other Threads"
+   },
+   {
+    "title": "The Fall of Naglimund"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 673,
+  "kind": "summary",
+  "readable": true,
+  "v": "73cde2bdc1",
+  "year": 1988,
+  "series": "Memory, Sorrow, and Thorn #1"
  },
  {
   "id": "the-eye-of-the-world",
@@ -3434,6 +3727,52 @@
   "series": "The Lord of the Rings #1"
  },
  {
+  "id": "the-fifth-season",
+  "title": "The Fifth Season",
+  "author": "N.K. Jemisin",
+  "genre": "fantasy",
+  "hook": "On a continent that ends every few centuries in catastrophe, three women with the power to command the earth are hunted, trained and feared, and they turn out to be the same woman.",
+  "tags": [
+   "fantasy",
+   "apocalypse",
+   "oppression",
+   "geology",
+   "Broken Earth"
+  ],
+  "pages": 468,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Stillness"
+   },
+   {
+    "title": "Essun"
+   },
+   {
+    "title": "Damaya"
+   },
+   {
+    "title": "Syenite"
+   },
+   {
+    "title": "One Woman"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 863,
+  "kind": "summary",
+  "readable": true,
+  "v": "c49fa13e27",
+  "year": 2015,
+  "series": "The Broken Earth #1"
+ },
+ {
   "id": "the-final-empire",
   "title": "The Final Empire",
   "author": "Brandon Sanderson",
@@ -3530,6 +3869,52 @@
   "v": "f19a093fe3",
   "year": 1990,
   "series": "The Wheel of Time #2"
+ },
+ {
+  "id": "the-gunslinger",
+  "title": "The Gunslinger",
+  "author": "Stephen King",
+  "genre": "fantasy",
+  "hook": "In a dying, empty world, the last gunslinger crosses a desert in pursuit of the man in black, who may be the only one who knows the way to the Dark Tower.",
+  "tags": [
+   "dark fantasy",
+   "western",
+   "quest",
+   "Dark Tower",
+   "gunslinger"
+  ],
+  "pages": 231,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Desert"
+   },
+   {
+    "title": "Jake"
+   },
+   {
+    "title": "Gilead"
+   },
+   {
+    "title": "The Mountains"
+   },
+   {
+    "title": "The Man in Black"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 587,
+  "kind": "summary",
+  "readable": true,
+  "v": "5911e7a9e3",
+  "year": 1982,
+  "series": "The Dark Tower #1"
  },
  {
   "id": "the-handmaids-tale",
@@ -5720,26 +6105,6 @@
   "v": ""
  },
  {
-  "id": "american-gods",
-  "title": "American Gods",
-  "author": "Neil Gaiman",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 465,
-  "cover": {
-   "color": "#2a1d14",
-   "foil": "#c8c8c0",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2001,
-  "v": ""
- },
- {
   "id": "neverwhere",
   "title": "Neverwhere",
   "author": "Neil Gaiman",
@@ -5837,27 +6202,6 @@
   "kind": "summary",
   "readable": false,
   "year": 2020,
-  "v": ""
- },
- {
-  "id": "the-fifth-season",
-  "title": "The Fifth Season",
-  "author": "N.K. Jemisin",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 468,
-  "cover": {
-   "color": "#4a1712",
-   "foil": "#cfae62",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2015,
-  "series": "The Broken Earth #1",
   "v": ""
  },
  {
@@ -5963,27 +6307,6 @@
   "v": ""
  },
  {
-  "id": "the-dragonbone-chair",
-  "title": "The Dragonbone Chair",
-  "author": "Tad Williams",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 654,
-  "cover": {
-   "color": "#3d2a1c",
-   "foil": "#c9a24e",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1988,
-  "series": "Memory, Sorrow, and Thorn #1",
-  "v": ""
- },
- {
   "id": "stone-of-farewell",
   "title": "Stone of Farewell",
   "author": "Tad Williams",
@@ -6023,27 +6346,6 @@
   "readable": false,
   "year": 1993,
   "series": "Memory, Sorrow, and Thorn #3",
-  "v": ""
- },
- {
-  "id": "magician",
-  "title": "Magician",
-  "author": "Raymond E. Feist",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 545,
-  "cover": {
-   "color": "#4f1f2b",
-   "foil": "#cfae62",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1982,
-  "series": "The Riftwar Saga #1",
   "v": ""
  },
  {
@@ -6169,27 +6471,6 @@
   "kind": "summary",
   "readable": false,
   "year": 1977,
-  "v": ""
- },
- {
-  "id": "the-gunslinger",
-  "title": "The Gunslinger",
-  "author": "Stephen King",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 231,
-  "cover": {
-   "color": "#3d0f1a",
-   "foil": "#c9a24e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1982,
-  "series": "The Dark Tower #1",
   "v": ""
  },
  {
@@ -6527,27 +6808,6 @@
   "v": ""
  },
  {
-  "id": "the-black-company",
-  "title": "The Black Company",
-  "author": "Glen Cook",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 319,
-  "cover": {
-   "color": "#4a1712",
-   "foil": "#d6b974",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1984,
-  "series": "The Black Company #1",
-  "v": ""
- },
- {
   "id": "malice",
   "title": "Malice",
   "author": "John Gwynne",
@@ -6648,27 +6908,6 @@
   "readable": false,
   "year": 2006,
   "series": "Temeraire #1",
-  "v": ""
- },
- {
-  "id": "six-of-crows",
-  "title": "Six of Crows",
-  "author": "Leigh Bardugo",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 465,
-  "cover": {
-   "color": "#4a1712",
-   "foil": "#c8c8c0",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2015,
-  "series": "Six of Crows #1",
   "v": ""
  },
  {
@@ -7368,27 +7607,6 @@
   "readable": false,
   "year": 2017,
   "series": "The Burning #1",
-  "v": ""
- },
- {
-  "id": "dune-messiah",
-  "title": "Dune Messiah",
-  "author": "Frank Herbert",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 256,
-  "cover": {
-   "color": "#2a2440",
-   "foil": "#cfae62",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1969,
-  "series": "Dune #2",
   "v": ""
  },
  {
