@@ -862,6 +862,58 @@
   "series": "Harry Potter #2"
  },
  {
+  "id": "harry-potter-and-the-deathly-hallows",
+  "title": "Harry Potter and the Deathly Hallows",
+  "author": "J.K. Rowling",
+  "genre": "fantasy",
+  "hook": "Hunted by Voldemort and cut off from everything he knew, Harry, Ron and Hermione search for the last Horcruxes, and Harry discovers the truth about Dumbledore, Snape and what he must do to end the war.",
+  "tags": [
+   "wizards",
+   "war",
+   "horcruxes",
+   "sacrifice",
+   "finale"
+  ],
+  "pages": 607,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#d6b974",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Chapters 1–7: The Seven Potters"
+   },
+   {
+    "title": "Chapters 8–15: The Ministry"
+   },
+   {
+    "title": "Chapters 16–24: The Tale of the Three Brothers"
+   },
+   {
+    "title": "Chapters 25–31: The Break-In and Hogwarts"
+   },
+   {
+    "title": "Chapters 32–34: The Prince's Tale"
+   },
+   {
+    "title": "Chapters 35–38: King's Cross and the Last Duel"
+   },
+   {
+    "title": "Epilogue: Nineteen Years Later"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1544,
+  "kind": "summary",
+  "readable": true,
+  "v": "463c55cc77",
+  "year": 2007,
+  "series": "Harry Potter #7"
+ },
+ {
   "id": "harry-potter-and-the-goblet-of-fire",
   "title": "Harry Potter and the Goblet of Fire",
   "author": "J.K. Rowling",
@@ -909,6 +961,55 @@
   "v": "71c0ed6311",
   "year": 2000,
   "series": "Harry Potter #4"
+ },
+ {
+  "id": "harry-potter-and-the-half-blood-prince",
+  "title": "Harry Potter and the Half-Blood Prince",
+  "author": "J.K. Rowling",
+  "genre": "fantasy",
+  "hook": "As Voldemort's war tightens its grip on the wizarding world, Dumbledore shows Harry the dark history of the boy who became the Dark Lord, and Harry learns the secret of how to destroy him, at a terrible price.",
+  "tags": [
+   "wizards",
+   "school",
+   "horcruxes",
+   "loss",
+   "betrayal"
+  ],
+  "pages": 607,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Chapters 1–5: The Other Minister, Spinner's End, and Slughorn"
+   },
+   {
+    "title": "Chapters 6–12: The Half-Blood Prince's Book"
+   },
+   {
+    "title": "Chapters 13–23: Memories of Tom Riddle"
+   },
+   {
+    "title": "Chapters 24–26: The Cave"
+   },
+   {
+    "title": "Chapters 27–30: The Fall"
+   },
+   {
+    "title": "Chapter 30: The White Tomb"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1489,
+  "kind": "summary",
+  "readable": true,
+  "v": "eccc289f24",
+  "year": 2005,
+  "series": "Harry Potter #6"
  },
  {
   "id": "harry-potter-and-the-order-of-the-phoenix",
@@ -4160,48 +4261,6 @@
   "readable": false,
   "year": 1956,
   "series": "The Chronicles of Narnia",
-  "v": ""
- },
- {
-  "id": "harry-potter-and-the-half-blood-prince",
-  "title": "Harry Potter and the Half-Blood Prince",
-  "author": "J.K. Rowling",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 607,
-  "cover": {
-   "color": "#1f3326",
-   "foil": "#cfae62",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2005,
-  "series": "Harry Potter #6",
-  "v": ""
- },
- {
-  "id": "harry-potter-and-the-deathly-hallows",
-  "title": "Harry Potter and the Deathly Hallows",
-  "author": "J.K. Rowling",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 607,
-  "cover": {
-   "color": "#3d0f1a",
-   "foil": "#d6b974",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2007,
-  "series": "Harry Potter #7",
   "v": ""
  },
  {
