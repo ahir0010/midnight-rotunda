@@ -834,6 +834,51 @@
   "v": "e9a7e1114e"
  },
  {
+  "id": "circe",
+  "title": "Circe",
+  "author": "Madeline Miller",
+  "genre": "fantasy",
+  "hook": "The overlooked daughter of a sun god is exiled to an island for her witchcraft, and over centuries becomes the witch of the Odyssey, and something more.",
+  "tags": [
+   "mythology",
+   "retelling",
+   "witchcraft",
+   "Greek myth",
+   "feminism"
+  ],
+  "pages": 393,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Daughter of Helios"
+   },
+   {
+    "title": "Aiaia"
+   },
+   {
+    "title": "The Sailors"
+   },
+   {
+    "title": "Telegonus"
+   },
+   {
+    "title": "Freedom"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 533,
+  "kind": "summary",
+  "readable": true,
+  "v": "2800a5a1fa",
+  "year": 2018
+ },
+ {
   "id": "courtesans-ledger",
   "title": "The Courtesan's Ledger",
   "author": "Isolde Wren",
@@ -4541,6 +4586,51 @@
   "series": "The Chronicles of Narnia"
  },
  {
+  "id": "the-lions-of-al-rassan",
+  "title": "The Lions of Al-Rassan",
+  "author": "Guy Gavriel Kay",
+  "genre": "fantasy",
+  "hook": "In a land modelled on medieval Spain, a poet-assassin, a Jaddite captain and a Kindath physician become friends across three faiths, as a holy war tears their world apart.",
+  "tags": [
+   "historical fantasy",
+   "war",
+   "friendship",
+   "religion",
+   "Reconquista"
+  ],
+  "pages": 518,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Peninsula"
+   },
+   {
+    "title": "The Three"
+   },
+   {
+    "title": "Ragosa"
+   },
+   {
+    "title": "Fezana"
+   },
+   {
+    "title": "Epilogue"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 503,
+  "kind": "summary",
+  "readable": true,
+  "v": "c5ce5a05f0",
+  "year": 1995
+ },
+ {
   "id": "the-martian",
   "title": "The Martian",
   "author": "Andy Weir",
@@ -4686,6 +4776,45 @@
   "year": 1979
  },
  {
+  "id": "the-night-circus",
+  "title": "The Night Circus",
+  "author": "Erin Morgenstern",
+  "genre": "fantasy",
+  "hook": "A black-and-white circus that appears without warning, and opens only at night, is the arena for a deadly contest between two young magicians who fall in love.",
+  "tags": [
+   "fantasy",
+   "romance",
+   "magic",
+   "circus",
+   "Victorian"
+  ],
+  "pages": 387,
+  "cover": {
+   "color": "#3d0f1a",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Circus"
+   },
+   {
+    "title": "Celia and Marco"
+   },
+   {
+    "title": "The Game's End"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 453,
+  "kind": "summary",
+  "readable": true,
+  "v": "7d3a58df86",
+  "year": 2011
+ },
+ {
   "id": "the-obelisk-gate",
   "title": "The Obelisk Gate",
   "author": "N.K. Jemisin",
@@ -4730,6 +4859,109 @@
   "v": "a531ee6105",
   "year": 2016,
   "series": "The Broken Earth #2"
+ },
+ {
+  "id": "the-poppy-war",
+  "title": "The Poppy War",
+  "author": "R.F. Kuang",
+  "genre": "fantasy",
+  "hook": "A war orphan with an extraordinary mind wins a place at the empire's military academy, and finds that she can call on a god of fire, whatever the cost to herself and the world.",
+  "tags": [
+   "military fantasy",
+   "war",
+   "shamanism",
+   "historical fantasy",
+   "grimdark"
+  ],
+  "pages": 530,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Exam"
+   },
+   {
+    "title": "Sinegard"
+   },
+   {
+    "title": "The War Begins"
+   },
+   {
+    "title": "The Cike"
+   },
+   {
+    "title": "Altan's Gamble"
+   },
+   {
+    "title": "The Phoenix"
+   },
+   {
+    "title": "Epilogue"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 598,
+  "kind": "summary",
+  "readable": true,
+  "v": "35e6d5efe5",
+  "year": 2018,
+  "series": "The Poppy War #1"
+ },
+ {
+  "id": "the-princess-bride",
+  "title": "The Princess Bride",
+  "author": "William Goldman",
+  "genre": "fantasy",
+  "hook": "A farm girl, her farmhand, a vengeful swordsman, a gentle giant and a scheming prince tumble through a tale of true love, pirates, poison and revenge, told by an author who claims to have only abridged it.",
+  "tags": [
+   "fantasy",
+   "romance",
+   "comedy",
+   "adventure",
+   "fairy tale"
+  ],
+  "pages": 283,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Frame"
+   },
+   {
+    "title": "Buttercup and Westley"
+   },
+   {
+    "title": "The Kidnapping"
+   },
+   {
+    "title": "As You Wish"
+   },
+   {
+    "title": "The Zoo of Death"
+   },
+   {
+    "title": "Inigo and Fezzik"
+   },
+   {
+    "title": "The Castle"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 672,
+  "kind": "summary",
+  "readable": true,
+  "v": "8d5899691a",
+  "year": 1973
  },
  {
   "id": "the-return-of-the-king",
@@ -5154,6 +5386,51 @@
   "v": "f04c0526d4",
   "year": 2011,
   "series": "The Kingkiller Chronicle #2"
+ },
+ {
+  "id": "uprooted",
+  "title": "Uprooted",
+  "author": "Naomi Novik",
+  "genre": "fantasy",
+  "hook": "A clumsy village girl is taken by the wizard who guards the valley from a corrupting forest, and discovers that her own magic is wild, and more dangerous than his.",
+  "tags": [
+   "fantasy",
+   "fairy tale",
+   "magic",
+   "forest",
+   "witches"
+  ],
+  "pages": 438,
+  "cover": {
+   "color": "#5a2a14",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Dragon's Choice"
+   },
+   {
+    "title": "Kasia"
+   },
+   {
+    "title": "The Queen"
+   },
+   {
+    "title": "The Wood Queen"
+   },
+   {
+    "title": "A Year Later"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 541,
+  "kind": "summary",
+  "readable": true,
+  "v": "1e16b2491d",
+  "year": 2015
  },
  {
   "id": "watership-down",
@@ -6521,26 +6798,6 @@
   "v": ""
  },
  {
-  "id": "the-lions-of-al-rassan",
-  "title": "The Lions of Al-Rassan",
-  "author": "Guy Gavriel Kay",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 518,
-  "cover": {
-   "color": "#2b1d14",
-   "foil": "#d6b974",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1995,
-  "v": ""
- },
- {
   "id": "under-heaven",
   "title": "Under Heaven",
   "author": "Guy Gavriel Kay",
@@ -7104,26 +7361,6 @@
   "v": ""
  },
  {
-  "id": "uprooted",
-  "title": "Uprooted",
-  "author": "Naomi Novik",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 438,
-  "cover": {
-   "color": "#5a2a14",
-   "foil": "#dcb46e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2015,
-  "v": ""
- },
- {
   "id": "spinning-silver",
   "title": "Spinning Silver",
   "author": "Naomi Novik",
@@ -7183,27 +7420,6 @@
   "readable": false,
   "year": 2016,
   "series": "Six of Crows #2",
-  "v": ""
- },
- {
-  "id": "the-poppy-war",
-  "title": "The Poppy War",
-  "author": "R.F. Kuang",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 530,
-  "cover": {
-   "color": "#4f1f2b",
-   "foil": "#c9a24e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2018,
-  "series": "The Poppy War #1",
   "v": ""
  },
  {
@@ -7268,26 +7484,6 @@
   "v": ""
  },
  {
-  "id": "circe",
-  "title": "Circe",
-  "author": "Madeline Miller",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 393,
-  "cover": {
-   "color": "#2b1d14",
-   "foil": "#d6b974",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2018,
-  "v": ""
- },
- {
   "id": "the-song-of-achilles",
   "title": "The Song of Achilles",
   "author": "Madeline Miller",
@@ -7299,26 +7495,6 @@
    "color": "#2c3a22",
    "foil": "#c9a24e",
    "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2011,
-  "v": ""
- },
- {
-  "id": "the-night-circus",
-  "title": "The Night Circus",
-  "author": "Erin Morgenstern",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 387,
-  "cover": {
-   "color": "#3d0f1a",
-   "foil": "#d8b35a",
-   "material": "leather"
   },
   "chapters": [],
   "words": 0,
@@ -7719,26 +7895,6 @@
   "readable": false,
   "year": 1994,
   "series": "The Sword of Truth #1",
-  "v": ""
- },
- {
-  "id": "the-princess-bride",
-  "title": "The Princess Bride",
-  "author": "William Goldman",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 283,
-  "cover": {
-   "color": "#2b1d14",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1973,
   "v": ""
  },
  {
