@@ -21,11 +21,11 @@ function Inline({ text }: { text: string }) {
   return <>{parts.map((p, i) => (p.startsWith('*') && p.endsWith('*') && p.length > 2 ? <em key={i}>{p.slice(1, -1)}</em> : <Fragment key={i}>{p}</Fragment>))}</>
 }
 
-function ChapterFlow({ text, ch }: { text: BookText; ch: number }) {
+function ChapterFlow({ text, ch, kind }: { text: BookText; ch: number; kind?: BookMeta['kind'] }) {
   const c = text.chapters[ch]
   return (
     <>
-      <p className="chapter__num">Chapter {ch + 1}</p>
+      <p className="chapter__num">{kind === 'summary' ? 'Part' : 'Chapter'} {ch + 1}</p>
       <h2 className="chapter__title">{c.title}</h2>
       {c.paragraphs.map((p, i) => p === '***'
         ? <p key={i} className="scene-break" aria-hidden>⁂</p>
@@ -42,7 +42,7 @@ function TextPage({ text, ch, col, side, book, folio }: { text: BookText; ch: nu
       <header className="page__run">{side === 'left' ? book.author : book.title}</header>
       <div className="page__text">
         <div className="flow" style={{ transform: `translateX(calc(${-col} * (var(--colw) + var(--colgap))))` }}>
-          <ChapterFlow text={text} ch={ch} />
+          <ChapterFlow text={text} ch={ch} kind={book.kind} />
         </div>
       </div>
       <footer className="page__folio">{folio}</footer>
@@ -283,7 +283,7 @@ export function Reader() {
         <div className="spread spread--measure" aria-hidden>
           <section className="page page--right">
             <div className="page__text" ref={measure}>
-              {text.chapters.map((_, i) => <div className="flow" key={i}><ChapterFlow text={text} ch={i} /></div>)}
+              {text.chapters.map((_, i) => <div className="flow" key={i}><ChapterFlow text={text} ch={i} kind={book.kind} /></div>)}
             </div>
           </section>
         </div>

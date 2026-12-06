@@ -90,7 +90,7 @@ export function buildBooks({ quiet = false } = {}) {
       cover: { color: meta.cover || '#3a2418', foil: meta.foil || '#d0ad5c', material: meta.material === 'cloth' ? 'cloth' : 'leather' },
       chapters: chapters.map((c) => ({ title: c.title })),
       words,
-      kind: meta.kind === 'summary' ? 'summary' : 'original', readable: true, pagesFromFile: !!meta.pages,
+      kind: meta.kind === 'summary' ? 'summary' : 'original', readable: true, pagesFromFile: !!meta.pages, coverFromFile: !!meta.cover,
       ...(meta.year ? { year: meta.year } : {}), ...(meta.series ? { series: meta.series } : {}),
     })
     const text = JSON.stringify({ id: meta.id, chapters })
@@ -111,6 +111,7 @@ export function buildBooks({ quiet = false } = {}) {
     }
     const FOILS = ['#d8b35a', '#cfae62', '#d6b974', '#c9a24e', '#dcb46e', '#c8c8c0']
     const hash = (s) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7)
+    const binding = (genre, h) => ({ color: COVERS[genre][h % 10], foil: FOILS[(h >>> 4) % FOILS.length], material: (h >>> 8) % 3 === 0 ? 'cloth' : 'leather' })
     for (const e of list) {
       for (const k of ['title', 'author', 'genre', 'pages']) if (!e[k]) throw new Error(`shelf-list.json: "${e.title ?? '?'}" is missing "${k}"`)
       if (!GENRES.has(e.genre)) throw new Error(`shelf-list.json: "${e.title}": unknown genre "${e.genre}"`)
@@ -119,6 +120,8 @@ export function buildBooks({ quiet = false } = {}) {
       if (written) {
         Object.assign(written, { kind: 'summary', year: written.year ?? e.year, series: written.series ?? e.series })
         if (!written.pagesFromFile) written.pages = e.pages
+        // a summary file may leave out its binding: give it the one this title would have been shelved with
+        if (!written.coverFromFile) written.cover = binding(e.genre, hash(id))
         continue
       }
       if (seen.has(id)) throw new Error(`shelf-list.json: duplicate id "${id}"`)
@@ -127,14 +130,14 @@ export function buildBooks({ quiet = false } = {}) {
       index.push({
         id, title: e.title, author: e.author, genre: e.genre, hook: '', tags: [],
         pages: e.pages,
-        cover: { color: COVERS[e.genre][h % 10], foil: FOILS[(h >>> 4) % FOILS.length], material: (h >>> 8) % 3 === 0 ? 'cloth' : 'leather' },
+        cover: binding(e.genre, h),
         chapters: [], words: 0, kind: 'summary', readable: false,
         ...(e.year ? { year: e.year } : {}), ...(e.series ? { series: e.series } : {}),
         v: '',
       })
     }
   }
-  for (const b of index) delete b.pagesFromFile
+  for (const b of index) { delete b.pagesFromFile; delete b.coverFromFile }
   const json = JSON.stringify(index, null, 1)
   if (!fs.existsSync(OUT_INDEX) || fs.readFileSync(OUT_INDEX, 'utf8') !== json) fs.writeFileSync(OUT_INDEX, json)
   if (!quiet) {

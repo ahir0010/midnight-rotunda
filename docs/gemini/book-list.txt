@@ -1,0 +1,467 @@
+BATCH 1
+- id: the-hobbit | The Hobbit | J.R.R. Tolkien | 1937 | genre: fantasy
+- id: the-fellowship-of-the-ring | The Fellowship of the Ring | J.R.R. Tolkien | 1954 | The Lord of the Rings #1 | genre: fantasy
+- id: the-two-towers | The Two Towers | J.R.R. Tolkien | 1954 | The Lord of the Rings #2 | genre: fantasy
+- id: the-return-of-the-king | The Return of the King | J.R.R. Tolkien | 1955 | The Lord of the Rings #3 | genre: fantasy
+- id: the-silmarillion | The Silmarillion | J.R.R. Tolkien | 1977 | genre: fantasy
+
+BATCH 2
+- id: prince-of-thorns | Prince of Thorns | Mark Lawrence | 2011 | The Broken Empire #1 | genre: fantasy
+- id: king-of-thorns | King of Thorns | Mark Lawrence | 2012 | The Broken Empire #2 | genre: fantasy
+- id: emperor-of-thorns | Emperor of Thorns | Mark Lawrence | 2013 | The Broken Empire #3 | genre: fantasy
+- id: prince-of-fools | Prince of Fools | Mark Lawrence | 2014 | The Red Queen's War #1 | genre: fantasy
+- id: the-liars-key | The Liar's Key | Mark Lawrence | 2015 | The Red Queen's War #2 | genre: fantasy
+
+BATCH 3
+- id: the-wheel-of-osheim | The Wheel of Osheim | Mark Lawrence | 2016 | The Red Queen's War #3 | genre: fantasy
+- id: red-sister | Red Sister | Mark Lawrence | 2017 | Book of the Ancestor #1 | genre: fantasy
+- id: grey-sister | Grey Sister | Mark Lawrence | 2018 | Book of the Ancestor #2 | genre: fantasy
+- id: holy-sister | Holy Sister | Mark Lawrence | 2019 | Book of the Ancestor #3 | genre: fantasy
+- id: assassins-apprentice | Assassin's Apprentice | Robin Hobb | 1995 | The Farseer Trilogy #1 | genre: fantasy
+
+BATCH 4
+- id: royal-assassin | Royal Assassin | Robin Hobb | 1996 | The Farseer Trilogy #2 | genre: fantasy
+- id: assassins-quest | Assassin's Quest | Robin Hobb | 1997 | The Farseer Trilogy #3 | genre: fantasy
+- id: ship-of-magic | Ship of Magic | Robin Hobb | 1998 | The Liveship Traders #1 | genre: fantasy
+- id: mad-ship | Mad Ship | Robin Hobb | 1999 | The Liveship Traders #2 | genre: fantasy
+- id: ship-of-destiny | Ship of Destiny | Robin Hobb | 2000 | The Liveship Traders #3 | genre: fantasy
+
+BATCH 5
+- id: fools-errand | Fool's Errand | Robin Hobb | 2001 | The Tawny Man #1 | genre: fantasy
+- id: the-golden-fool | The Golden Fool | Robin Hobb | 2002 | The Tawny Man #2 | genre: fantasy
+- id: fools-fate | Fool's Fate | Robin Hobb | 2003 | The Tawny Man #3 | genre: fantasy
+- id: fools-assassin | Fool's Assassin | Robin Hobb | 2014 | Fitz and the Fool #1 | genre: fantasy
+- id: fools-quest | Fool's Quest | Robin Hobb | 2015 | Fitz and the Fool #2 | genre: fantasy
+
+BATCH 6
+- id: assassins-fate | Assassin's Fate | Robin Hobb | 2017 | Fitz and the Fool #3 | genre: fantasy
+- id: the-eye-of-the-world | The Eye of the World | Robert Jordan | 1990 | The Wheel of Time #1 | genre: fantasy
+- id: the-great-hunt | The Great Hunt | Robert Jordan | 1990 | The Wheel of Time #2 | genre: fantasy
+- id: the-dragon-reborn | The Dragon Reborn | Robert Jordan | 1991 | The Wheel of Time #3 | genre: fantasy
+- id: the-shadow-rising | The Shadow Rising | Robert Jordan | 1992 | The Wheel of Time #4 | genre: fantasy
+
+BATCH 7
+- id: the-fires-of-heaven | The Fires of Heaven | Robert Jordan | 1993 | The Wheel of Time #5 | genre: fantasy
+- id: a-game-of-thrones | A Game of Thrones | George R.R. Martin | 1996 | A Song of Ice and Fire #1 | genre: fantasy
+- id: a-clash-of-kings | A Clash of Kings | George R.R. Martin | 1998 | A Song of Ice and Fire #2 | genre: fantasy
+- id: a-storm-of-swords | A Storm of Swords | George R.R. Martin | 2000 | A Song of Ice and Fire #3 | genre: fantasy
+- id: a-feast-for-crows | A Feast for Crows | George R.R. Martin | 2005 | A Song of Ice and Fire #4 | genre: fantasy
+
+BATCH 8
+- id: a-dance-with-dragons | A Dance with Dragons | George R.R. Martin | 2011 | A Song of Ice and Fire #5 | genre: fantasy
+- id: the-name-of-the-wind | The Name of the Wind | Patrick Rothfuss | 2007 | The Kingkiller Chronicle #1 | genre: fantasy
+- id: the-wise-mans-fear | The Wise Man's Fear | Patrick Rothfuss | 2011 | The Kingkiller Chronicle #2 | genre: fantasy
+- id: the-final-empire | The Final Empire | Brandon Sanderson | 2006 | Mistborn #1 | genre: fantasy
+- id: the-well-of-ascension | The Well of Ascension | Brandon Sanderson | 2007 | Mistborn #2 | genre: fantasy
+
+BATCH 9
+- id: the-hero-of-ages | The Hero of Ages | Brandon Sanderson | 2008 | Mistborn #3 | genre: fantasy
+- id: the-way-of-kings | The Way of Kings | Brandon Sanderson | 2010 | The Stormlight Archive #1 | genre: fantasy
+- id: words-of-radiance | Words of Radiance | Brandon Sanderson | 2014 | The Stormlight Archive #2 | genre: fantasy
+- id: oathbringer | Oathbringer | Brandon Sanderson | 2017 | The Stormlight Archive #3 | genre: fantasy
+- id: elantris | Elantris | Brandon Sanderson | 2005 | genre: fantasy
+
+BATCH 10
+- id: warbreaker | Warbreaker | Brandon Sanderson | 2009 | genre: fantasy
+- id: the-blade-itself | The Blade Itself | Joe Abercrombie | 2006 | The First Law #1 | genre: fantasy
+- id: before-they-are-hanged | Before They Are Hanged | Joe Abercrombie | 2007 | The First Law #2 | genre: fantasy
+- id: last-argument-of-kings | Last Argument of Kings | Joe Abercrombie | 2008 | The First Law #3 | genre: fantasy
+- id: best-served-cold | Best Served Cold | Joe Abercrombie | 2009 | genre: fantasy
+
+BATCH 11
+- id: the-heroes | The Heroes | Joe Abercrombie | 2011 | genre: fantasy
+- id: red-country | Red Country | Joe Abercrombie | 2012 | genre: fantasy
+- id: gardens-of-the-moon | Gardens of the Moon | Steven Erikson | 1999 | Malazan Book of the Fallen #1 | genre: fantasy
+- id: deadhouse-gates | Deadhouse Gates | Steven Erikson | 2000 | Malazan Book of the Fallen #2 | genre: fantasy
+- id: memories-of-ice | Memories of Ice | Steven Erikson | 2001 | Malazan Book of the Fallen #3 | genre: fantasy
+
+BATCH 12
+- id: the-lies-of-locke-lamora | The Lies of Locke Lamora | Scott Lynch | 2006 | Gentleman Bastard #1 | genre: fantasy
+- id: red-seas-under-red-skies | Red Seas Under Red Skies | Scott Lynch | 2007 | Gentleman Bastard #2 | genre: fantasy
+- id: the-republic-of-thieves | The Republic of Thieves | Scott Lynch | 2013 | Gentleman Bastard #3 | genre: fantasy
+- id: a-wizard-of-earthsea | A Wizard of Earthsea | Ursula K. Le Guin | 1968 | Earthsea #1 | genre: fantasy
+- id: the-tombs-of-atuan | The Tombs of Atuan | Ursula K. Le Guin | 1970 | Earthsea #2 | genre: fantasy
+
+BATCH 13
+- id: the-farthest-shore | The Farthest Shore | Ursula K. Le Guin | 1972 | Earthsea #3 | genre: fantasy
+- id: tehanu | Tehanu | Ursula K. Le Guin | 1990 | Earthsea #4 | genre: fantasy
+- id: the-last-wish | The Last Wish | Andrzej Sapkowski | 1993 | The Witcher | genre: fantasy
+- id: sword-of-destiny | Sword of Destiny | Andrzej Sapkowski | 1992 | The Witcher | genre: fantasy
+- id: blood-of-elves | Blood of Elves | Andrzej Sapkowski | 1994 | The Witcher Saga #1 | genre: fantasy
+
+BATCH 14
+- id: time-of-contempt | Time of Contempt | Andrzej Sapkowski | 1995 | The Witcher Saga #2 | genre: fantasy
+- id: baptism-of-fire | Baptism of Fire | Andrzej Sapkowski | 1996 | The Witcher Saga #3 | genre: fantasy
+- id: the-tower-of-the-swallow | The Tower of the Swallow | Andrzej Sapkowski | 1997 | The Witcher Saga #4 | genre: fantasy
+- id: the-lady-of-the-lake | The Lady of the Lake | Andrzej Sapkowski | 1999 | The Witcher Saga #5 | genre: fantasy
+- id: the-lion-the-witch-and-the-wardrobe | The Lion, the Witch and the Wardrobe | C.S. Lewis | 1950 | The Chronicles of Narnia | genre: fantasy
+
+BATCH 15
+- id: prince-caspian | Prince Caspian | C.S. Lewis | 1951 | The Chronicles of Narnia | genre: fantasy
+- id: the-voyage-of-the-dawn-treader | The Voyage of the Dawn Treader | C.S. Lewis | 1952 | The Chronicles of Narnia | genre: fantasy
+- id: the-silver-chair | The Silver Chair | C.S. Lewis | 1953 | The Chronicles of Narnia | genre: fantasy
+- id: the-horse-and-his-boy | The Horse and His Boy | C.S. Lewis | 1954 | The Chronicles of Narnia | genre: fantasy
+- id: the-magicians-nephew | The Magician's Nephew | C.S. Lewis | 1955 | The Chronicles of Narnia | genre: fantasy
+
+BATCH 16
+- id: the-last-battle | The Last Battle | C.S. Lewis | 1956 | The Chronicles of Narnia | genre: fantasy
+- id: harry-potter-and-the-philosophers-stone | Harry Potter and the Philosopher's Stone | J.K. Rowling | 1997 | Harry Potter #1 | genre: fantasy
+- id: harry-potter-and-the-chamber-of-secrets | Harry Potter and the Chamber of Secrets | J.K. Rowling | 1998 | Harry Potter #2 | genre: fantasy
+- id: harry-potter-and-the-prisoner-of-azkaban | Harry Potter and the Prisoner of Azkaban | J.K. Rowling | 1999 | Harry Potter #3 | genre: fantasy
+- id: harry-potter-and-the-goblet-of-fire | Harry Potter and the Goblet of Fire | J.K. Rowling | 2000 | Harry Potter #4 | genre: fantasy
+
+BATCH 17
+- id: harry-potter-and-the-order-of-the-phoenix | Harry Potter and the Order of the Phoenix | J.K. Rowling | 2003 | Harry Potter #5 | genre: fantasy
+- id: harry-potter-and-the-half-blood-prince | Harry Potter and the Half-Blood Prince | J.K. Rowling | 2005 | Harry Potter #6 | genre: fantasy
+- id: harry-potter-and-the-deathly-hallows | Harry Potter and the Deathly Hallows | J.K. Rowling | 2007 | Harry Potter #7 | genre: fantasy
+- id: northern-lights | Northern Lights | Philip Pullman | 1995 | His Dark Materials #1 | genre: fantasy
+- id: the-subtle-knife | The Subtle Knife | Philip Pullman | 1997 | His Dark Materials #2 | genre: fantasy
+
+BATCH 18
+- id: the-amber-spyglass | The Amber Spyglass | Philip Pullman | 2000 | His Dark Materials #3 | genre: fantasy
+- id: the-colour-of-magic | The Colour of Magic | Terry Pratchett | 1983 | Discworld #1 | genre: fantasy
+- id: mort | Mort | Terry Pratchett | 1987 | Discworld #4 | genre: fantasy
+- id: guards-guards | Guards! Guards! | Terry Pratchett | 1989 | Discworld #8 | genre: fantasy
+- id: small-gods | Small Gods | Terry Pratchett | 1992 | Discworld #13 | genre: fantasy
+
+BATCH 19
+- id: night-watch | Night Watch | Terry Pratchett | 2002 | Discworld #29 | genre: fantasy
+- id: going-postal | Going Postal | Terry Pratchett | 2004 | Discworld #33 | genre: fantasy
+- id: good-omens | Good Omens | Terry Pratchett & Neil Gaiman | 1990 | genre: fantasy
+- id: american-gods | American Gods | Neil Gaiman | 2001 | genre: fantasy
+- id: neverwhere | Neverwhere | Neil Gaiman | 1996 | genre: fantasy
+
+BATCH 20
+- id: stardust | Stardust | Neil Gaiman | 1999 | genre: fantasy
+- id: the-ocean-at-the-end-of-the-lane | The Ocean at the End of the Lane | Neil Gaiman | 2013 | genre: fantasy
+- id: jonathan-strange-mr-norrell | Jonathan Strange & Mr Norrell | Susanna Clarke | 2004 | genre: fantasy
+- id: piranesi | Piranesi | Susanna Clarke | 2020 | genre: fantasy
+- id: the-fifth-season | The Fifth Season | N.K. Jemisin | 2015 | The Broken Earth #1 | genre: fantasy
+
+BATCH 21
+- id: the-obelisk-gate | The Obelisk Gate | N.K. Jemisin | 2016 | The Broken Earth #2 | genre: fantasy
+- id: the-stone-sky | The Stone Sky | N.K. Jemisin | 2017 | The Broken Earth #3 | genre: fantasy
+- id: tigana | Tigana | Guy Gavriel Kay | 1990 | genre: fantasy
+- id: the-lions-of-al-rassan | The Lions of Al-Rassan | Guy Gavriel Kay | 1995 | genre: fantasy
+- id: under-heaven | Under Heaven | Guy Gavriel Kay | 2010 | genre: fantasy
+
+BATCH 22
+- id: the-dragonbone-chair | The Dragonbone Chair | Tad Williams | 1988 | Memory, Sorrow, and Thorn #1 | genre: fantasy
+- id: stone-of-farewell | Stone of Farewell | Tad Williams | 1990 | Memory, Sorrow, and Thorn #2 | genre: fantasy
+- id: to-green-angel-tower | To Green Angel Tower | Tad Williams | 1993 | Memory, Sorrow, and Thorn #3 | genre: fantasy
+- id: magician | Magician | Raymond E. Feist | 1982 | The Riftwar Saga #1 | genre: fantasy
+- id: silverthorn | Silverthorn | Raymond E. Feist | 1985 | The Riftwar Saga #2 | genre: fantasy
+
+BATCH 23
+- id: a-darkness-at-sethanon | A Darkness at Sethanon | Raymond E. Feist | 1986 | The Riftwar Saga #3 | genre: fantasy
+- id: pawn-of-prophecy | Pawn of Prophecy | David Eddings | 1982 | The Belgariad #1 | genre: fantasy
+- id: queen-of-sorcery | Queen of Sorcery | David Eddings | 1982 | The Belgariad #2 | genre: fantasy
+- id: magicians-gambit | Magician's Gambit | David Eddings | 1983 | The Belgariad #3 | genre: fantasy
+- id: the-sword-of-shannara | The Sword of Shannara | Terry Brooks | 1977 | genre: fantasy
+
+BATCH 24
+- id: the-gunslinger | The Gunslinger | Stephen King | 1982 | The Dark Tower #1 | genre: fantasy
+- id: the-drawing-of-the-three | The Drawing of the Three | Stephen King | 1987 | The Dark Tower #2 | genre: fantasy
+- id: the-waste-lands | The Waste Lands | Stephen King | 1991 | The Dark Tower #3 | genre: fantasy
+- id: titus-groan | Titus Groan | Mervyn Peake | 1946 | Gormenghast #1 | genre: fantasy
+- id: gormenghast | Gormenghast | Mervyn Peake | 1950 | Gormenghast #2 | genre: fantasy
+
+BATCH 25
+- id: the-worm-ouroboros | The Worm Ouroboros | E.R. Eddison | 1922 | genre: fantasy
+- id: the-king-of-elflands-daughter | The King of Elfland's Daughter | Lord Dunsany | 1924 | genre: fantasy
+- id: swords-and-deviltry | Swords and Deviltry | Fritz Leiber | 1970 | Fafhrd and the Gray Mouser #1 | genre: fantasy
+- id: elric-of-melnibone | Elric of Melniboné | Michael Moorcock | 1972 | Elric #1 | genre: fantasy
+- id: the-way-of-shadows | The Way of Shadows | Brent Weeks | 2008 | Night Angel #1 | genre: fantasy
+
+BATCH 26
+- id: shadows-edge | Shadow's Edge | Brent Weeks | 2008 | Night Angel #2 | genre: fantasy
+- id: beyond-the-shadows | Beyond the Shadows | Brent Weeks | 2008 | Night Angel #3 | genre: fantasy
+- id: the-black-prism | The Black Prism | Brent Weeks | 2010 | Lightbringer #1 | genre: fantasy
+- id: the-warded-man | The Warded Man | Peter V. Brett | 2008 | The Demon Cycle #1 | genre: fantasy
+- id: the-desert-spear | The Desert Spear | Peter V. Brett | 2010 | The Demon Cycle #2 | genre: fantasy
+
+BATCH 27
+- id: blood-song | Blood Song | Anthony Ryan | 2011 | Raven's Shadow #1 | genre: fantasy
+- id: the-darkness-that-comes-before | The Darkness That Comes Before | R. Scott Bakker | 2003 | The Prince of Nothing #1 | genre: fantasy
+- id: the-black-company | The Black Company | Glen Cook | 1984 | The Black Company #1 | genre: fantasy
+- id: malice | Malice | John Gwynne | 2012 | The Faithful and the Fallen #1 | genre: fantasy
+- id: eragon | Eragon | Christopher Paolini | 2002 | The Inheritance Cycle #1 | genre: fantasy
+
+BATCH 28
+- id: uprooted | Uprooted | Naomi Novik | 2015 | genre: fantasy
+- id: spinning-silver | Spinning Silver | Naomi Novik | 2018 | genre: fantasy
+- id: his-majestys-dragon | His Majesty's Dragon | Naomi Novik | 2006 | Temeraire #1 | genre: fantasy
+- id: six-of-crows | Six of Crows | Leigh Bardugo | 2015 | Six of Crows #1 | genre: fantasy
+- id: crooked-kingdom | Crooked Kingdom | Leigh Bardugo | 2016 | Six of Crows #2 | genre: fantasy
+
+BATCH 29
+- id: the-poppy-war | The Poppy War | R.F. Kuang | 2018 | The Poppy War #1 | genre: fantasy
+- id: babel | Babel | R.F. Kuang | 2022 | genre: fantasy
+- id: the-priory-of-the-orange-tree | The Priory of the Orange Tree | Samantha Shannon | 2019 | genre: fantasy
+- id: the-bear-and-the-nightingale | The Bear and the Nightingale | Katherine Arden | 2017 | Winternight #1 | genre: fantasy
+- id: circe | Circe | Madeline Miller | 2018 | genre: fantasy
+
+BATCH 30
+- id: the-song-of-achilles | The Song of Achilles | Madeline Miller | 2011 | genre: fantasy
+- id: the-night-circus | The Night Circus | Erin Morgenstern | 2011 | genre: fantasy
+- id: storm-front | Storm Front | Jim Butcher | 2000 | The Dresden Files #1 | genre: fantasy
+- id: senlin-ascends | Senlin Ascends | Josiah Bancroft | 2013 | The Books of Babel #1 | genre: fantasy
+- id: the-grace-of-kings | The Grace of Kings | Ken Liu | 2015 | The Dandelion Dynasty #1 | genre: fantasy
+
+BATCH 31
+- id: the-once-and-future-king | The Once and Future King | T.H. White | 1958 | genre: fantasy
+- id: the-mists-of-avalon | The Mists of Avalon | Marion Zimmer Bradley | 1983 | genre: fantasy
+- id: the-magicians | The Magicians | Lev Grossman | 2009 | The Magicians #1 | genre: fantasy
+- id: the-riddle-master-of-hed | The Riddle-Master of Hed | Patricia A. McKillip | 1976 | genre: fantasy
+- id: nine-princes-in-amber | Nine Princes in Amber | Roger Zelazny | 1970 | The Chronicles of Amber #1 | genre: fantasy
+
+BATCH 32
+- id: the-crystal-cave | The Crystal Cave | Mary Stewart | 1970 | The Arthurian Saga #1 | genre: fantasy
+- id: the-book-of-three | The Book of Three | Lloyd Alexander | 1964 | The Chronicles of Prydain #1 | genre: fantasy
+- id: sabriel | Sabriel | Garth Nix | 1995 | The Old Kingdom #1 | genre: fantasy
+- id: kushiels-dart | Kushiel's Dart | Jacqueline Carey | 2001 | genre: fantasy
+- id: city-of-stairs | City of Stairs | Robert Jackson Bennett | 2014 | The Divine Cities #1 | genre: fantasy
+
+BATCH 33
+- id: foundryside | Foundryside | Robert Jackson Bennett | 2018 | The Founders #1 | genre: fantasy
+- id: jade-city | Jade City | Fonda Lee | 2017 | The Green Bone Saga #1 | genre: fantasy
+- id: theft-of-swords | Theft of Swords | Michael J. Sullivan | 2011 | The Riyria Revelations #1 | genre: fantasy
+- id: kings-of-the-wyld | Kings of the Wyld | Nicholas Eames | 2017 | The Band #1 | genre: fantasy
+- id: lord-fouls-bane | Lord Foul's Bane | Stephen R. Donaldson | 1977 | genre: fantasy
+
+BATCH 34
+- id: wizards-first-rule | Wizard's First Rule | Terry Goodkind | 1994 | The Sword of Truth #1 | genre: fantasy
+- id: the-neverending-story | The Neverending Story | Michael Ende | 1979 | genre: fantasy
+- id: the-princess-bride | The Princess Bride | William Goldman | 1973 | genre: fantasy
+- id: watership-down | Watership Down | Richard Adams | 1972 | genre: fantasy
+- id: something-wicked-this-way-comes | Something Wicked This Way Comes | Ray Bradbury | 1962 | genre: fantasy
+
+BATCH 35
+- id: the-dark-is-rising | The Dark Is Rising | Susan Cooper | 1973 | The Dark Is Rising #2 | genre: fantasy
+- id: howls-moving-castle | Howl's Moving Castle | Diana Wynne Jones | 1986 | genre: fantasy
+- id: the-rage-of-dragons | The Rage of Dragons | Evan Winter | 2017 | The Burning #1 | genre: fantasy
+- id: dune | Dune | Frank Herbert | 1965 | Dune #1 | genre: sci-fi
+- id: dune-messiah | Dune Messiah | Frank Herbert | 1969 | Dune #2 | genre: sci-fi
+
+BATCH 36
+- id: children-of-dune | Children of Dune | Frank Herbert | 1976 | Dune #3 | genre: sci-fi
+- id: god-emperor-of-dune | God Emperor of Dune | Frank Herbert | 1981 | Dune #4 | genre: sci-fi
+- id: foundation | Foundation | Isaac Asimov | 1951 | Foundation #1 | genre: sci-fi
+- id: foundation-and-empire | Foundation and Empire | Isaac Asimov | 1952 | Foundation #2 | genre: sci-fi
+- id: second-foundation | Second Foundation | Isaac Asimov | 1953 | Foundation #3 | genre: sci-fi
+
+BATCH 37
+- id: foundations-edge | Foundation's Edge | Isaac Asimov | 1982 | Foundation #4 | genre: sci-fi
+- id: i-robot | I, Robot | Isaac Asimov | 1950 | genre: sci-fi
+- id: the-caves-of-steel | The Caves of Steel | Isaac Asimov | 1954 | genre: sci-fi
+- id: the-end-of-eternity | The End of Eternity | Isaac Asimov | 1955 | genre: sci-fi
+- id: the-gods-themselves | The Gods Themselves | Isaac Asimov | 1972 | genre: sci-fi
+
+BATCH 38
+- id: 2001-a-space-odyssey | 2001: A Space Odyssey | Arthur C. Clarke | 1968 | genre: sci-fi
+- id: childhoods-end | Childhood's End | Arthur C. Clarke | 1953 | genre: sci-fi
+- id: rendezvous-with-rama | Rendezvous with Rama | Arthur C. Clarke | 1973 | genre: sci-fi
+- id: the-fountains-of-paradise | The Fountains of Paradise | Arthur C. Clarke | 1979 | genre: sci-fi
+- id: the-city-and-the-stars | The City and the Stars | Arthur C. Clarke | 1956 | genre: sci-fi
+
+BATCH 39
+- id: stranger-in-a-strange-land | Stranger in a Strange Land | Robert A. Heinlein | 1961 | genre: sci-fi
+- id: starship-troopers | Starship Troopers | Robert A. Heinlein | 1959 | genre: sci-fi
+- id: the-moon-is-a-harsh-mistress | The Moon Is a Harsh Mistress | Robert A. Heinlein | 1966 | genre: sci-fi
+- id: have-space-suit-will-travel | Have Space Suit, Will Travel | Robert A. Heinlein | 1958 | genre: sci-fi
+- id: do-androids-dream-of-electric-sheep | Do Androids Dream of Electric Sheep? | Philip K. Dick | 1968 | genre: sci-fi
+
+BATCH 40
+- id: the-man-in-the-high-castle | The Man in the High Castle | Philip K. Dick | 1962 | genre: sci-fi
+- id: ubik | Ubik | Philip K. Dick | 1969 | genre: sci-fi
+- id: a-scanner-darkly | A Scanner Darkly | Philip K. Dick | 1977 | genre: sci-fi
+- id: flow-my-tears-the-policeman-said | Flow My Tears, the Policeman Said | Philip K. Dick | 1974 | genre: sci-fi
+- id: the-left-hand-of-darkness | The Left Hand of Darkness | Ursula K. Le Guin | 1969 | Hainish Cycle | genre: sci-fi
+
+BATCH 41
+- id: the-dispossessed | The Dispossessed | Ursula K. Le Guin | 1974 | Hainish Cycle | genre: sci-fi
+- id: the-lathe-of-heaven | The Lathe of Heaven | Ursula K. Le Guin | 1971 | genre: sci-fi
+- id: neuromancer | Neuromancer | William Gibson | 1984 | Sprawl #1 | genre: sci-fi
+- id: count-zero | Count Zero | William Gibson | 1986 | Sprawl #2 | genre: sci-fi
+- id: mona-lisa-overdrive | Mona Lisa Overdrive | William Gibson | 1988 | Sprawl #3 | genre: sci-fi
+
+BATCH 42
+- id: pattern-recognition | Pattern Recognition | William Gibson | 2003 | genre: sci-fi
+- id: snow-crash | Snow Crash | Neal Stephenson | 1992 | genre: sci-fi
+- id: the-diamond-age | The Diamond Age | Neal Stephenson | 1995 | genre: sci-fi
+- id: cryptonomicon | Cryptonomicon | Neal Stephenson | 1999 | genre: sci-fi
+- id: anathem | Anathem | Neal Stephenson | 2008 | genre: sci-fi
+
+BATCH 43
+- id: seveneves | Seveneves | Neal Stephenson | 2015 | genre: sci-fi
+- id: enders-game | Ender's Game | Orson Scott Card | 1985 | Ender's Saga #1 | genre: sci-fi
+- id: speaker-for-the-dead | Speaker for the Dead | Orson Scott Card | 1986 | Ender's Saga #2 | genre: sci-fi
+- id: xenocide | Xenocide | Orson Scott Card | 1991 | Ender's Saga #3 | genre: sci-fi
+- id: hyperion | Hyperion | Dan Simmons | 1989 | Hyperion Cantos #1 | genre: sci-fi
+
+BATCH 44
+- id: the-fall-of-hyperion | The Fall of Hyperion | Dan Simmons | 1990 | Hyperion Cantos #2 | genre: sci-fi
+- id: endymion | Endymion | Dan Simmons | 1996 | Hyperion Cantos #3 | genre: sci-fi
+- id: the-rise-of-endymion | The Rise of Endymion | Dan Simmons | 1997 | Hyperion Cantos #4 | genre: sci-fi
+- id: consider-phlebas | Consider Phlebas | Iain M. Banks | 1987 | Culture #1 | genre: sci-fi
+- id: the-player-of-games | The Player of Games | Iain M. Banks | 1988 | Culture #2 | genre: sci-fi
+
+BATCH 45
+- id: use-of-weapons | Use of Weapons | Iain M. Banks | 1990 | Culture #3 | genre: sci-fi
+- id: excession | Excession | Iain M. Banks | 1996 | Culture #5 | genre: sci-fi
+- id: look-to-windward | Look to Windward | Iain M. Banks | 2000 | Culture #7 | genre: sci-fi
+- id: the-three-body-problem | The Three-Body Problem | Liu Cixin | 2008 | Remembrance of Earth's Past #1 | genre: sci-fi
+- id: the-dark-forest | The Dark Forest | Liu Cixin | 2008 | Remembrance of Earth's Past #2 | genre: sci-fi
+
+BATCH 46
+- id: deaths-end | Death's End | Liu Cixin | 2010 | Remembrance of Earth's Past #3 | genre: sci-fi
+- id: ancillary-justice | Ancillary Justice | Ann Leckie | 2013 | Imperial Radch #1 | genre: sci-fi
+- id: ancillary-sword | Ancillary Sword | Ann Leckie | 2014 | Imperial Radch #2 | genre: sci-fi
+- id: ancillary-mercy | Ancillary Mercy | Ann Leckie | 2015 | Imperial Radch #3 | genre: sci-fi
+- id: leviathan-wakes | Leviathan Wakes | James S.A. Corey | 2011 | The Expanse #1 | genre: sci-fi
+
+BATCH 47
+- id: calibans-war | Caliban's War | James S.A. Corey | 2012 | The Expanse #2 | genre: sci-fi
+- id: abaddons-gate | Abaddon's Gate | James S.A. Corey | 2013 | The Expanse #3 | genre: sci-fi
+- id: cibola-burn | Cibola Burn | James S.A. Corey | 2014 | The Expanse #4 | genre: sci-fi
+- id: nemesis-games | Nemesis Games | James S.A. Corey | 2015 | The Expanse #5 | genre: sci-fi
+- id: pandoras-star | Pandora's Star | Peter F. Hamilton | 2004 | Commonwealth Saga #1 | genre: sci-fi
+
+BATCH 48
+- id: judas-unchained | Judas Unchained | Peter F. Hamilton | 2005 | Commonwealth Saga #2 | genre: sci-fi
+- id: revelation-space | Revelation Space | Alastair Reynolds | 2000 | Revelation Space #1 | genre: sci-fi
+- id: chasm-city | Chasm City | Alastair Reynolds | 2001 | genre: sci-fi
+- id: house-of-suns | House of Suns | Alastair Reynolds | 2008 | genre: sci-fi
+- id: red-mars | Red Mars | Kim Stanley Robinson | 1992 | Mars Trilogy #1 | genre: sci-fi
+
+BATCH 49
+- id: green-mars | Green Mars | Kim Stanley Robinson | 1993 | Mars Trilogy #2 | genre: sci-fi
+- id: blue-mars | Blue Mars | Kim Stanley Robinson | 1996 | Mars Trilogy #3 | genre: sci-fi
+- id: the-ministry-for-the-future | The Ministry for the Future | Kim Stanley Robinson | 2020 | genre: sci-fi
+- id: a-fire-upon-the-deep | A Fire Upon the Deep | Vernor Vinge | 1992 | Zones of Thought #1 | genre: sci-fi
+- id: a-deepness-in-the-sky | A Deepness in the Sky | Vernor Vinge | 1999 | Zones of Thought #2 | genre: sci-fi
+
+BATCH 50
+- id: the-warriors-apprentice | The Warrior's Apprentice | Lois McMaster Bujold | 1986 | Vorkosigan Saga | genre: sci-fi
+- id: barrayar | Barrayar | Lois McMaster Bujold | 1991 | Vorkosigan Saga | genre: sci-fi
+- id: the-forever-war | The Forever War | Joe Haldeman | 1974 | genre: sci-fi
+- id: ringworld | Ringworld | Larry Niven | 1970 | Ringworld #1 | genre: sci-fi
+- id: the-mote-in-gods-eye | The Mote in God's Eye | Larry Niven & Jerry Pournelle | 1974 | genre: sci-fi
+
+BATCH 51
+- id: gateway | Gateway | Frederik Pohl | 1977 | Heechee Saga #1 | genre: sci-fi
+- id: the-stars-my-destination | The Stars My Destination | Alfred Bester | 1956 | genre: sci-fi
+- id: the-demolished-man | The Demolished Man | Alfred Bester | 1953 | genre: sci-fi
+- id: a-canticle-for-leibowitz | A Canticle for Leibowitz | Walter M. Miller Jr. | 1959 | genre: sci-fi
+- id: fahrenheit-451 | Fahrenheit 451 | Ray Bradbury | 1953 | genre: sci-fi
+
+BATCH 52
+- id: the-martian-chronicles | The Martian Chronicles | Ray Bradbury | 1950 | genre: sci-fi
+- id: brave-new-world | Brave New World | Aldous Huxley | 1932 | genre: sci-fi
+- id: nineteen-eighty-four | Nineteen Eighty-Four | George Orwell | 1949 | genre: sci-fi
+- id: the-time-machine | The Time Machine | H.G. Wells | 1895 | genre: sci-fi
+- id: the-war-of-the-worlds | The War of the Worlds | H.G. Wells | 1898 | genre: sci-fi
+
+BATCH 53
+- id: twenty-thousand-leagues-under-the-seas | Twenty Thousand Leagues Under the Seas | Jules Verne | 1870 | genre: sci-fi
+- id: journey-to-the-centre-of-the-earth | Journey to the Centre of the Earth | Jules Verne | 1864 | genre: sci-fi
+- id: frankenstein | Frankenstein | Mary Shelley | 1818 | genre: sci-fi
+- id: slaughterhouse-five | Slaughterhouse-Five | Kurt Vonnegut | 1969 | genre: sci-fi
+- id: cats-cradle | Cat's Cradle | Kurt Vonnegut | 1963 | genre: sci-fi
+
+BATCH 54
+- id: the-hitchhikers-guide-to-the-galaxy | The Hitchhiker's Guide to the Galaxy | Douglas Adams | 1979 | Hitchhiker's Guide #1 | genre: sci-fi
+- id: the-restaurant-at-the-end-of-the-universe | The Restaurant at the End of the Universe | Douglas Adams | 1980 | Hitchhiker's Guide #2 | genre: sci-fi
+- id: the-handmaids-tale | The Handmaid's Tale | Margaret Atwood | 1985 | genre: sci-fi
+- id: oryx-and-crake | Oryx and Crake | Margaret Atwood | 2003 | MaddAddam #1 | genre: sci-fi
+- id: kindred | Kindred | Octavia E. Butler | 1979 | genre: sci-fi
+
+BATCH 55
+- id: parable-of-the-sower | Parable of the Sower | Octavia E. Butler | 1993 | genre: sci-fi
+- id: dawn | Dawn | Octavia E. Butler | 1987 | Xenogenesis #1 | genre: sci-fi
+- id: dhalgren | Dhalgren | Samuel R. Delany | 1975 | genre: sci-fi
+- id: nova | Nova | Samuel R. Delany | 1968 | genre: sci-fi
+- id: solaris | Solaris | Stanisław Lem | 1961 | genre: sci-fi
+
+BATCH 56
+- id: roadside-picnic | Roadside Picnic | Arkady & Boris Strugatsky | 1972 | genre: sci-fi
+- id: the-martian | The Martian | Andy Weir | 2011 | genre: sci-fi
+- id: project-hail-mary | Project Hail Mary | Andy Weir | 2021 | genre: sci-fi
+- id: red-rising | Red Rising | Pierce Brown | 2014 | Red Rising #1 | genre: sci-fi
+- id: golden-son | Golden Son | Pierce Brown | 2015 | Red Rising #2 | genre: sci-fi
+
+BATCH 57
+- id: morning-star | Morning Star | Pierce Brown | 2016 | Red Rising #3 | genre: sci-fi
+- id: children-of-time | Children of Time | Adrian Tchaikovsky | 2015 | Children of Time #1 | genre: sci-fi
+- id: children-of-ruin | Children of Ruin | Adrian Tchaikovsky | 2019 | Children of Time #2 | genre: sci-fi
+- id: the-long-way-to-a-small-angry-planet | The Long Way to a Small, Angry Planet | Becky Chambers | 2014 | Wayfarers #1 | genre: sci-fi
+- id: all-systems-red | All Systems Red | Martha Wells | 2017 | The Murderbot Diaries #1 | genre: sci-fi
+
+BATCH 58
+- id: a-memory-called-empire | A Memory Called Empire | Arkady Martine | 2019 | Teixcalaan #1 | genre: sci-fi
+- id: stories-of-your-life-and-others | Stories of Your Life and Others | Ted Chiang | 2002 | genre: sci-fi
+- id: exhalation | Exhalation | Ted Chiang | 2019 | genre: sci-fi
+- id: the-shadow-of-the-torturer | The Shadow of the Torturer | Gene Wolfe | 1980 | The Book of the New Sun #1 | genre: sci-fi
+- id: the-claw-of-the-conciliator | The Claw of the Conciliator | Gene Wolfe | 1981 | The Book of the New Sun #2 | genre: sci-fi
+
+BATCH 59
+- id: downbelow-station | Downbelow Station | C.J. Cherryh | 1981 | genre: sci-fi
+- id: cyteen | Cyteen | C.J. Cherryh | 1988 | genre: sci-fi
+- id: diaspora | Diaspora | Greg Egan | 1997 | genre: sci-fi
+- id: permutation-city | Permutation City | Greg Egan | 1994 | genre: sci-fi
+- id: doomsday-book | Doomsday Book | Connie Willis | 1992 | genre: sci-fi
+
+BATCH 60
+- id: to-say-nothing-of-the-dog | To Say Nothing of the Dog | Connie Willis | 1997 | genre: sci-fi
+- id: never-let-me-go | Never Let Me Go | Kazuo Ishiguro | 2005 | genre: sci-fi
+- id: klara-and-the-sun | Klara and the Sun | Kazuo Ishiguro | 2021 | genre: sci-fi
+- id: the-road | The Road | Cormac McCarthy | 2006 | genre: sci-fi
+- id: station-eleven | Station Eleven | Emily St. John Mandel | 2014 | genre: sci-fi
+
+BATCH 61
+- id: altered-carbon | Altered Carbon | Richard K. Morgan | 2002 | Takeshi Kovacs #1 | genre: sci-fi
+- id: blindsight | Blindsight | Peter Watts | 2006 | genre: sci-fi
+- id: accelerando | Accelerando | Charles Stross | 2005 | genre: sci-fi
+- id: annihilation | Annihilation | Jeff VanderMeer | 2014 | Southern Reach #1 | genre: sci-fi
+- id: dying-inside | Dying Inside | Robert Silverberg | 1972 | genre: sci-fi
+
+BATCH 62
+- id: to-your-scattered-bodies-go | To Your Scattered Bodies Go | Philip José Farmer | 1971 | Riverworld #1 | genre: sci-fi
+- id: the-day-of-the-triffids | The Day of the Triffids | John Wyndham | 1951 | genre: sci-fi
+- id: the-midwich-cuckoos | The Midwich Cuckoos | John Wyndham | 1957 | genre: sci-fi
+- id: last-and-first-men | Last and First Men | Olaf Stapledon | 1930 | genre: sci-fi
+- id: star-maker | Star Maker | Olaf Stapledon | 1937 | genre: sci-fi
+
+BATCH 63
+- id: flowers-for-algernon | Flowers for Algernon | Daniel Keyes | 1966 | genre: sci-fi
+- id: the-man-who-fell-to-earth | The Man Who Fell to Earth | Walter Tevis | 1963 | genre: sci-fi
+- id: dark-matter | Dark Matter | Blake Crouch | 2016 | genre: sci-fi
+- id: ready-player-one | Ready Player One | Ernest Cline | 2011 | genre: sci-fi
+- id: the-hunger-games | The Hunger Games | Suzanne Collins | 2008 | The Hunger Games #1 | genre: sci-fi
+
+BATCH 64
+- id: catching-fire | Catching Fire | Suzanne Collins | 2009 | The Hunger Games #2 | genre: sci-fi
+- id: mockingjay | Mockingjay | Suzanne Collins | 2010 | The Hunger Games #3 | genre: sci-fi
+- id: a-wrinkle-in-time | A Wrinkle in Time | Madeleine L'Engle | 1962 | genre: sci-fi
+- id: old-mans-war | Old Man's War | John Scalzi | 2005 | Old Man's War #1 | genre: sci-fi
+- id: redshirts | Redshirts | John Scalzi | 2012 | genre: sci-fi
+
+BATCH 65
+- id: wool | Wool | Hugh Howey | 2011 | Silo #1 | genre: sci-fi
+- id: binti | Binti | Nnedi Okorafor | 2015 | Binti #1 | genre: sci-fi
+- id: ninefox-gambit | Ninefox Gambit | Yoon Ha Lee | 2016 | The Machineries of Empire #1 | genre: sci-fi
+- id: gideon-the-ninth | Gideon the Ninth | Tamsyn Muir | 2019 | The Locked Tomb #1 | genre: sci-fi
+- id: too-like-the-lightning | Too Like the Lightning | Ada Palmer | 2016 | Terra Ignota #1 | genre: sci-fi
+
+BATCH 66
+- id: hothouse | Hothouse | Brian Aldiss | 1962 | genre: sci-fi
+- id: more-than-human | More Than Human | Theodore Sturgeon | 1953 | genre: sci-fi
+- id: city | City | Clifford D. Simak | 1952 | genre: sci-fi
+- id: tau-zero | Tau Zero | Poul Anderson | 1970 | genre: sci-fi
+- id: the-female-man | The Female Man | Joanna Russ | 1975 | genre: sci-fi
+
+BATCH 67
+- id: woman-on-the-edge-of-time | Woman on the Edge of Time | Marge Piercy | 1976 | genre: sci-fi
+- id: the-windup-girl | The Windup Girl | Paolo Bacigalupi | 2009 | genre: sci-fi
+- id: river-of-gods | River of Gods | Ian McDonald | 2004 | genre: sci-fi
+- id: startide-rising | Startide Rising | David Brin | 1983 | Uplift #2 | genre: sci-fi
