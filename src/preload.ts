@@ -1,4 +1,5 @@
 import * as THREE from 'three'
+import { asset } from './url'
 
 /**
  * Byte-accurate preloader. Streams every asset with fetch(), keeps the bytes as blob URLs, and
@@ -52,9 +53,11 @@ const known = new Set<string>()
 export const whenBackgroundLoaded = () => backgroundDone ?? Promise.resolve()
 
 export async function preload(onProgress: Listener) {
-  const manifest: { critical: Entry[]; background: Entry[] } = await (await fetch('/assets/preload.json')).json()
+  const manifest: { critical: Entry[]; background: Entry[] } = await (await fetch(asset('assets/preload.json'))).json()
+  // manifest URLs are root-relative ('/assets/…'): resolve them under the site's base path
+  for (const e of [...manifest.critical, ...manifest.background]) e.url = asset(e.url)
   try {
-    const r = await fetch('/assets/baked/lightmaps.json')
+    const r = await fetch(asset('assets/baked/lightmaps.json'))
     if (r.ok && (r.headers.get('content-type') ?? '').includes('json')) (window as unknown as { __bakedManifest?: unknown }).__bakedManifest = await r.json()
   } catch { /* no bake: procedural lighting */ }
   for (const e of [...manifest.critical, ...manifest.background]) known.add(abs(e.url))

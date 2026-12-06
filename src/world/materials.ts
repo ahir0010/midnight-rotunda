@@ -1,9 +1,10 @@
 import * as THREE from 'three'
 import { useKTX2 } from '@react-three/drei'
 import { useMemo } from 'react'
+import { asset } from '../url'
 
-export const TEX = (id: string, map: 'diff' | 'nor' | 'arm') => `/assets/textures/${id}/${map}.ktx2`
-export const BASIS = '/basis/'
+export const TEX = (id: string, map: 'diff' | 'nor' | 'arm') => asset(`assets/textures/${id}/${map}.ktx2`)
+export const BASIS = asset('basis/')
 
 export const CRITICAL_TEXTURES = [
   'smoked_walnut_veneer', 'black_walnut_veneer_01', 'marble_01', 'marble_tiles', 'plastered_wall', 'white_plaster_02',

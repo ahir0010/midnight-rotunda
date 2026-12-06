@@ -3,8 +3,9 @@ import { useMemo } from 'react'
 import { Clone, useGLTF } from '@react-three/drei'
 import { ROTUNDA, WING, WINGS, radial, type GenreId } from './layout'
 import type { LibraryMaterials } from './materials'
+import { asset } from '../url'
 
-const GLB = (id: string) => `/assets/glb/${id}.glb`
+const GLB = (id: string) => asset(`assets/glb/${id}.glb`)
 
 function Model({ id, position, rotation = [0, 0, 0], scale = 1, shadow = true }: { id: string; position: [number, number, number]; rotation?: [number, number, number]; scale?: number; shadow?: boolean }) {
   const { scene } = useGLTF(GLB(id), false, true)

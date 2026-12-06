@@ -6,6 +6,7 @@ import type { LibraryMaterials } from './materials'
 import { useStore } from '../state/store'
 import { whenLoaded } from '../preload'
 import { prewarm } from './prewarm'
+import { asset } from '../url'
 
 /**
  * The static hall with lighting baked in Cycles (blender/bake_hall.py).
@@ -16,7 +17,7 @@ import { prewarm } from './prewarm'
  * version of that part of the building is shown.
  */
 export interface LightmapInfo { scale: number; size: number }
-export const BAKED = { glb: '/assets/baked/hall.glb', lm: (g: string) => `/assets/baked/lm_${g}.ktx2` }
+export const BAKED = { glb: asset('assets/baked/hall.glb'), lm: (g: string) => asset(`assets/baked/lm_${g}.ktx2`) }
 
 /** Must match blender/bake_hall.py: K (power scale) and the candela→watt conversion. */
 const K = 100
@@ -62,7 +63,7 @@ const allMaterials: Map<string, THREE.MeshStandardMaterial> = new Map()
 /** One bake group: waits for its lightmap, then swaps itself in for the procedural geometry. */
 function BakedGroup({ group, info, meshes, mats }: { group: string; info: LightmapInfo; meshes: THREE.Mesh[]; mats: LibraryMaterials }) {
   use(useMemo(() => whenLoaded(BAKED.lm(group)), [group]))
-  const lm = useKTX2(BAKED.lm(group), '/basis/') as THREE.Texture
+  const lm = useKTX2(BAKED.lm(group), asset('basis/')) as THREE.Texture
   const { scene, gl, camera } = useThree()
   const [warm, setWarm] = useState(false)
   useLayoutEffect(() => {

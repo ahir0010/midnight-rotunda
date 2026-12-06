@@ -2,6 +2,7 @@ import * as THREE from 'three'
 import type { Book } from '../content'
 import type { GenreId } from './layout'
 import { mulberry32 } from './rand'
+import { asset } from '../url'
 
 /**
  * Cover art drawn in code: leather/cloth ground, blind- and gold-tooled borders, a genre sigil,
@@ -332,7 +333,7 @@ function titlePage(b: Book) {
 let _leather: HTMLImageElement | undefined
 /** The leather grain photo every cover is made from (loaded once). */
 export function leatherImage() {
-  if (!_leather) { _leather = new Image(); _leather.src = '/assets/textures/brown_leather/diff.jpg' }
+  if (!_leather) { _leather = new Image(); _leather.src = asset('assets/textures/brown_leather/diff.jpg') }
   return _leather
 }
 

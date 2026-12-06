@@ -21,6 +21,8 @@ function books(): Plugin {
 }
 
 export default defineConfig({
+  // GitHub Pages serves the site from /midnight-rotunda/ (set by the deploy workflow); '/' elsewhere
+  base: process.env.BASE_PATH ?? '/',
   plugins: [books(), react()],
   server: { port: 5173, host: true },
   build: { target: 'es2022', chunkSizeWarningLimit: 4000 },

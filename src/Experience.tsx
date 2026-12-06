@@ -20,6 +20,7 @@ import { BakedHall, useBakedManifest } from './world/BakedHall'
 import { prewarm } from './world/prewarm'
 import { disposeCover, warmCoverPipelines, type CoverSet } from './world/covers'
 import { BOOKS } from './content'
+import { asset } from './url'
 
 const atlasPromise = buildSpineAtlas()
 
@@ -174,7 +175,7 @@ export function Experience() {
       <AutoQuality />
       <PauseBehindReader />
       <Suspense fallback={null}>
-        <Environment files="/assets/hdri/reading_room_2k.hdr" environmentIntensity={0.1} environmentRotation={[0, 1.2, 0]} />
+        <Environment files={asset('assets/hdri/reading_room_2k.hdr')} environmentIntensity={0.1} environmentRotation={[0, 1.2, 0]} />
         <World />
         <Atmosphere />
         <PostStack />

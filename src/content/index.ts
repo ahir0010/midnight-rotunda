@@ -1,6 +1,7 @@
 import type { GenreId } from '../world/layout'
 import { WINGS } from '../world/layout'
 import catalogue from './catalogue.generated.json'
+import { asset } from '../url'
 
 /**
  * Books are authored as Markdown in src/content/books/*.md (see scripts/build-books.mjs).
@@ -52,7 +53,7 @@ export function loadBookText(id: string): Promise<BookText> {
   let p = texts.get(id)
   if (!p) {
     const v = bookById(id)?.v ?? '0'
-    p = fetch(`/books/${id}.json?v=${v}`, { cache: 'force-cache' }).then((r) => {
+    p = fetch(asset(`books/${id}.json?v=${v}`), { cache: 'force-cache' }).then((r) => {
       if (!r.ok) throw new Error(`${r.status} /books/${id}.json`)
       return r.json() as Promise<BookText>
     })
