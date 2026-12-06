@@ -1,5 +1,57 @@
 [
  {
+  "id": "a-clash-of-kings",
+  "title": "A Clash of Kings",
+  "author": "George R.R. Martin",
+  "genre": "fantasy",
+  "hook": "With Joffrey on the Iron Throne and four rival kings in the field, Westeros tears itself apart while dragons are born across the sea and the Night's Watch discovers a gathering army beyond the Wall.",
+  "tags": [
+   "epic fantasy",
+   "war",
+   "politics",
+   "dragons",
+   "A Song of Ice and Fire"
+  ],
+  "pages": 761,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The War of the Five Kings"
+   },
+   {
+    "title": "King's Landing"
+   },
+   {
+    "title": "The North"
+   },
+   {
+    "title": "Arya at Harrenhal"
+   },
+   {
+    "title": "The Battle of the Blackwater"
+   },
+   {
+    "title": "Beyond the Wall"
+   },
+   {
+    "title": "Daenerys in Qarth"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 696,
+  "kind": "summary",
+  "readable": true,
+  "v": "482bcee372",
+  "year": 1998,
+  "series": "A Song of Ice and Fire #2"
+ },
+ {
   "id": "a-game-of-thrones",
   "title": "A Game of Thrones",
   "author": "George R.R. Martin",
@@ -62,6 +114,61 @@
   "v": "c13bd44c7a",
   "year": 1996,
   "series": "A Song of Ice and Fire #1"
+ },
+ {
+  "id": "a-storm-of-swords",
+  "title": "A Storm of Swords",
+  "author": "George R.R. Martin",
+  "genre": "fantasy",
+  "hook": "The Red Wedding, a poisoned king, a trial by combat, and the fall of the Night's Watch's commander: the war for Westeros takes its bloodiest turn while Daenerys builds an army of her own.",
+  "tags": [
+   "epic fantasy",
+   "war",
+   "betrayal",
+   "dragons",
+   "A Song of Ice and Fire"
+  ],
+  "pages": 973,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Riverlands"
+   },
+   {
+    "title": "Arya and the Hound"
+   },
+   {
+    "title": "The Red Wedding"
+   },
+   {
+    "title": "King's Landing and Dragonstone"
+   },
+   {
+    "title": "Tyrion's Trial"
+   },
+   {
+    "title": "The Wall"
+   },
+   {
+    "title": "Bran"
+   },
+   {
+    "title": "Daenerys in Slaver's Bay"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 831,
+  "kind": "summary",
+  "readable": true,
+  "v": "82cee86470",
+  "year": 2000,
+  "series": "A Song of Ice and Fire #3"
  },
  {
   "id": "a-wizard-of-earthsea",
@@ -304,6 +411,52 @@
   "v": "2206088c2b",
   "year": 1997,
   "series": "The Farseer Trilogy #3"
+ },
+ {
+  "id": "before-they-are-hanged",
+  "title": "Before They Are Hanged",
+  "author": "Joe Abercrombie",
+  "genre": "fantasy",
+  "hook": "A torturer defends a besieged city, a colonel fights a northern warlord, and a doomed band of misfits crosses the world with a wizard, and none of them gets the ending they hoped for.",
+  "tags": [
+   "grimdark",
+   "war",
+   "quest",
+   "The First Law",
+   "dark humour"
+  ],
+  "pages": 441,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Three Fronts"
+   },
+   {
+    "title": "Dagoska"
+   },
+   {
+    "title": "The North"
+   },
+   {
+    "title": "The Quest for the Seed"
+   },
+   {
+    "title": "The End"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 372,
+  "kind": "summary",
+  "readable": true,
+  "v": "765cb46070",
+  "year": 2007,
+  "series": "The First Law #2"
  },
  {
   "id": "beggar-prince-ashmoor",
@@ -2264,6 +2417,55 @@
   "v": "e94ed75abb"
  },
  {
+  "id": "northern-lights",
+  "title": "Northern Lights",
+  "author": "Philip Pullman",
+  "genre": "fantasy",
+  "hook": "A wild twelve-year-old girl and her shape-shifting dæmon set out to rescue stolen children in the Arctic, and learn that her own parents are at the heart of the plot.",
+  "tags": [
+   "fantasy",
+   "parallel worlds",
+   "daemons",
+   "His Dark Materials",
+   "adventure"
+  ],
+  "pages": 399,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Jordan College"
+   },
+   {
+    "title": "The Gobblers"
+   },
+   {
+    "title": "The North"
+   },
+   {
+    "title": "Bolvangar"
+   },
+   {
+    "title": "Svalbard"
+   },
+   {
+    "title": "The Hole in the Sky"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 544,
+  "kind": "summary",
+  "readable": true,
+  "v": "a11c159c17",
+  "year": 1995,
+  "series": "His Dark Materials #1"
+ },
+ {
   "id": "plague-court",
   "title": "The Plague Court",
   "author": "Ottavio Grell",
@@ -2904,6 +3106,52 @@
   "series": "Mistborn #1"
  },
  {
+  "id": "the-great-hunt",
+  "title": "The Great Hunt",
+  "author": "Robert Jordan",
+  "genre": "fantasy",
+  "hook": "The Horn of Valere is stolen, and Rand and his friends give chase across the world, to a battle above the port of Falme where the Dragon Reborn is revealed.",
+  "tags": [
+   "epic fantasy",
+   "quest",
+   "prophecy",
+   "The Wheel of Time",
+   "Aes Sedai"
+  ],
+  "pages": 681,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Prologue"
+   },
+   {
+    "title": "Fal Dara"
+   },
+   {
+    "title": "The Hunt"
+   },
+   {
+    "title": "Falme"
+   },
+   {
+    "title": "After the Battle"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 618,
+  "kind": "summary",
+  "readable": true,
+  "v": "f19a093fe3",
+  "year": 1990,
+  "series": "The Wheel of Time #2"
+ },
+ {
   "id": "the-handmaids-tale",
   "title": "The Handmaid's Tale",
   "author": "Margaret Atwood",
@@ -3151,6 +3399,52 @@
   "v": "60bd6c9465",
   "year": 1969,
   "series": "Hainish Cycle"
+ },
+ {
+  "id": "the-lies-of-locke-lamora",
+  "title": "The Lies of Locke Lamora",
+  "author": "Scott Lynch",
+  "genre": "fantasy",
+  "hook": "A gang of gentleman thieves in a canal city run elaborate cons on the nobility, until a mysterious rival called the Gray King sets out to destroy them and everything they have built.",
+  "tags": [
+   "fantasy",
+   "heist",
+   "thieves",
+   "con artists",
+   "revenge"
+  ],
+  "pages": 752,
+  "cover": {
+   "color": "#4f1f2b",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Gentleman Bastards"
+   },
+   {
+    "title": "The Salvara Con"
+   },
+   {
+    "title": "The Gray King"
+   },
+   {
+    "title": "The Spider and the Falconer"
+   },
+   {
+    "title": "Raza's Revenge"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 717,
+  "kind": "summary",
+  "readable": true,
+  "v": "fb7119f88a",
+  "year": 2006,
+  "series": "Gentleman Bastard #1"
  },
  {
   "id": "the-lion-the-witch-and-the-wardrobe",
@@ -3410,6 +3704,58 @@
   "v": "e8c34c7d03",
   "year": 1954,
   "series": "The Lord of the Rings #2"
+ },
+ {
+  "id": "the-wise-mans-fear",
+  "title": "The Wise Man's Fear",
+  "author": "Patrick Rothfuss",
+  "genre": "fantasy",
+  "hook": "On the second day of telling his life story, Kvothe leaves the University for a season to chase the wind, and ends up in a royal court, the Fae realm, and the mountains of the Adem.",
+  "tags": [
+   "epic fantasy",
+   "magic",
+   "music",
+   "The Kingkiller Chronicle",
+   "frame story"
+  ],
+  "pages": 994,
+  "cover": {
+   "color": "#33301f",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "The Trial and the Debt"
+   },
+   {
+    "title": "Severen"
+   },
+   {
+    "title": "The Bandits"
+   },
+   {
+    "title": "Felurian"
+   },
+   {
+    "title": "Ademre"
+   },
+   {
+    "title": "The Return"
+   },
+   {
+    "title": "The Frame"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 635,
+  "kind": "summary",
+  "readable": true,
+  "v": "f04c0526d4",
+  "year": 2011,
+  "series": "The Kingkiller Chronicle #2"
  },
  {
   "id": "weight-of-unburied-kings",
@@ -3985,27 +4331,6 @@
   "v": ""
  },
  {
-  "id": "the-great-hunt",
-  "title": "The Great Hunt",
-  "author": "Robert Jordan",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 681,
-  "cover": {
-   "color": "#2c3a22",
-   "foil": "#c9a24e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1990,
-  "series": "The Wheel of Time #2",
-  "v": ""
- },
- {
   "id": "the-dragon-reborn",
   "title": "The Dragon Reborn",
   "author": "Robert Jordan",
@@ -4069,48 +4394,6 @@
   "v": ""
  },
  {
-  "id": "a-clash-of-kings",
-  "title": "A Clash of Kings",
-  "author": "George R.R. Martin",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 761,
-  "cover": {
-   "color": "#2b1d14",
-   "foil": "#c9a24e",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1998,
-  "series": "A Song of Ice and Fire #2",
-  "v": ""
- },
- {
-  "id": "a-storm-of-swords",
-  "title": "A Storm of Swords",
-  "author": "George R.R. Martin",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 973,
-  "cover": {
-   "color": "#2a1d14",
-   "foil": "#cfae62",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2000,
-  "series": "A Song of Ice and Fire #3",
-  "v": ""
- },
- {
   "id": "a-feast-for-crows",
   "title": "A Feast for Crows",
   "author": "George R.R. Martin",
@@ -4150,27 +4433,6 @@
   "readable": false,
   "year": 2011,
   "series": "A Song of Ice and Fire #5",
-  "v": ""
- },
- {
-  "id": "the-wise-mans-fear",
-  "title": "The Wise Man's Fear",
-  "author": "Patrick Rothfuss",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 994,
-  "cover": {
-   "color": "#33301f",
-   "foil": "#c9a24e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2011,
-  "series": "The Kingkiller Chronicle #2",
   "v": ""
  },
  {
@@ -4319,27 +4581,6 @@
   "v": ""
  },
  {
-  "id": "before-they-are-hanged",
-  "title": "Before They Are Hanged",
-  "author": "Joe Abercrombie",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 441,
-  "cover": {
-   "color": "#4f1f2b",
-   "foil": "#dcb46e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2007,
-  "series": "The First Law #2",
-  "v": ""
- },
- {
   "id": "last-argument-of-kings",
   "title": "Last Argument of Kings",
   "author": "Joe Abercrombie",
@@ -4481,27 +4722,6 @@
   "readable": false,
   "year": 2001,
   "series": "Malazan Book of the Fallen #3",
-  "v": ""
- },
- {
-  "id": "the-lies-of-locke-lamora",
-  "title": "The Lies of Locke Lamora",
-  "author": "Scott Lynch",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 752,
-  "cover": {
-   "color": "#4f1f2b",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2006,
-  "series": "Gentleman Bastard #1",
   "v": ""
  },
  {
@@ -4880,27 +5100,6 @@
   "readable": false,
   "year": 1956,
   "series": "The Chronicles of Narnia",
-  "v": ""
- },
- {
-  "id": "northern-lights",
-  "title": "Northern Lights",
-  "author": "Philip Pullman",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 399,
-  "cover": {
-   "color": "#1f3326",
-   "foil": "#d8b35a",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1995,
-  "series": "His Dark Materials #1",
   "v": ""
  },
  {
