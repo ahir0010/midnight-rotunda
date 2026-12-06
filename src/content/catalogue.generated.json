@@ -1576,6 +1576,51 @@
   "v": "09d3c1bec7"
  },
  {
+  "id": "good-omens",
+  "title": "Good Omens",
+  "author": "Terry Pratchett & Neil Gaiman",
+  "genre": "fantasy",
+  "hook": "An angel and a demon who have grown rather fond of Earth try to stop the end of the world, after the Antichrist is accidentally misplaced.",
+  "tags": [
+   "fantasy",
+   "comedy",
+   "apocalypse",
+   "angels and demons",
+   "satire"
+  ],
+  "pages": 288,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Odd Couple"
+   },
+   {
+    "title": "The Wrong Boy"
+   },
+   {
+    "title": "The Search"
+   },
+   {
+    "title": "Adam"
+   },
+   {
+    "title": "Afterwards"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 581,
+  "kind": "summary",
+  "readable": true,
+  "v": "2fcd631c20",
+  "year": 1990
+ },
+ {
   "id": "guards-guards",
   "title": "Guards! Guards!",
   "author": "Terry Pratchett",
@@ -2107,6 +2152,48 @@
   "kind": "original",
   "readable": true,
   "v": "7a96b658e2"
+ },
+ {
+  "id": "howls-moving-castle",
+  "title": "Howl's Moving Castle",
+  "author": "Diana Wynne Jones",
+  "genre": "fantasy",
+  "hook": "A hat-maker cursed into old age takes a job as the cleaning lady of a wizard who is said to eat girls' hearts, and finds that nothing in his castle is what it seems.",
+  "tags": [
+   "fantasy",
+   "fairy tale",
+   "wizards",
+   "curses",
+   "humour"
+  ],
+  "pages": 212,
+  "cover": {
+   "color": "#4a1712",
+   "foil": "#c9a24e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Sophie"
+   },
+   {
+    "title": "The Castle"
+   },
+   {
+    "title": "The King's Orders"
+   },
+   {
+    "title": "The Contract"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 482,
+  "kind": "summary",
+  "readable": true,
+  "v": "00c8a608ca",
+  "year": 1986
  },
  {
   "id": "hyperion",
@@ -2737,6 +2824,55 @@
   "v": "8be35e78b3"
  },
  {
+  "id": "mort",
+  "title": "Mort",
+  "author": "Terry Pratchett",
+  "genre": "fantasy",
+  "hook": "A gangly farm boy becomes the apprentice of Death himself, and, in his first solo job, refuses to let a princess die.",
+  "tags": [
+   "fantasy",
+   "comedy",
+   "Death",
+   "Discworld",
+   "fate"
+  ],
+  "pages": 272,
+  "cover": {
+   "color": "#1f3326",
+   "foil": "#d6b974",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The Apprentice"
+   },
+   {
+    "title": "The Princess"
+   },
+   {
+    "title": "Albert"
+   },
+   {
+    "title": "The Rite"
+   },
+   {
+    "title": "The Duel"
+   },
+   {
+    "title": "Afterwards"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 697,
+  "kind": "summary",
+  "readable": true,
+  "v": "4d7fed1778",
+  "year": 1987,
+  "series": "Discworld #4"
+ },
+ {
   "id": "neuromancer",
   "title": "Neuromancer",
   "author": "William Gibson",
@@ -2781,6 +2917,57 @@
   "v": "9ce0943b79",
   "year": 1984,
   "series": "Sprawl #1"
+ },
+ {
+  "id": "neverwhere",
+  "title": "Neverwhere",
+  "author": "Neil Gaiman",
+  "genre": "fantasy",
+  "hook": "An ordinary Londoner stops to help an injured girl, and finds himself erased from his own life and stuck in London Below, a hidden city of markets, angels and monsters.",
+  "tags": [
+   "urban fantasy",
+   "London",
+   "quest",
+   "underground",
+   "adventure"
+  ],
+  "pages": 370,
+  "cover": {
+   "color": "#3d2a1c",
+   "foil": "#d8b35a",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Richard"
+   },
+   {
+    "title": "Door"
+   },
+   {
+    "title": "London Below"
+   },
+   {
+    "title": "The Angel Islington"
+   },
+   {
+    "title": "The Black Friars"
+   },
+   {
+    "title": "The Beast"
+   },
+   {
+    "title": "Home"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 785,
+  "kind": "summary",
+  "readable": true,
+  "v": "aabc0c4852",
+  "year": 1996
  },
  {
   "id": "nine-bells-drowned-god",
@@ -2976,6 +3163,57 @@
   "v": "a11c159c17",
   "year": 1995,
   "series": "His Dark Materials #1"
+ },
+ {
+  "id": "piranesi",
+  "title": "Piranesi",
+  "author": "Susanna Clarke",
+  "genre": "fantasy",
+  "hook": "A man lives alone in an endless house of statues and tides, keeping a careful journal, until the journal begins to reveal that the world he thinks he knows is not the whole truth.",
+  "tags": [
+   "fantasy",
+   "mystery",
+   "labyrinth",
+   "memory",
+   "literary"
+  ],
+  "pages": 245,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "The House"
+   },
+   {
+    "title": "The Other"
+   },
+   {
+    "title": "The Prophet"
+   },
+   {
+    "title": "Sixteen"
+   },
+   {
+    "title": "Who He Was"
+   },
+   {
+    "title": "The Flood"
+   },
+   {
+    "title": "Epilogue"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 636,
+  "kind": "summary",
+  "readable": true,
+  "v": "cf4c15d498",
+  "year": 2020
  },
  {
   "id": "plague-court",
@@ -3484,6 +3722,58 @@
   "series": "Six of Crows #1"
  },
  {
+  "id": "small-gods",
+  "title": "Small Gods",
+  "author": "Terry Pratchett",
+  "genre": "fantasy",
+  "hook": "The great god Om is stuck in the body of a tortoise, and his only true believer is a novice who is simple, stubborn and wholly honest.",
+  "tags": [
+   "fantasy",
+   "comedy",
+   "religion",
+   "satire",
+   "Discworld"
+  ],
+  "pages": 284,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#dcb46e",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Omnia"
+   },
+   {
+    "title": "The Tortoise"
+   },
+   {
+    "title": "Ephebe"
+   },
+   {
+    "title": "The Desert"
+   },
+   {
+    "title": "The Eighth Prophet"
+   },
+   {
+    "title": "Peace"
+   },
+   {
+    "title": "Afterwards"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 816,
+  "kind": "summary",
+  "readable": true,
+  "v": "8889e13ec0",
+  "year": 1992,
+  "series": "Discworld #13"
+ },
+ {
   "id": "smoke-over-calder",
   "title": "Smoke Over Calder",
   "author": "Ruth Ellery",
@@ -3570,6 +3860,54 @@
   "readable": true,
   "v": "0732cd0454",
   "year": 1992
+ },
+ {
+  "id": "something-wicked-this-way-comes",
+  "title": "Something Wicked This Way Comes",
+  "author": "Ray Bradbury",
+  "genre": "fantasy",
+  "hook": "A carnival arrives in a small town in the dead of night in late October, and two boys discover that it grants wishes, at the price of the people who make them.",
+  "tags": [
+   "dark fantasy",
+   "carnival",
+   "horror",
+   "boyhood",
+   "autumn"
+  ],
+  "pages": 293,
+  "cover": {
+   "color": "#2c3a22",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "October 23"
+   },
+   {
+    "title": "The Carnival"
+   },
+   {
+    "title": "The Carousel"
+   },
+   {
+    "title": "The Dust Witch"
+   },
+   {
+    "title": "The Library"
+   },
+   {
+    "title": "Laughter"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 756,
+  "kind": "summary",
+  "readable": true,
+  "v": "43308b519a",
+  "year": 1962
  },
  {
   "id": "stardust",
@@ -6593,48 +6931,6 @@
   "v": ""
  },
  {
-  "id": "mort",
-  "title": "Mort",
-  "author": "Terry Pratchett",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 272,
-  "cover": {
-   "color": "#1f3326",
-   "foil": "#d6b974",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1987,
-  "series": "Discworld #4",
-  "v": ""
- },
- {
-  "id": "small-gods",
-  "title": "Small Gods",
-  "author": "Terry Pratchett",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 284,
-  "cover": {
-   "color": "#2c3a22",
-   "foil": "#dcb46e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1992,
-  "series": "Discworld #13",
-  "v": ""
- },
- {
   "id": "night-watch",
   "title": "Night Watch",
   "author": "Terry Pratchett",
@@ -6677,46 +6973,6 @@
   "v": ""
  },
  {
-  "id": "good-omens",
-  "title": "Good Omens",
-  "author": "Terry Pratchett & Neil Gaiman",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 288,
-  "cover": {
-   "color": "#2a1d14",
-   "foil": "#d6b974",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1990,
-  "v": ""
- },
- {
-  "id": "neverwhere",
-  "title": "Neverwhere",
-  "author": "Neil Gaiman",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 370,
-  "cover": {
-   "color": "#3d2a1c",
-   "foil": "#d8b35a",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1996,
-  "v": ""
- },
- {
   "id": "the-ocean-at-the-end-of-the-lane",
   "title": "The Ocean at the End of the Lane",
   "author": "Neil Gaiman",
@@ -6734,26 +6990,6 @@
   "kind": "summary",
   "readable": false,
   "year": 2013,
-  "v": ""
- },
- {
-  "id": "piranesi",
-  "title": "Piranesi",
-  "author": "Susanna Clarke",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 245,
-  "cover": {
-   "color": "#2c3a22",
-   "foil": "#c9a24e",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2020,
   "v": ""
  },
  {
@@ -7898,26 +8134,6 @@
   "v": ""
  },
  {
-  "id": "something-wicked-this-way-comes",
-  "title": "Something Wicked This Way Comes",
-  "author": "Ray Bradbury",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 293,
-  "cover": {
-   "color": "#2c3a22",
-   "foil": "#c9a24e",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1962,
-  "v": ""
- },
- {
   "id": "the-dark-is-rising",
   "title": "The Dark Is Rising",
   "author": "Susan Cooper",
@@ -7936,26 +8152,6 @@
   "readable": false,
   "year": 1973,
   "series": "The Dark Is Rising #2",
-  "v": ""
- },
- {
-  "id": "howls-moving-castle",
-  "title": "Howl's Moving Castle",
-  "author": "Diana Wynne Jones",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 212,
-  "cover": {
-   "color": "#4a1712",
-   "foil": "#c9a24e",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1986,
   "v": ""
  },
  {
