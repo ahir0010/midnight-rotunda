@@ -911,6 +911,55 @@
   "series": "Harry Potter #4"
  },
  {
+  "id": "harry-potter-and-the-order-of-the-phoenix",
+  "title": "Harry Potter and the Order of the Phoenix",
+  "author": "J.K. Rowling",
+  "genre": "fantasy",
+  "hook": "While the Ministry of Magic insists that Voldemort has not returned and sends a pink-clad inspector to take over Hogwarts, Harry builds a secret army of students and is lured into a trap at the heart of the Ministry itself.",
+  "tags": [
+   "wizards",
+   "school",
+   "rebellion",
+   "prophecy",
+   "loss"
+  ],
+  "pages": 766,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#cfae62",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Chapters 1–4: Dudley Demented, and the Order"
+   },
+   {
+    "title": "Chapters 5–11: Umbridge"
+   },
+   {
+    "title": "Chapters 12–19: Dumbledore's Army"
+   },
+   {
+    "title": "Chapters 20–27: The Rebellion"
+   },
+   {
+    "title": "Chapters 28–34: The Department of Mysteries"
+   },
+   {
+    "title": "Chapters 35–38: The Prophecy"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1756,
+  "kind": "summary",
+  "readable": true,
+  "v": "df94ff9555",
+  "year": 2003,
+  "series": "Harry Potter #5"
+ },
+ {
   "id": "harry-potter-and-the-philosophers-stone",
   "title": "Harry Potter and the Philosopher's Stone",
   "author": "J.K. Rowling",
@@ -4111,27 +4160,6 @@
   "readable": false,
   "year": 1956,
   "series": "The Chronicles of Narnia",
-  "v": ""
- },
- {
-  "id": "harry-potter-and-the-order-of-the-phoenix",
-  "title": "Harry Potter and the Order of the Phoenix",
-  "author": "J.K. Rowling",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 766,
-  "cover": {
-   "color": "#2a1d14",
-   "foil": "#cfae62",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 2003,
-  "series": "Harry Potter #5",
   "v": ""
  },
  {
