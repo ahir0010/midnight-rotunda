@@ -16,11 +16,34 @@ const list = JSON.parse(fs.readFileSync('src/content/shelf-list.json', 'utf8'))
 const known = new Map(list.map((e) => [e.id ?? slug(e.title), e]))
 
 if (!fs.existsSync(REPLIES)) { fs.mkdirSync(REPLIES, { recursive: true }); console.log(`created ${REPLIES}/ (put Gemini replies there)`); process.exit(0) }
-const files = fs.readdirSync(REPLIES).filter((f) => /\.(txt|md)$/i.test(f)).sort()
+// natural order, so "batch 2" comes before "batch_10"; a book found again in a later file replaces the earlier copy
+const num = (f) => Number((f.match(/(\d+)(?!.*\d)/) ?? [0, 0])[1])
+const files = fs.readdirSync(REPLIES).filter((f) => /\.(txt|md)$/i.test(f)).sort((a, b) => num(a) - num(b) || a.localeCompare(b))
 let added = 0, replaced = 0, skipped = 0
 const problems = []
+const books = new Map() // id -> { out, dest, line } (last copy wins)
+
+/**
+ * Downloads from Gemini Canvas mangle the format: the <<<BOOK id>>> markers become "<<>>" and
+ * "<<&lt;END&gt;>>", and the header block collapses onto one line ("id: x title: … confidence: high").
+ * Rewrite that into the documented format before parsing.
+ */
+const KEYS = ['id', 'title', 'author', 'genre', 'kind', 'hook', 'tags', 'confidence']
+function normalise(src) {
+  return src
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/^<<+\s*END\s*>+>\s*$/gm, '<<<END>>>')
+    .replace(/^<<>>\s*$/gm, '')
+    .replace(/^id:\s*([a-z0-9-]+)\s+title:.*$/gm, (line, id) => {
+      const parts = line.split(new RegExp(`\\s*\\b(${KEYS.join('|')}):\\s*`)).slice(1)
+      const fields = []
+      for (let i = 0; i < parts.length; i += 2) fields.push(`${parts[i]}: ${(parts[i + 1] ?? '').trim()}`)
+      return `<<<BOOK ${id}>>>\n---\n${fields.join('\n')}\n---\n`
+    })
+}
+
 for (const f of files) {
-  const src = fs.readFileSync(path.join(REPLIES, f), 'utf8').replace(/\r\n/g, '\n')
+  const src = normalise(fs.readFileSync(path.join(REPLIES, f), 'utf8').replace(/\r\n/g, '\n'))
   const re = /<<<BOOK\s+([a-z0-9-]+)\s*>>>([\s\S]*?)<<<END>>>/g
   let m, n = 0
   while ((m = re.exec(src))) {
@@ -47,10 +70,18 @@ for (const f of files) {
     if (!sections.some((s) => /main characters/i.test(s))) issues.push('no "Main characters" section')
     if (words < 1500) issues.push(`only ${words} words`)
     // long quotations are a copyright risk: flag any quoted run of 12+ words
-    const quotes = [...text.matchAll(/["“]([^"”]{60,})["”]/g)].filter((q) => q[1].split(/\s+/).length >= 12)
-    if (quotes.length) issues.push(`${quotes.length} long quotation(s), e.g. "${quotes[0][1].slice(0, 60)}…"`)
-    if (issues.length) problems.push(`${where}: ${issues.join('; ')}`)
-    if (words < 800 || sections.length < 3) continue // too broken to publish
+    // (pair quote marks within each paragraph: “curly” pairs, and straight quotes in order, so the gap
+    // between two separately quoted words is never mistaken for a quotation)
+    const quotes = []
+    for (const para of text.split(/\n\s*\n/)) {
+      for (const q of para.matchAll(/“([^“”]*)”/g)) quotes.push(q[1])
+      const straight = para.split('"')
+      for (let i = 1; i < straight.length - 1; i += 2) quotes.push(straight[i])
+    }
+    const long = quotes.filter((q) => q.trim().split(/\s+/).length >= 12)
+    if (long.length) issues.push(`${long.length} long quotation(s), e.g. "${long[0].slice(0, 60)}…"`)
+    const note = issues.length ? `${where}: ${issues.join('; ')}` : null
+    if (words < 800 || sections.length < 3) { books.delete(id); if (note) problems.push(note + ' (not imported)'); continue } // too broken to publish
     const conf = /^(high|medium|low)$/.test(meta.confidence ?? '') ? meta.confidence : 'medium'
     const tags = (meta.tags ?? '').replace(/^\[|\]$/g, '').split(',').map((s) => s.trim()).filter(Boolean).slice(0, 6)
     const out = [
@@ -68,13 +99,17 @@ for (const f of files) {
       text.trim(),
       '',
     ].join('\n')
-    const dest = path.join(OUT, `${id}.md`)
-    if (fs.existsSync(dest) && !force) { skipped++; continue }
-    if (fs.existsSync(dest)) replaced++; else added++
-    fs.writeFileSync(dest, out)
-    console.log(`ok  ${id.padEnd(44)} ${String(words).padStart(5)} words  ${String(sections.length).padStart(2)} sections  confidence ${conf}`)
+    books.set(id, { out, note, line: `${id.padEnd(44)} ${String(words).padStart(5)} words  ${String(sections.length).padStart(2)} sections  confidence ${conf}  (${f})` })
   }
   if (!n) problems.push(`${f}: no <<<BOOK id>>> … <<<END>>> blocks found`)
+}
+for (const [id, b] of books) {
+  const dest = path.join(OUT, `${id}.md`)
+  if (b.note) problems.push(b.note)
+  if (fs.existsSync(dest) && !force) { skipped++; continue }
+  if (fs.existsSync(dest)) replaced++; else added++
+  fs.writeFileSync(dest, b.out)
+  console.log(`ok  ${b.line}`)
 }
 console.log(`\nadded ${added}, replaced ${replaced}, skipped ${skipped} (already written; use --force to replace)`)
 const done = new Set(fs.readdirSync(OUT).map((x) => x.replace(/\.md$/, '')))

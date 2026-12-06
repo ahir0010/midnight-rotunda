@@ -1611,6 +1611,66 @@
   "v": "e4bacb56d2"
  },
  {
+  "id": "the-hobbit",
+  "title": "The Hobbit",
+  "author": "J.R.R. Tolkien",
+  "genre": "fantasy",
+  "hook": "A comfortable, cautious hobbit is talked into burgling a dragon's hoard, and comes home changed by trolls, riddles in the dark, a war over treasure and the courage he never knew he had.",
+  "tags": [
+   "quest",
+   "dragons",
+   "adventure",
+   "classic",
+   "coming of age"
+  ],
+  "pages": 310,
+  "cover": {
+   "color": "#2a1d14",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Chapter 1: An Unexpected Party"
+   },
+   {
+    "title": "Chapters 2–3: Roast Mutton and A Short Rest"
+   },
+   {
+    "title": "Chapters 4–5: Over Hill and Under Hill, and Riddles in the Dark"
+   },
+   {
+    "title": "Chapters 6–7: Out of the Frying-Pan into the Fire, and Queer Lodgings"
+   },
+   {
+    "title": "Chapters 8–9: Flies and Spiders, and Barrels Out of Bond"
+   },
+   {
+    "title": "Chapters 10–11: A Warm Welcome, and On the Doorstep"
+   },
+   {
+    "title": "Chapters 12–13: Inside Information, and Not at Home"
+   },
+   {
+    "title": "Chapters 14–15: Fire and Water, and The Gathering of the Clouds"
+   },
+   {
+    "title": "Chapters 16–17: A Thief in the Night, and The Clouds Burst"
+   },
+   {
+    "title": "Chapters 18–19: The Return Journey, and The Last Stage"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 3522,
+  "kind": "summary",
+  "readable": true,
+  "v": "a8628f374b",
+  "year": 1937
+ },
+ {
   "id": "weight-of-unburied-kings",
   "title": "The Weight of Unburied Kings",
   "author": "Silas Morrow",
@@ -1784,26 +1844,6 @@
   "kind": "original",
   "readable": true,
   "v": "e76b08333f"
- },
- {
-  "id": "the-hobbit",
-  "title": "The Hobbit",
-  "author": "J.R.R. Tolkien",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 310,
-  "cover": {
-   "color": "#2a1d14",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1937,
-  "v": ""
  },
  {
   "id": "the-fellowship-of-the-ring",
