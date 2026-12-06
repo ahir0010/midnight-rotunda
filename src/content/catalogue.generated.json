@@ -245,6 +245,60 @@
   "v": "e39e297410"
  },
  {
+  "id": "brave-new-world",
+  "title": "Brave New World",
+  "author": "Aldous Huxley",
+  "genre": "sci-fi",
+  "hook": "In a perfectly engineered society where no one is ever unhappy, a misfit and a savage raised on Shakespeare discover what has been given up for comfort.",
+  "tags": [
+   "dystopia",
+   "conditioning",
+   "happiness",
+   "society",
+   "classic"
+  ],
+  "pages": 268,
+  "cover": {
+   "color": "#10303a",
+   "foil": "#c9a24e",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Chapters 1–3: The Hatchery and the Conditioning"
+   },
+   {
+    "title": "Chapters 4–6: Lenina, Bernard and the Reservation"
+   },
+   {
+    "title": "Chapters 4–6 (continued): Solidarity and a Weekend by the Sea"
+   },
+   {
+    "title": "Chapters 7–9: John and Linda"
+   },
+   {
+    "title": "Chapters 10–12: The Director's Disgrace"
+   },
+   {
+    "title": "Chapters 13–15: The Savage in London"
+   },
+   {
+    "title": "Chapters 16–18: The Controller and the Exile"
+   },
+   {
+    "title": "Chapter 18: The Lighthouse"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1614,
+  "kind": "summary",
+  "readable": true,
+  "v": "5803e76d3b",
+  "year": 1932
+ },
+ {
   "id": "brine-witchs-daughter",
   "title": "The Brine Witch's Daughter",
   "author": "Morwen Kell",
@@ -564,6 +618,57 @@
   "v": "c7ccbcd6e5"
  },
  {
+  "id": "fahrenheit-451",
+  "title": "Fahrenheit 451",
+  "author": "Ray Bradbury",
+  "genre": "sci-fi",
+  "hook": "In a future where firemen start fires to burn books, one of them meets a strange girl who asks if he is happy, and his answer changes everything.",
+  "tags": [
+   "dystopia",
+   "censorship",
+   "books",
+   "conformity",
+   "classic"
+  ],
+  "pages": 249,
+  "cover": {
+   "color": "#24303a",
+   "foil": "#dcb46e",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Part One, The Hearth and the Salamander: A Strange Girl"
+   },
+   {
+    "title": "Part One: The Mechanical Hound, and the Woman Who Burned"
+   },
+   {
+    "title": "Part One: A Wife Who Cannot Read"
+   },
+   {
+    "title": "Part Two, The Sieve and the Sand: The Professor"
+   },
+   {
+    "title": "Part Two: Beatty's Warning"
+   },
+   {
+    "title": "Part Three, Burning Bright: The Fire"
+   },
+   {
+    "title": "Part Three: The River and the Book People"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1917,
+  "kind": "summary",
+  "readable": true,
+  "v": "8f116dbd9f",
+  "year": 1953
+ },
+ {
   "id": "gallows-regent",
   "title": "The Gallows Regent",
   "author": "Mirela Stroud",
@@ -654,6 +759,61 @@
   "kind": "original",
   "readable": true,
   "v": "09d3c1bec7"
+ },
+ {
+  "id": "harry-potter-and-the-chamber-of-secrets",
+  "title": "Harry Potter and the Chamber of Secrets",
+  "author": "J.K. Rowling",
+  "genre": "fantasy",
+  "hook": "When students at Hogwarts start turning to stone and a message on the wall says the Chamber of Secrets has been opened, Harry Potter must find a monster before the school closes forever.",
+  "tags": [
+   "wizards",
+   "school",
+   "mystery",
+   "monsters",
+   "friendship"
+  ],
+  "pages": 251,
+  "cover": {
+   "color": "#2b1d14",
+   "foil": "#cfae62",
+   "material": "cloth"
+  },
+  "chapters": [
+   {
+    "title": "Chapters 1–4: A Worst Birthday, Dobby, and The Burrow"
+   },
+   {
+    "title": "Chapters 5–6: The Whomping Willow, and Gilderoy Lockhart"
+   },
+   {
+    "title": "Chapters 7–9: Mudbloods and Murder"
+   },
+   {
+    "title": "Chapters 10–12: The Heir of Slytherin"
+   },
+   {
+    "title": "Chapters 13–14: The Diary"
+   },
+   {
+    "title": "Chapters 15–16: Aragog, and The Chamber"
+   },
+   {
+    "title": "Chapter 17: The Heir of Slytherin"
+   },
+   {
+    "title": "Chapter 18: Dobby's Reward"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1808,
+  "kind": "summary",
+  "readable": true,
+  "v": "4a870a950e",
+  "year": 1998,
+  "series": "Harry Potter #2"
  },
  {
   "id": "harry-potter-and-the-philosophers-stone",
@@ -1883,6 +2043,55 @@
   "v": "8228abf56e",
   "year": 1954,
   "series": "The Lord of the Rings #1"
+ },
+ {
+  "id": "the-hitchhikers-guide-to-the-galaxy",
+  "title": "The Hitchhiker's Guide to the Galaxy",
+  "author": "Douglas Adams",
+  "genre": "sci-fi",
+  "hook": "Moments before the Earth is demolished for a hyperspace bypass, an ordinary Englishman is whisked into space by a friend who turns out to be an alien, and discovers that the answer to life, the universe and everything is not what anyone expected.",
+  "tags": [
+   "comedy",
+   "space",
+   "absurd",
+   "adventure",
+   "classic"
+  ],
+  "pages": 224,
+  "cover": {
+   "color": "#1f2a33",
+   "foil": "#c8c8c0",
+   "material": "leather"
+  },
+  "chapters": [
+   {
+    "title": "Chapters 1–3: A Demolished House, and a Demolished Planet"
+   },
+   {
+    "title": "Chapters 4–6: The Vogons"
+   },
+   {
+    "title": "Chapters 7–10: The Heart of Gold"
+   },
+   {
+    "title": "Chapters 11–15: Magrathea"
+   },
+   {
+    "title": "Chapters 16–20: The Answer, and the Question"
+   },
+   {
+    "title": "Chapters 21–25: The Escape"
+   },
+   {
+    "title": "Main characters"
+   }
+  ],
+  "words": 1446,
+  "kind": "summary",
+  "readable": true,
+  "v": "7357ab4e5d",
+  "year": 1979,
+  "series": "Hitchhiker's Guide #1"
  },
  {
   "id": "the-hobbit",
@@ -3715,27 +3924,6 @@
   "readable": false,
   "year": 1956,
   "series": "The Chronicles of Narnia",
-  "v": ""
- },
- {
-  "id": "harry-potter-and-the-chamber-of-secrets",
-  "title": "Harry Potter and the Chamber of Secrets",
-  "author": "J.K. Rowling",
-  "genre": "fantasy",
-  "hook": "",
-  "tags": [],
-  "pages": 251,
-  "cover": {
-   "color": "#2b1d14",
-   "foil": "#cfae62",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1998,
-  "series": "Harry Potter #2",
   "v": ""
  },
  {
@@ -7351,26 +7539,6 @@
   "v": ""
  },
  {
-  "id": "fahrenheit-451",
-  "title": "Fahrenheit 451",
-  "author": "Ray Bradbury",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 249,
-  "cover": {
-   "color": "#24303a",
-   "foil": "#dcb46e",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1953,
-  "v": ""
- },
- {
   "id": "the-martian-chronicles",
   "title": "The Martian Chronicles",
   "author": "Ray Bradbury",
@@ -7388,26 +7556,6 @@
   "kind": "summary",
   "readable": false,
   "year": 1950,
-  "v": ""
- },
- {
-  "id": "brave-new-world",
-  "title": "Brave New World",
-  "author": "Aldous Huxley",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 268,
-  "cover": {
-   "color": "#10303a",
-   "foil": "#c9a24e",
-   "material": "cloth"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1932,
   "v": ""
  },
  {
@@ -7548,27 +7696,6 @@
   "kind": "summary",
   "readable": false,
   "year": 1963,
-  "v": ""
- },
- {
-  "id": "the-hitchhikers-guide-to-the-galaxy",
-  "title": "The Hitchhiker's Guide to the Galaxy",
-  "author": "Douglas Adams",
-  "genre": "sci-fi",
-  "hook": "",
-  "tags": [],
-  "pages": 224,
-  "cover": {
-   "color": "#1f2a33",
-   "foil": "#c8c8c0",
-   "material": "leather"
-  },
-  "chapters": [],
-  "words": 0,
-  "kind": "summary",
-  "readable": false,
-  "year": 1979,
-  "series": "Hitchhiker's Guide #1",
   "v": ""
  },
  {
